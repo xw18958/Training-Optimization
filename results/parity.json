@@ -1,0 +1,15 @@
+{
+  "mode": "parity",
+  "model_parameters": 455520,
+  "initial_weights_sha256": "6ae72835b0f563c01fe43067a6dc7c6cc24e509b2f6391b8e235ae0df773998b",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "cuda_allocator_budget_mib": 128,
+  "cublas_workspace_config": ":16:8",
+  "status": "passed",
+  "steps_completed": 3,
+  "max_loss_error": 0.0,
+  "max_gradient_error": 6.332993507385254e-08,
+  "max_updated_weight_error": 2.2526364773511887e-07,
+  "peak_cuda_allocated_mib": 9.504,
+  "peak_cuda_reserved_mib": 10.0
+}

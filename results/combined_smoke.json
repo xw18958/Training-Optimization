@@ -1,0 +1,67 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "precision": "BF16 weights and model computation",
+  "attention": "SDPA in both groups",
+  "smoke": true,
+  "parameters": 1247488,
+  "batch_size": 1,
+  "sequence_length": 128,
+  "warmup_steps": 1,
+  "timed_steps": 2,
+  "max_absolute_loss_difference": 8.869171142578125e-05,
+  "results": {
+    "native": {
+      "median_step_seconds": 0.007304281694814563,
+      "timed_step_seconds": [
+        0.007569147273898125,
+        0.007039416115731001
+      ],
+      "peak_allocated_mib": 10.9462890625,
+      "peak_reserved_mib": 12.0,
+      "allocated_mib_by_step": [
+        9.91162109375,
+        10.9462890625,
+        10.9462890625
+      ],
+      "losses": [
+        5.648399829864502,
+        5.643694877624512,
+        5.639162063598633
+      ],
+      "updated_parameter_tensors": 26,
+      "changed_sampled_parameter_tensors": 21,
+      "initial_weight_sample_sha256": "cffbd14a9c9f591790b38ffff3c5c066a8d329141b29388c29093f1db6122310",
+      "optimizer_tensor_dtypes": [
+        "torch.bfloat16",
+        "torch.float32"
+      ]
+    },
+    "combined": {
+      "median_step_seconds": 0.018453458789736032,
+      "timed_step_seconds": [
+        0.0276496852748096,
+        0.009257232304662466
+      ],
+      "peak_allocated_mib": 262.18994140625,
+      "peak_reserved_mib": 266.0,
+      "allocated_mib_by_step": [
+        262.18994140625,
+        8.65478515625,
+        8.65478515625
+      ],
+      "losses": [
+        5.648399829864502,
+        5.64369535446167,
+        5.639073371887207
+      ],
+      "updated_parameter_tensors": 26,
+      "changed_sampled_parameter_tensors": 21,
+      "initial_weight_sample_sha256": "cffbd14a9c9f591790b38ffff3c5c066a8d329141b29388c29093f1db6122310",
+      "optimizer_tensor_dtypes": [
+        "torch.int64",
+        "torch.int8",
+        "torch.uint8"
+      ]
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+ "A": {
+  "ms": {
+   "bf16_gemm": 23.979,
+   "bf16_swiglu": 1.121,
+   "dw_adam": 17.698,
+   "other": 3.413
+  },
+  "calls": {
+   "other": 729,
+   "bf16_gemm": 367,
+   "bf16_swiglu": 56,
+   "dw_adam": 113
+  },
+  "total_ms": 46.211,
+  "fp8_conversion_overhead_ms": 0.0
+ },
+ "B": {
+  "ms": {
+   "bf16_gemm": 15.995,
+   "bf16_swiglu": 1.144,
+   "dw_adam": 17.662,
+   "fp8_gemm_cublas": 4.621,
+   "fp8_quant": 4.623,
+   "other": 3.447
+  },
+  "calls": {
+   "fp8_quant": 225,
+   "other": 725,
+   "bf16_gemm": 311,
+   "fp8_gemm_cublas": 56,
+   "bf16_swiglu": 56,
+   "dw_adam": 113
+  },
+  "total_ms": 47.491,
+  "fp8_conversion_overhead_ms": 4.623
+ },
+ "C": {
+  "ms": {
+   "bf16_gemm": 7.85,
+   "bf16_swiglu": 1.064,
+   "dw_adam": 18.396,
+   "fp8_dx_triton": 6.712,
+   "fp8_gemm_cublas": 4.611,
+   "fp8_quant": 10.466,
+   "other": 3.476
+  },
+  "calls": {
+   "fp8_quant": 449,
+   "other": 725,
+   "bf16_gemm": 255,
+   "fp8_gemm_cublas": 56,
+   "bf16_swiglu": 56,
+   "fp8_dx_triton": 56,
+   "dw_adam": 113
+  },
+  "total_ms": 52.575,
+  "fp8_conversion_overhead_ms": 10.466
+ },
+ "D": {
+  "ms": {
+   "bf16_gemm": 7.847,
+   "bf16_swiglu": 1.076,
+   "dw_adam": 17.188,
+   "fp8_dx_triton": 6.724,
+   "fp8_gemm_cublas": 4.62,
+   "fp8_quant": 11.158,
+   "other": 3.427
+  },
+  "calls": {
+   "fp8_quant": 449,
+   "other": 725,
+   "bf16_gemm": 255,
+   "fp8_gemm_cublas": 56,
+   "bf16_swiglu": 56,
+   "fp8_dx_triton": 56,
+   "dw_adam": 113
+  },
+  "total_ms": 52.039,
+  "fp8_conversion_overhead_ms": 11.158
+ },
+ "E": {
+  "ms": {
+   "bf16_gemm": 7.856,
+   "dw_adam": 19.937,
+   "fp8_dx_triton": 1.7,
+   "fp8_fused_swiglu": 1.473,
+   "fp8_gemm_cublas": 8.078,
+   "fp8_quant": 0.164,
+   "other": 3.807
+  },
+  "calls": {
+   "fp8_quant": 57,
+   "other": 781,
+   "bf16_gemm": 255,
+   "fp8_gemm_cublas": 84,
+   "fp8_fused_swiglu": 56,
+   "fp8_dx_triton": 28,
+   "dw_adam": 113
+  },
+  "total_ms": 43.015,
+  "fp8_conversion_overhead_ms": 0.516
+ },
+ "F": {
+  "ms": {
+   "bf16_gemm": 4.992,
+   "dw_adam": 19.879,
+   "fp8_dx_triton": 2.347,
+   "fp8_fused_swiglu": 1.468,
+   "fp8_gemm_cublas": 9.239,
+   "fp8_quant": 0.497,
+   "other": 3.856
+  },
+  "calls": {
+   "fp8_quant": 169,
+   "other": 781,
+   "bf16_gemm": 143,
+   "fp8_gemm_cublas": 168,
+   "fp8_fused_swiglu": 56,
+   "fp8_dx_triton": 56,
+   "dw_adam": 113
+  },
+  "total_ms": 42.278,
+  "fp8_conversion_overhead_ms": 0.844
+ },
+ "G": {
+  "ms": {
+   "bf16_gemm": 2.091,
+   "dw_adam": 20.161,
+   "fp8_dx_triton": 3.48,
+   "fp8_fused_swiglu": 1.471,
+   "fp8_gemm_cublas": 9.949,
+   "fp8_quant": 0.507,
+   "other": 3.875
+  },
+  "calls": {
+   "fp8_quant": 170,
+   "other": 781,
+   "bf16_gemm": 141,
+   "fp8_gemm_cublas": 169,
+   "fp8_fused_swiglu": 56,
+   "fp8_dx_triton": 58,
+   "dw_adam": 113
+  },
+  "total_ms": 41.535,
+  "fp8_conversion_overhead_ms": 0.857
+ },
+ "H": {
+  "ms": {
+   "bf16_gemm": 2.058,
+   "dw_adam": 18.102,
+   "fp8_dx_triton": 3.423,
+   "fp8_fused_swiglu": 1.572,
+   "fp8_gemm_cublas": 9.923,
+   "fp8_quant": 0.505,
+   "other": 3.753
+  },
+  "calls": {
+   "fp8_quant": 170,
+   "other": 781,
+   "bf16_gemm": 141,
+   "fp8_gemm_cublas": 169,
+   "fp8_fused_swiglu": 56,
+   "fp8_dx_triton": 58,
+   "dw_adam": 113
+  },
+  "total_ms": 39.335,
+  "fp8_conversion_overhead_ms": 0.956
+ }
+}

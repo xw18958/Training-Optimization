@@ -1,0 +1,92 @@
+[
+  {
+    "shape": [
+      2048,
+      1536
+    ],
+    "step": 1,
+    "mismatches": {
+      "gradient": 0,
+      "weight": 0,
+      "exp_avg.kernel_tensor": 0,
+      "exp_avg.kernel_scales_or_self": 0,
+      "exp_avg_sq.kernel_tensor": 0,
+      "exp_avg_sq.kernel_scales_or_self": 0
+    }
+  },
+  {
+    "shape": [
+      2048,
+      1536
+    ],
+    "step": 2,
+    "mismatches": {
+      "gradient": 0,
+      "weight": 1,
+      "exp_avg.kernel_tensor": 0,
+      "exp_avg.kernel_scales_or_self": 0,
+      "exp_avg_sq.kernel_tensor": 4,
+      "exp_avg_sq.kernel_scales_or_self": 1
+    }
+  },
+  {
+    "shape": [
+      1536,
+      1536
+    ],
+    "step": 1,
+    "mismatches": {
+      "gradient": 0,
+      "weight": 0,
+      "exp_avg.kernel_tensor": 0,
+      "exp_avg.kernel_scales_or_self": 0,
+      "exp_avg_sq.kernel_tensor": 0,
+      "exp_avg_sq.kernel_scales_or_self": 0
+    }
+  },
+  {
+    "shape": [
+      1536,
+      1536
+    ],
+    "step": 2,
+    "mismatches": {
+      "gradient": 0,
+      "weight": 1,
+      "exp_avg.kernel_tensor": 0,
+      "exp_avg.kernel_scales_or_self": 0,
+      "exp_avg_sq.kernel_tensor": 8,
+      "exp_avg_sq.kernel_scales_or_self": 2
+    }
+  },
+  {
+    "shape": [
+      151936,
+      1536
+    ],
+    "step": 1,
+    "mismatches": {
+      "gradient": 0,
+      "weight": 8,
+      "exp_avg.kernel_tensor": 0,
+      "exp_avg.kernel_scales_or_self": 0,
+      "exp_avg_sq.kernel_tensor": 0,
+      "exp_avg_sq.kernel_scales_or_self": 0
+    }
+  },
+  {
+    "shape": [
+      151936,
+      1536
+    ],
+    "step": 2,
+    "mismatches": {
+      "gradient": 0,
+      "weight": 11,
+      "exp_avg.kernel_tensor": 0,
+      "exp_avg.kernel_scales_or_self": 0,
+      "exp_avg_sq.kernel_tensor": 0,
+      "exp_avg_sq.kernel_scales_or_self": 0
+    }
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "native": {
+    "step_seconds": [
+      0.015732309315353632,
+      0.014721888117492199
+    ],
+    "total_seconds": 0.03045419743284583,
+    "mean_step_seconds": 0.015227098716422915,
+    "training_losses_including_warmup": [
+      5.5625,
+      5.5625,
+      5.5625
+    ],
+    "peak_pytorch_cuda_allocated_mib": 6.0322265625,
+    "peak_pytorch_cuda_reserved_mib": 8.0
+  },
+  "offloaded": {
+    "step_seconds": [
+      0.03301304019987583,
+      0.032680078875273466
+    ],
+    "total_seconds": 0.0656931190751493,
+    "mean_step_seconds": 0.03284655953757465,
+    "training_losses_including_warmup": [
+      5.574803352355957,
+      5.574803352355957,
+      5.574803352355957
+    ],
+    "peak_pytorch_cuda_allocated_mib": 2.68896484375,
+    "peak_pytorch_cuda_reserved_mib": 8.0,
+    "mean_phase_seconds": {
+      "forward_backward_and_weight_gradient_transfers": 0.031352452700957656,
+      "cpu_gradient_clipping_and_adamw": 0.0009543932974338531,
+      "refresh_weight_buffers_and_zero_gradients": 0.0005397135391831398
+    }
+  }
+}

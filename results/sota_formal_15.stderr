@@ -1,0 +1,21 @@
+<WORK_DIR>/sota_training.py:106: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `Qwen2RotaryEmbedding.__init__`.
+  model.model.rotary_emb = rotary_type(config, device=torch.device("cpu"))
+1.5b native
+<VENV>/lib/python3.12/site-packages/torch/nn/modules/linear.py:134: UserWarning: Requested unified CUBLASLT workspace size of 1048576 bytes exceeds CUBLAS workspace size of 131072 bytes. Please increase CUBLAS workspace size via CUBLAS_WORKSPACE_CONFIG or decrease requested CUBLASLT_WORKSPACE_SIZE. Otherwise CUBLASLT workspace size will be limited to the CUBLAS workspace size. (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:228.)
+  return F.linear(input, self.weight, self.bias)
+native step 1: 0.420s, loss 12.28346
+native step 2: 0.110s, loss 11.40158
+native step 3: 0.108s, loss 10.51968
+native step 4: 0.107s, loss 9.76378
+1.5b optimizer_offload
+optimizer_offload step 1: 1.815s, loss 12.28346
+optimizer_offload step 2: 1.325s, loss 11.40158
+optimizer_offload step 3: 1.318s, loss 10.51968
+optimizer_offload step 4: 1.323s, loss 9.76378
+1.5b flashoptim
+<WORK_DIR>/sota-deps/python/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+flashoptim step 1: 8.683s, loss 12.28346
+flashoptim step 2: 0.302s, loss 11.40158
+flashoptim step 3: 0.102s, loss 10.51968
+flashoptim step 4: 0.101s, loss 9.76378

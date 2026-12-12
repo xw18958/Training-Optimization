@@ -1,0 +1,205 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "model": "BiomedCLIP ViT-B/16 + PubMedBERT",
+  "checkpoint_sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be",
+  "split_sha256": "8ba70e0e868f4718865a0386739c60ba6ca24bf91b995e4862f270536cec56c3",
+  "seed": 42,
+  "smoke": true,
+  "parameters": 195902721,
+  "weights": "BF16",
+  "dropout": 0,
+  "dataset": "ARCH PubMed subset",
+  "corpus_pairs": 3309,
+  "train_pairs": 10,
+  "heldout_pairs": 8,
+  "batch_size": 2,
+  "text_context": 32,
+  "warmup_steps": 3,
+  "timed_steps": 2,
+  "heldout_before": {
+    "contrastive_loss": 0.014748655259609222,
+    "image_to_text_r1": 1.0,
+    "image_to_text_r5": 1.0,
+    "text_to_image_r1": 1.0,
+    "text_to_image_r5": 1.0
+  },
+  "results": {
+    "native": {
+      "median_step_ms": 47.07123199477792,
+      "timed_step_ms": [
+        47.05777997151017,
+        47.084684018045664
+      ],
+      "peak_allocated_gib": 1.5966691970825195,
+      "peak_reserved_gib": 1.6796875,
+      "graph_capture_ms": null,
+      "losses": [
+        0.0,
+        0.0007519305218011141,
+        4.768368739860307e-07,
+        8.940695295223122e-08,
+        1.7881390590446244e-07
+      ],
+      "heldout": {
+        "contrastive_loss": 0.01434984989464283,
+        "image_to_text_r1": 1.0,
+        "image_to_text_r5": 1.0,
+        "text_to_image_r1": 1.0,
+        "text_to_image_r5": 1.0
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 71,
+        "text.": 117
+      },
+      "fused_weight_gradients": [],
+      "max_step_loss_difference": 0.0
+    },
+    "native_graph": {
+      "median_step_ms": 9.045606944710016,
+      "timed_step_ms": [
+        9.094954002648592,
+        8.99625988677144
+      ],
+      "peak_allocated_gib": 1.659287452697754,
+      "peak_reserved_gib": 1.837890625,
+      "graph_capture_ms": 60.37126202136278,
+      "losses": [
+        0.0,
+        0.0007519305218011141,
+        4.768368739860307e-07,
+        8.940695295223122e-08,
+        1.7881390590446244e-07
+      ],
+      "heldout": {
+        "contrastive_loss": 0.01434984989464283,
+        "image_to_text_r1": 1.0,
+        "image_to_text_r5": 1.0,
+        "text_to_image_r1": 1.0,
+        "text_to_image_r5": 1.0
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 71,
+        "text.": 117
+      },
+      "fused_weight_gradients": [],
+      "max_step_loss_difference": 0.0
+    },
+    "int8_graph": {
+      "median_step_ms": 7.505375426262617,
+      "timed_step_ms": [
+        7.569245062768459,
+        7.441505789756775
+      ],
+      "peak_allocated_gib": 1.2545037269592285,
+      "peak_reserved_gib": 1.771484375,
+      "graph_capture_ms": 64.66640485450625,
+      "losses": [
+        0.0,
+        0.0007519305218011141,
+        4.768368739860307e-07,
+        8.940695295223122e-08,
+        1.7881390590446244e-07
+      ],
+      "heldout": {
+        "contrastive_loss": 0.0168895423412323,
+        "image_to_text_r1": 1.0,
+        "image_to_text_r5": 1.0,
+        "text_to_image_r1": 1.0,
+        "text_to_image_r5": 1.0
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 72,
+        "text.": 117
+      },
+      "fused_weight_gradients": [],
+      "max_step_loss_difference": 0.0
+    },
+    "int8_fused_graph": {
+      "median_step_ms": 7.330978522077203,
+      "timed_step_ms": [
+        7.404167205095291,
+        7.2577898390591145
+      ],
+      "peak_allocated_gib": 1.316443920135498,
+      "peak_reserved_gib": 1.48828125,
+      "graph_capture_ms": 61.6166009567678,
+      "losses": [
+        0.0,
+        0.0007519305218011141,
+        4.768368739860307e-07,
+        8.940695295223122e-08,
+        1.7881390590446244e-07
+      ],
+      "heldout": {
+        "contrastive_loss": 0.015688372775912285,
+        "image_to_text_r1": 1.0,
+        "image_to_text_r5": 1.0,
+        "text_to_image_r1": 1.0,
+        "text_to_image_r5": 1.0
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 72,
+        "text.": 117
+      },
+      "fused_weight_gradients": [
+        "visual.trunk.blocks.0.mlp.fc1",
+        "visual.trunk.blocks.0.mlp.fc2",
+        "visual.trunk.blocks.1.mlp.fc1",
+        "visual.trunk.blocks.1.mlp.fc2",
+        "visual.trunk.blocks.2.mlp.fc1",
+        "visual.trunk.blocks.2.mlp.fc2",
+        "visual.trunk.blocks.3.mlp.fc1",
+        "visual.trunk.blocks.3.mlp.fc2",
+        "visual.trunk.blocks.4.mlp.fc1",
+        "visual.trunk.blocks.4.mlp.fc2",
+        "visual.trunk.blocks.5.mlp.fc1",
+        "visual.trunk.blocks.5.mlp.fc2",
+        "visual.trunk.blocks.6.mlp.fc1",
+        "visual.trunk.blocks.6.mlp.fc2",
+        "visual.trunk.blocks.7.mlp.fc1",
+        "visual.trunk.blocks.7.mlp.fc2",
+        "visual.trunk.blocks.8.mlp.fc1",
+        "visual.trunk.blocks.8.mlp.fc2",
+        "visual.trunk.blocks.9.mlp.fc1",
+        "visual.trunk.blocks.9.mlp.fc2",
+        "visual.trunk.blocks.10.mlp.fc1",
+        "visual.trunk.blocks.10.mlp.fc2",
+        "visual.trunk.blocks.11.mlp.fc1",
+        "visual.trunk.blocks.11.mlp.fc2",
+        "text.transformer.encoder.layer.0.intermediate.dense",
+        "text.transformer.encoder.layer.0.output.dense",
+        "text.transformer.encoder.layer.1.intermediate.dense",
+        "text.transformer.encoder.layer.1.output.dense",
+        "text.transformer.encoder.layer.2.intermediate.dense",
+        "text.transformer.encoder.layer.2.output.dense",
+        "text.transformer.encoder.layer.3.intermediate.dense",
+        "text.transformer.encoder.layer.3.output.dense",
+        "text.transformer.encoder.layer.4.intermediate.dense",
+        "text.transformer.encoder.layer.4.output.dense",
+        "text.transformer.encoder.layer.5.intermediate.dense",
+        "text.transformer.encoder.layer.5.output.dense",
+        "text.transformer.encoder.layer.6.intermediate.dense",
+        "text.transformer.encoder.layer.6.output.dense",
+        "text.transformer.encoder.layer.7.intermediate.dense",
+        "text.transformer.encoder.layer.7.output.dense",
+        "text.transformer.encoder.layer.8.intermediate.dense",
+        "text.transformer.encoder.layer.8.output.dense",
+        "text.transformer.encoder.layer.9.intermediate.dense",
+        "text.transformer.encoder.layer.9.output.dense",
+        "text.transformer.encoder.layer.10.intermediate.dense",
+        "text.transformer.encoder.layer.10.output.dense",
+        "text.transformer.encoder.layer.11.intermediate.dense",
+        "text.transformer.encoder.layer.11.output.dense"
+      ],
+      "max_step_loss_difference": 0.0
+    }
+  }
+}

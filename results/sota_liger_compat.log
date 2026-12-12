@@ -1,0 +1,5 @@
+Collecting liger-kernel==0.6.5
+  Downloading liger_kernel-0.6.5-py3-none-any.whl.metadata (25 kB)
+Downloading liger_kernel-0.6.5-py3-none-any.whl (269 kB)
+Installing collected packages: liger-kernel
+Successfully installed liger-kernel-0.6.5

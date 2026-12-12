@@ -1,0 +1,89 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "precision": "BF16 weights and model computation",
+  "attention": "SDPA in both groups",
+  "smoke": false,
+  "parameters": 1543714304,
+  "batch_size": 1,
+  "sequence_length": 512,
+  "warmup_steps": 2,
+  "timed_steps": 5,
+  "max_absolute_loss_difference": 0.0013971328735351562,
+  "results": {
+    "native": {
+      "median_step_seconds": 0.10707099922001362,
+      "timed_step_seconds": [
+        0.10699695721268654,
+        0.10696169268339872,
+        0.10707099922001362,
+        0.10968961426988244,
+        0.11022652313113213
+      ],
+      "peak_allocated_mib": 12744.5263671875,
+      "peak_reserved_mib": 14416.0,
+      "allocated_mib_by_step": [
+        11852.27587890625,
+        12744.5263671875,
+        12744.5263671875,
+        12744.5263671875,
+        12744.5263671875,
+        12744.5263671875,
+        12744.5263671875
+      ],
+      "losses": [
+        12.20773983001709,
+        11.731892585754395,
+        11.26978588104248,
+        10.826360702514648,
+        10.394622802734375,
+        9.972711563110352,
+        9.56021499633789
+      ],
+      "updated_parameter_tensors": 338,
+      "changed_sampled_parameter_tensors": 281,
+      "initial_weight_sample_sha256": "470648a53c40b2ceab841dcc979c32be5b020e25740a1a60ce9a65885d501894",
+      "optimizer_tensor_dtypes": [
+        "torch.bfloat16",
+        "torch.float32"
+      ]
+    },
+    "combined": {
+      "median_step_seconds": 0.24558032909408212,
+      "timed_step_seconds": [
+        0.24558439711108804,
+        0.24558032909408212,
+        0.24536688486114144,
+        0.24521872494369745,
+        0.24588139820843935
+      ],
+      "peak_allocated_mib": 8185.3642578125,
+      "peak_reserved_mib": 8324.0,
+      "allocated_mib_by_step": [
+        7369.8564453125,
+        8185.3642578125,
+        8185.3642578125,
+        8185.3642578125,
+        8185.3642578125,
+        8185.3642578125,
+        8185.3642578125
+      ],
+      "losses": [
+        12.207740783691406,
+        11.732019424438477,
+        11.269371032714844,
+        10.82550048828125,
+        10.395441055297852,
+        9.9725980758667,
+        9.561612129211426
+      ],
+      "updated_parameter_tensors": 338,
+      "changed_sampled_parameter_tensors": 281,
+      "initial_weight_sample_sha256": "470648a53c40b2ceab841dcc979c32be5b020e25740a1a60ce9a65885d501894",
+      "optimizer_tensor_dtypes": [
+        "torch.int64",
+        "torch.int8",
+        "torch.uint8"
+      ]
+    }
+  }
+}

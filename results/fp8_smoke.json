@@ -1,0 +1,464 @@
+{
+  "A": {
+    "ok": true,
+    "losses": [
+      12.186219215393066,
+      12.243878364562988,
+      12.26003646850586,
+      12.280062675476074,
+      12.249174118041992
+    ],
+    "step_ms": [
+      8.614643942564726,
+      8.548988029360771
+    ],
+    "updated": 16,
+    "peak_gib": 2.1574301719665527,
+    "fp8": null,
+    "max_abs_loss_diff_vs_A": 0.0
+  },
+  "B": {
+    "ok": true,
+    "losses": [
+      12.182770729064941,
+      12.24483585357666,
+      12.26071834564209,
+      12.280182838439941,
+      12.249320030212402
+    ],
+    "step_ms": [
+      8.702955208718777,
+      8.609316311776638
+    ],
+    "updated": 16,
+    "peak_gib": 1.9734749794006348,
+    "fp8": {
+      "sites": 8,
+      "weight_caches": 0,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": false,
+      "finite_history": true,
+      "mode": "B",
+      "config": {
+        "ffn": [
+          "fw"
+        ],
+        "attn": [],
+        "head": "False",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "None",
+        "delayed": "False",
+        "fuse": "False",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 4,
+      "fp8_weight_cache_mib": 0.0,
+      "max_weight_to_cache_range": null
+    },
+    "max_abs_loss_diff_vs_A": 0.003448486328125
+  },
+  "C": {
+    "ok": true,
+    "losses": [
+      12.182770729064941,
+      12.24356460571289,
+      12.261780738830566,
+      12.282929420471191,
+      12.247335433959961
+    ],
+    "step_ms": [
+      9.041958954185247,
+      8.93810298293829
+    ],
+    "updated": 16,
+    "peak_gib": 2.036707878112793,
+    "fp8": {
+      "sites": 16,
+      "weight_caches": 0,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": false,
+      "finite_history": true,
+      "mode": "C",
+      "config": {
+        "ffn": [
+          "dx",
+          "fw"
+        ],
+        "attn": [],
+        "head": "False",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "None",
+        "delayed": "False",
+        "fuse": "False",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 4,
+      "fp8_weight_cache_mib": 0.0,
+      "max_weight_to_cache_range": null
+    },
+    "max_abs_loss_diff_vs_A": 0.003448486328125
+  },
+  "C4": {
+    "ok": true,
+    "losses": [
+      12.182770729064941,
+      12.243868827819824,
+      12.263978004455566,
+      12.279682159423828,
+      12.24609375
+    ],
+    "step_ms": [
+      9.047431871294975,
+      8.905908092856407
+    ],
+    "updated": 16,
+    "peak_gib": 2.100184440612793,
+    "fp8": {
+      "sites": 16,
+      "weight_caches": 0,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": false,
+      "finite_history": true,
+      "mode": "C4",
+      "config": {
+        "ffn": [
+          "dx",
+          "fw"
+        ],
+        "attn": [],
+        "head": "False",
+        "gdtype": "torch.float8_e4m3fn",
+        "cache": "None",
+        "delayed": "False",
+        "fuse": "False",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 4,
+      "fp8_weight_cache_mib": 0.0,
+      "max_weight_to_cache_range": null
+    },
+    "max_abs_loss_diff_vs_A": 0.003941535949707031
+  },
+  "D": {
+    "ok": true,
+    "losses": [
+      12.182770729064941,
+      12.243515968322754,
+      12.261086463928223,
+      12.280874252319336,
+      12.247426986694336
+    ],
+    "step_ms": [
+      9.043325204402208,
+      8.921529166400433
+    ],
+    "updated": 16,
+    "peak_gib": 2.163905143737793,
+    "fp8": {
+      "sites": 16,
+      "weight_caches": 0,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": false,
+      "finite_history": true,
+      "mode": "D",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [],
+        "head": "False",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "None",
+        "delayed": "False",
+        "fuse": "False",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 4,
+      "fp8_weight_cache_mib": 0.0,
+      "max_weight_to_cache_range": null
+    },
+    "max_abs_loss_diff_vs_A": 0.003448486328125
+  },
+  "E1post": {
+    "ok": true,
+    "losses": [
+      12.182770729064941,
+      12.243789672851562,
+      12.262877464294434,
+      12.280563354492188,
+      12.246883392333984
+    ],
+    "step_ms": [
+      8.997356053441763,
+      8.801872842013836
+    ],
+    "updated": 16,
+    "peak_gib": 2.3036375045776367,
+    "fp8": {
+      "sites": 20,
+      "weight_caches": 0,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": false,
+      "finite_history": true,
+      "mode": "E1post",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [],
+        "head": "False",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "post",
+        "delayed": "False",
+        "fuse": "False",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 4,
+      "fp8_weight_cache_mib": 78.75,
+      "max_weight_to_cache_range": null
+    },
+    "max_abs_loss_diff_vs_A": 0.003448486328125
+  },
+  "E1": {
+    "ok": true,
+    "losses": [
+      12.182770729064941,
+      12.24397087097168,
+      12.263792037963867,
+      12.280302047729492,
+      12.244805335998535
+    ],
+    "step_ms": [
+      8.699652273207903,
+      8.614419028162956
+    ],
+    "updated": 16,
+    "peak_gib": 2.3671131134033203,
+    "fp8": {
+      "sites": 8,
+      "weight_caches": 4,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": false,
+      "finite_history": true,
+      "mode": "E1",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [],
+        "head": "False",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "fused",
+        "delayed": "False",
+        "fuse": "False",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 4,
+      "fp8_weight_cache_mib": 78.75,
+      "max_weight_to_cache_range": 1.0
+    },
+    "max_abs_loss_diff_vs_A": 0.004368782043457031
+  },
+  "E2": {
+    "ok": true,
+    "losses": [
+      12.182770729064941,
+      12.246297836303711,
+      12.260274887084961,
+      12.285284042358398,
+      12.248144149780273
+    ],
+    "step_ms": [
+      8.473705966025591,
+      8.389060851186514
+    ],
+    "updated": 16,
+    "peak_gib": 2.4305896759033203,
+    "fp8": {
+      "sites": 8,
+      "weight_caches": 4,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": true,
+      "finite_history": true,
+      "mode": "E2",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [],
+        "head": "False",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "fused",
+        "delayed": "True",
+        "fuse": "False",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 4,
+      "fp8_weight_cache_mib": 78.75,
+      "max_weight_to_cache_range": 1.0
+    },
+    "max_abs_loss_diff_vs_A": 0.005221366882324219
+  },
+  "E3": {
+    "ok": true,
+    "losses": [
+      12.182770729064941,
+      12.243374824523926,
+      12.262351036071777,
+      12.28258991241455,
+      12.247920989990234
+    ],
+    "step_ms": [
+      8.421971928328276,
+      8.33206158131361
+    ],
+    "updated": 16,
+    "peak_gib": 2.4944710731506348,
+    "fp8": {
+      "sites": 8,
+      "weight_caches": 4,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": true,
+      "finite_history": true,
+      "mode": "E3",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [],
+        "head": "False",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "fused",
+        "delayed": "True",
+        "fuse": "True",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 4,
+      "fp8_weight_cache_mib": 78.75,
+      "max_weight_to_cache_range": 1.0
+    },
+    "max_abs_loss_diff_vs_A": 0.003448486328125
+  },
+  "F": {
+    "ok": true,
+    "losses": [
+      12.18557357788086,
+      12.246280670166016,
+      12.258652687072754,
+      12.284435272216797,
+      12.245729446411133
+    ],
+    "step_ms": [
+      8.627153001725674,
+      8.521995041519403
+    ],
+    "updated": 16,
+    "peak_gib": 2.568202018737793,
+    "fp8": {
+      "sites": 16,
+      "weight_caches": 8,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": true,
+      "finite_history": true,
+      "mode": "F",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "head": "False",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "fused",
+        "delayed": "True",
+        "fuse": "True",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 8,
+      "fp8_weight_cache_mib": 89.25,
+      "max_weight_to_cache_range": 1.0
+    },
+    "max_abs_loss_diff_vs_A": 0.004372596740722656
+  },
+  "G": {
+    "ok": true,
+    "losses": [
+      12.184597969055176,
+      12.24338150024414,
+      12.259927749633789,
+      12.283634185791016,
+      12.250158309936523
+    ],
+    "step_ms": [
+      7.792314980179071,
+      7.51146674156189
+    ],
+    "updated": 16,
+    "peak_gib": 2.8177757263183594,
+    "fp8": {
+      "sites": 17,
+      "weight_caches": 9,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": true,
+      "finite_history": true,
+      "mode": "G",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "head": "True",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "fused",
+        "delayed": "True",
+        "fuse": "True",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 9,
+      "fp8_weight_cache_mib": 311.8125,
+      "max_weight_to_cache_range": 1.0
+    },
+    "max_abs_loss_diff_vs_A": 0.0035715103149414062
+  }
+}

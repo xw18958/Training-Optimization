@@ -1,0 +1,21 @@
+original_4_threads
+Step 1: 4.794 s (loss 12.28346)
+Step 2: 4.098 s (loss 11.46457)
+Step 3: 4.092 s (loss 10.64567)
+Step 4: 4.101 s (loss 9.88976)
+Step 5: 4.098 s (loss 9.13386)
+Step 6: 4.106 s (loss 8.44094)
+fused_4_threads
+Step 1: 2.912 s (loss 12.28346)
+Step 2: 2.426 s (loss 11.46457)
+Step 3: 2.433 s (loss 10.64567)
+Step 4: 2.431 s (loss 9.88976)
+Step 5: 2.438 s (loss 9.13386)
+Step 6: 2.435 s (loss 8.44094)
+fused_8_threads
+Step 1: 2.868 s (loss 12.28346)
+Step 2: 2.455 s (loss 11.46457)
+Step 3: 2.452 s (loss 10.64567)
+Step 4: 2.461 s (loss 9.88976)
+Step 5: 2.485 s (loss 9.13386)
+Step 6: 2.473 s (loss 8.44094)

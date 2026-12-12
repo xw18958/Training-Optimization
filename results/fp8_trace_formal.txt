@@ -1,0 +1,592 @@
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+Backend impl 'liger_kernel.ops.backends._cutedsl.rope' for op 'rope' could not be imported: ImportError: cutedsl backend requires the NVIDIA CUTLASS Python DSL (CuTe DSL). Install it with `pip install nvidia-cutlass-dsl`, or when installing Liger-Kernel use `pip install 'liger-kernel[cutedsl]'`.
+Backend impl 'liger_kernel.ops.backends._ascend.rope' for op 'rope' could not be imported: ImportError: cannot import name 'tanh' from 'triton.language.math' (<VENV>/lib/python3.12/site-packages/triton/language/math.py)
+attention_tied_gate 1: 7.659s, loss 2.119961
+attention_tied_gate 2: 0.072s, loss 3.548509
+attention_tied_gate 3: 0.068s, loss 3.107833
+<VENV>/lib/python3.12/site-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                  _weight_gradient_adam         0.00%       0.000us         0.00%       0.000us       0.000us      17.698ms        38.21%      17.698ms     156.620us           113  
+ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f...         0.00%       0.000us         0.00%       0.000us       0.000us       6.859ms        14.81%       6.859ms     236.526us            29  
+ampere_bf16_s1688gemm_bf16_128x64_sliced1x2_ldg8_f2f...         0.00%       0.000us         0.00%       0.000us       0.000us       5.069ms        10.95%       5.069ms     181.037us            28  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us       4.294ms         9.27%       4.294ms      51.124us            84  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us       3.521ms         7.60%       3.521ms      62.875us            56  
+ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_3...         0.00%       0.000us         0.00%       0.000us       0.000us       1.444ms         3.12%       1.444ms       1.444ms             1  
+void pytorch_flash::flash_bwd_dq_dk_dv_loop_seqk_par...         0.00%       0.000us         0.00%       0.000us       0.000us       1.216ms         2.63%       1.216ms      43.444us            28  
+                                         _packed_swiglu         0.00%       0.000us         0.00%       0.000us       0.000us       1.121ms         2.42%       1.121ms      20.025us            56  
+ampere_bf16_s1688gemm_bf16_128x64_sliced1x2_ldg8_rel...         0.00%       0.000us         0.00%       0.000us       0.000us     756.299us         1.63%     756.299us      27.011us            28  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     604.775us         1.31%     604.775us      10.610us            57  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     489.504us         1.06%     489.504us       5.827us            84  
+void pytorch_flash::flash_fwd_splitkv_kernel<Flash_f...         0.00%       0.000us         0.00%       0.000us       0.000us     462.499us         1.00%     462.499us      16.518us            28  
+                              _rms_norm_backward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     447.906us         0.97%     447.906us       7.858us            57  
+void at::native::vectorized_elementwise_kernel<2, at...         0.00%       0.000us         0.00%       0.000us       0.000us     440.611us         0.95%     440.611us       3.766us           117  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     360.456us         0.78%     360.456us       3.218us           112  
+                                     _loss_and_gradient         0.00%       0.000us         0.00%       0.000us       0.000us     291.075us         0.63%     291.075us     291.075us             1  
+                                      _local_statistics         0.00%       0.000us         0.00%       0.000us       0.000us     191.970us         0.41%     191.970us     191.970us             1  
+void pytorch_flash::flash_fwd_splitkv_combine_kernel...         0.00%       0.000us         0.00%       0.000us       0.000us     156.098us         0.34%     156.098us       5.575us            28  
+                               _rms_norm_forward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     123.619us         0.27%     123.619us       2.169us            57  
+                                           _triton_rope         0.00%       0.000us         0.00%       0.000us       0.000us     119.582us         0.26%     119.582us       2.135us            56  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     112.801us         0.24%     112.801us       2.014us            56  
+void pytorch_flash::flash_bwd_dot_do_o_kernel<true, ...         0.00%       0.000us         0.00%       0.000us       0.000us     106.336us         0.23%     106.336us       3.798us            28  
+                                       Memset (Unknown)         0.00%       0.000us         0.00%       0.000us       0.000us      99.202us         0.21%      99.202us       0.704us           141  
+void pytorch_flash::flash_bwd_convert_dq_kernel<Flas...         0.00%       0.000us         0.00%       0.000us       0.000us      92.193us         0.20%      92.193us       3.293us            28  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      63.615us         0.14%      63.615us       1.078us            59  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us      61.472us         0.13%      61.472us       2.195us            28  
+void at::native::radixSortKVInPlace<-2, -1, 32, 32, ...         0.00%       0.000us         0.00%       0.000us       0.000us      19.296us         0.04%      19.296us      19.296us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us      10.656us         0.02%      10.656us       3.552us             3  
+                                        _scale_gradient         0.00%       0.000us         0.00%       0.000us       0.000us       9.888us         0.02%       9.888us       9.888us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us       8.481us         0.02%       8.481us       8.481us             1  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       6.464us         0.01%       6.464us       3.232us             2  
+void (anonymous namespace)::elementwise_kernel_with_...         0.00%       0.000us         0.00%       0.000us       0.000us       5.088us         0.01%       5.088us       0.848us             6  
+                                          _compact_rows         0.00%       0.000us         0.00%       0.000us       0.000us       4.928us         0.01%       4.928us       4.928us             1  
+                                          memcpy32_post         0.00%       0.000us         0.00%       0.000us       0.000us       4.768us         0.01%       4.768us       1.192us             4  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       2.976us         0.01%       2.976us       1.488us             2  
+void at::native::vectorized_gather_kernel<16, long>(...         0.00%       0.000us         0.00%       0.000us       0.000us       2.720us         0.01%       2.720us       2.720us             1  
+void at::native::reduce_kernel<512, 1, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us       2.304us         0.00%       2.304us       2.304us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.240us         0.00%       2.240us       2.240us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.112us         0.00%       2.112us       2.112us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       2.112us         0.00%       2.112us       2.112us             1  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.016us         0.00%       2.016us       1.008us             2  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.920us         0.00%       1.920us       0.960us             2  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.888us         0.00%       1.888us       1.888us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       1.792us         0.00%       1.792us       1.792us             1  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       1.632us         0.00%       1.632us       1.632us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.537us         0.00%       1.537us       1.537us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.536us         0.00%       1.536us       1.536us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.376us         0.00%       1.376us       1.376us             1  
+void at_cuda_detail::cub::DeviceScanKernel<at_cuda_d...         0.00%       0.000us         0.00%       0.000us       0.000us       1.344us         0.00%       1.344us       1.344us             1  
+void gemmk1_kernel<int, float, 256, 5, false, false,...         0.00%       0.000us         0.00%       0.000us       0.000us       1.152us         0.00%       1.152us       1.152us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       1.056us         0.00%       1.056us       1.056us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.056us         0.00%       1.056us       1.056us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       0.896us         0.00%       0.896us       0.896us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       0.864us         0.00%       0.864us       0.864us             1  
+void at_cuda_detail::cub::DeviceScanInitKernel<at_cu...         0.00%       0.000us         0.00%       0.000us       0.000us       0.800us         0.00%       0.800us       0.800us             1  
+                                        cudaMemcpyAsync         0.05%      23.333us         2.88%       1.313ms       1.313ms       0.000us         0.00%       0.000us       0.000us             1  
+                                Activity Buffer Request         2.83%       1.289ms         2.83%       1.289ms       1.289ms       0.000us         0.00%       0.000us       0.000us             1  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 45.582ms
+Self CUDA time total: 46.312ms
+
+attention_tied_gate 4: 0.046s, loss 3.530781
+attention_tied_gate 5: 0.044s, loss 3.192406
+A 44.78396871127188 {'forward_loss': 12.84878396987915, 'backward_with_gradient_release': 28.901583671569824, 'optimizer_after_backward': 2.2797919511795044}
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.144s, loss 2.163560
+attention_tied_gate 2: 0.088s, loss 3.547217
+attention_tied_gate 3: 0.088s, loss 3.120809
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                  _weight_gradient_adam         0.00%       0.000us         0.00%       0.000us       0.000us      17.662ms        37.12%      17.662ms     156.297us           113  
+ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f...         0.00%       0.000us         0.00%       0.000us       0.000us       6.853ms        14.40%       6.853ms     236.302us            29  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us       4.256ms         8.95%       4.256ms      50.666us            84  
+                                           _amax_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       3.221ms         6.77%       3.221ms      28.760us           112  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize64x...         0.00%       0.000us         0.00%       0.000us       0.000us       2.608ms         5.48%       2.608ms      93.157us            28  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize32x...         0.00%       0.000us         0.00%       0.000us       0.000us       2.012ms         4.23%       2.012ms      71.872us            28  
+ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_3...         0.00%       0.000us         0.00%       0.000us       0.000us       1.447ms         3.04%       1.447ms       1.447ms             1  
+                                                _cast2d         0.00%       0.000us         0.00%       0.000us       0.000us       1.400ms         2.94%       1.400ms      12.502us           112  
+void pytorch_flash::flash_bwd_dq_dk_dv_loop_seqk_par...         0.00%       0.000us         0.00%       0.000us       0.000us       1.213ms         2.55%       1.213ms      43.314us            28  
+                                         _packed_swiglu         0.00%       0.000us         0.00%       0.000us       0.000us       1.144ms         2.40%       1.144ms      20.426us            56  
+ampere_bf16_s1688gemm_bf16_128x64_sliced1x2_ldg8_rel...         0.00%       0.000us         0.00%       0.000us       0.000us     763.656us         1.61%     763.656us      27.273us            28  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us     644.615us         1.35%     644.615us      23.022us            28  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     614.120us         1.29%     614.120us      10.774us            57  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     482.851us         1.01%     482.851us       5.748us            84  
+void pytorch_flash::flash_fwd_splitkv_kernel<Flash_f...         0.00%       0.000us         0.00%       0.000us       0.000us     460.614us         0.97%     460.614us      16.450us            28  
+                              _rms_norm_backward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     446.021us         0.94%     446.021us       7.825us            57  
+void at::native::vectorized_elementwise_kernel<2, at...         0.00%       0.000us         0.00%       0.000us       0.000us     441.310us         0.93%     441.310us       3.772us           117  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     394.693us         0.83%     394.693us       3.524us           112  
+                                     _loss_and_gradient         0.00%       0.000us         0.00%       0.000us       0.000us     291.011us         0.61%     291.011us     291.011us             1  
+                                      _local_statistics         0.00%       0.000us         0.00%       0.000us       0.000us     191.779us         0.40%     191.779us     191.779us             1  
+void pytorch_flash::flash_fwd_splitkv_combine_kernel...         0.00%       0.000us         0.00%       0.000us       0.000us     156.003us         0.33%     156.003us       5.572us            28  
+                               _rms_norm_forward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     126.049us         0.26%     126.049us       2.211us            57  
+                                           _triton_rope         0.00%       0.000us         0.00%       0.000us       0.000us     124.995us         0.26%     124.995us       2.232us            56  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     111.615us         0.23%     111.615us       1.993us            56  
+void pytorch_flash::flash_bwd_dot_do_o_kernel<true, ...         0.00%       0.000us         0.00%       0.000us       0.000us     106.528us         0.22%     106.528us       3.805us            28  
+void pytorch_flash::flash_bwd_convert_dq_kernel<Flas...         0.00%       0.000us         0.00%       0.000us       0.000us      93.922us         0.20%      93.922us       3.354us            28  
+                                       Memset (Unknown)         0.00%       0.000us         0.00%       0.000us       0.000us      79.071us         0.17%      79.071us       0.700us           113  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      61.406us         0.13%      61.406us       1.041us            59  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us      61.187us         0.13%      61.187us       2.185us            28  
+void at::native::radixSortKVInPlace<-2, -1, 32, 32, ...         0.00%       0.000us         0.00%       0.000us       0.000us      19.104us         0.04%      19.104us      19.104us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us      11.040us         0.02%      11.040us       3.680us             3  
+                                        _scale_gradient         0.00%       0.000us         0.00%       0.000us       0.000us       9.888us         0.02%       9.888us       9.888us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us       7.552us         0.02%       7.552us       7.552us             1  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       6.528us         0.01%       6.528us       3.264us             2  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       6.368us         0.01%       6.368us       1.274us             5  
+                                          _compact_rows         0.00%       0.000us         0.00%       0.000us       0.000us       4.992us         0.01%       4.992us       4.992us             1  
+void (anonymous namespace)::elementwise_kernel_with_...         0.00%       0.000us         0.00%       0.000us       0.000us       4.992us         0.01%       4.992us       0.832us             6  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       2.976us         0.01%       2.976us       1.488us             2  
+void at::native::vectorized_gather_kernel<16, long>(...         0.00%       0.000us         0.00%       0.000us       0.000us       2.848us         0.01%       2.848us       2.848us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.208us         0.00%       2.208us       2.208us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.112us         0.00%       2.112us       2.112us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       2.112us         0.00%       2.112us       2.112us             1  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.080us         0.00%       2.080us       1.040us             2  
+void at::native::reduce_kernel<512, 1, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us       2.016us         0.00%       2.016us       2.016us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.952us         0.00%       1.952us       0.976us             2  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.888us         0.00%       1.888us       1.888us             1  
+                                            _begin_step         0.00%       0.000us         0.00%       0.000us       0.000us       1.760us         0.00%       1.760us       1.760us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       1.760us         0.00%       1.760us       1.760us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.536us         0.00%       1.536us       1.536us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.536us         0.00%       1.536us       1.536us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.376us         0.00%       1.376us       1.376us             1  
+void at_cuda_detail::cub::DeviceScanKernel<at_cuda_d...         0.00%       0.000us         0.00%       0.000us       0.000us       1.376us         0.00%       1.376us       1.376us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.152us         0.00%       1.152us       1.152us             1  
+void gemmk1_kernel<int, float, 256, 5, false, false,...         0.00%       0.000us         0.00%       0.000us       0.000us       1.152us         0.00%       1.152us       1.152us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.088us         0.00%       1.088us       1.088us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       1.056us         0.00%       1.056us       1.056us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       0.864us         0.00%       0.864us       0.864us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       0.832us         0.00%       0.832us       0.832us             1  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 45.607ms
+Self CUDA time total: 47.577ms
+
+attention_tied_gate 4: 0.046s, loss 3.552990
+attention_tied_gate 5: 0.045s, loss 3.195922
+B 45.338565949350595 {'forward_loss': 14.029727935791016, 'backward_with_gradient_release': 28.87665557861328, 'optimizer_after_backward': 2.281615972518921}
+attention_tied_gate 1: 0.151s, loss 2.163560
+attention_tied_gate 2: 0.096s, loss 3.556122
+attention_tied_gate 3: 0.096s, loss 3.128956
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                  _weight_gradient_adam         0.00%       0.000us         0.00%       0.000us       0.000us      18.396ms        34.95%      18.396ms     162.799us           113  
+                                           _amax_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       7.319ms        13.90%       7.319ms      32.674us           224  
+                                             _dx_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       6.712ms        12.75%       6.712ms     119.855us            56  
+                                                _cast2d         0.00%       0.000us         0.00%       0.000us       0.000us       3.146ms         5.98%       3.146ms      14.043us           224  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize64x...         0.00%       0.000us         0.00%       0.000us       0.000us       2.608ms         4.95%       2.608ms      93.138us            28  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize32x...         0.00%       0.000us         0.00%       0.000us       0.000us       2.003ms         3.81%       2.003ms      71.537us            28  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us       1.509ms         2.87%       1.509ms      26.951us            56  
+ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f...         0.00%       0.000us         0.00%       0.000us       0.000us       1.459ms         2.77%       1.459ms       1.459ms             1  
+ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_3...         0.00%       0.000us         0.00%       0.000us       0.000us       1.444ms         2.74%       1.444ms       1.444ms             1  
+void pytorch_flash::flash_bwd_dq_dk_dv_loop_seqk_par...         0.00%       0.000us         0.00%       0.000us       0.000us       1.214ms         2.31%       1.214ms      43.343us            28  
+                                         _packed_swiglu         0.00%       0.000us         0.00%       0.000us       0.000us       1.064ms         2.02%       1.064ms      18.993us            56  
+ampere_bf16_s1688gemm_bf16_128x64_sliced1x2_ldg8_rel...         0.00%       0.000us         0.00%       0.000us       0.000us     762.791us         1.45%     762.791us      27.243us            28  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us     645.063us         1.23%     645.063us      23.038us            28  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     611.849us         1.16%     611.849us      10.734us            57  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     486.308us         0.92%     486.308us       5.789us            84  
+                              _rms_norm_backward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     467.108us         0.89%     467.108us       8.195us            57  
+void pytorch_flash::flash_fwd_splitkv_kernel<Flash_f...         0.00%       0.000us         0.00%       0.000us       0.000us     461.544us         0.88%     461.544us      16.484us            28  
+void at::native::vectorized_elementwise_kernel<2, at...         0.00%       0.000us         0.00%       0.000us       0.000us     455.819us         0.87%     455.819us       3.896us           117  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     400.230us         0.76%     400.230us       3.573us           112  
+                                     _loss_and_gradient         0.00%       0.000us         0.00%       0.000us       0.000us     290.659us         0.55%     290.659us     290.659us             1  
+                                      _local_statistics         0.00%       0.000us         0.00%       0.000us       0.000us     191.810us         0.36%     191.810us     191.810us             1  
+void pytorch_flash::flash_fwd_splitkv_combine_kernel...         0.00%       0.000us         0.00%       0.000us       0.000us     156.194us         0.30%     156.194us       5.578us            28  
+                               _rms_norm_forward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     126.658us         0.24%     126.658us       2.222us            57  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     111.939us         0.21%     111.939us       1.999us            56  
+                                           _triton_rope         0.00%       0.000us         0.00%       0.000us       0.000us     110.270us         0.21%     110.270us       1.969us            56  
+void pytorch_flash::flash_bwd_dot_do_o_kernel<true, ...         0.00%       0.000us         0.00%       0.000us       0.000us     107.330us         0.20%     107.330us       3.833us            28  
+void pytorch_flash::flash_bwd_convert_dq_kernel<Flas...         0.00%       0.000us         0.00%       0.000us       0.000us      90.302us         0.17%      90.302us       3.225us            28  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      61.506us         0.12%      61.506us       1.042us            59  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us      61.247us         0.12%      61.247us       2.187us            28  
+                                       Memset (Unknown)         0.00%       0.000us         0.00%       0.000us       0.000us      59.803us         0.11%      59.803us       0.704us            85  
+void at::native::radixSortKVInPlace<-2, -1, 32, 32, ...         0.00%       0.000us         0.00%       0.000us       0.000us      19.104us         0.04%      19.104us      19.104us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us      11.136us         0.02%      11.136us       3.712us             3  
+                                        _scale_gradient         0.00%       0.000us         0.00%       0.000us       0.000us       9.888us         0.02%       9.888us       9.888us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us       7.840us         0.01%       7.840us       7.840us             1  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       6.560us         0.01%       6.560us       1.312us             5  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       6.528us         0.01%       6.528us       3.264us             2  
+void (anonymous namespace)::elementwise_kernel_with_...         0.00%       0.000us         0.00%       0.000us       0.000us       5.183us         0.01%       5.183us       0.864us             6  
+                                          _compact_rows         0.00%       0.000us         0.00%       0.000us       0.000us       5.120us         0.01%       5.120us       5.120us             1  
+void at::native::vectorized_gather_kernel<16, long>(...         0.00%       0.000us         0.00%       0.000us       0.000us       3.009us         0.01%       3.009us       3.009us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       2.944us         0.01%       2.944us       1.472us             2  
+void at::native::reduce_kernel<512, 1, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us       2.240us         0.00%       2.240us       2.240us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.208us         0.00%       2.208us       2.208us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.144us         0.00%       2.144us       2.144us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       2.080us         0.00%       2.080us       2.080us             1  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.048us         0.00%       2.048us       1.024us             2  
+                                            _begin_step         0.00%       0.000us         0.00%       0.000us       0.000us       1.984us         0.00%       1.984us       1.984us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.952us         0.00%       1.952us       0.976us             2  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.888us         0.00%       1.888us       1.888us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       1.760us         0.00%       1.760us       1.760us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.504us         0.00%       1.504us       1.504us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.504us         0.00%       1.504us       1.504us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.376us         0.00%       1.376us       1.376us             1  
+void at_cuda_detail::cub::DeviceScanKernel<at_cuda_d...         0.00%       0.000us         0.00%       0.000us       0.000us       1.345us         0.00%       1.345us       1.345us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.152us         0.00%       1.152us       1.152us             1  
+void gemmk1_kernel<int, float, 256, 5, false, false,...         0.00%       0.000us         0.00%       0.000us       0.000us       1.152us         0.00%       1.152us       1.152us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.087us         0.00%       1.087us       1.087us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       1.055us         0.00%       1.055us       1.055us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       0.896us         0.00%       0.896us       0.896us             1  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 49.789ms
+Self CUDA time total: 52.642ms
+
+attention_tied_gate 4: 0.050s, loss 3.550311
+attention_tied_gate 5: 0.049s, loss 3.204003
+C 49.42802409641445 {'forward_loss': 13.995488166809082, 'backward_with_gradient_release': 33.0021915435791, 'optimizer_after_backward': 2.279231905937195}
+attention_tied_gate 1: 0.146s, loss 2.163560
+attention_tied_gate 2: 0.097s, loss 3.546510
+attention_tied_gate 3: 0.097s, loss 3.128742
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                  _weight_gradient_adam         0.00%       0.000us         0.00%       0.000us       0.000us      17.188ms        32.99%      17.188ms     152.107us           113  
+                                           _amax_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       7.224ms        13.86%       7.224ms      32.248us           224  
+                                             _dx_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       6.724ms        12.90%       6.724ms     120.068us            56  
+                                                _cast2d         0.00%       0.000us         0.00%       0.000us       0.000us       3.933ms         7.55%       3.933ms      17.556us           224  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize64x...         0.00%       0.000us         0.00%       0.000us       0.000us       2.607ms         5.00%       2.607ms      93.115us            28  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize32x...         0.00%       0.000us         0.00%       0.000us       0.000us       2.013ms         3.86%       2.013ms      71.880us            28  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us       1.526ms         2.93%       1.526ms      27.257us            56  
+ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f...         0.00%       0.000us         0.00%       0.000us       0.000us       1.460ms         2.80%       1.460ms       1.460ms             1  
+ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_3...         0.00%       0.000us         0.00%       0.000us       0.000us       1.446ms         2.78%       1.446ms       1.446ms             1  
+void pytorch_flash::flash_bwd_dq_dk_dv_loop_seqk_par...         0.00%       0.000us         0.00%       0.000us       0.000us       1.198ms         2.30%       1.198ms      42.782us            28  
+                                         _packed_swiglu         0.00%       0.000us         0.00%       0.000us       0.000us       1.076ms         2.06%       1.076ms      19.206us            56  
+ampere_bf16_s1688gemm_bf16_128x64_sliced1x2_ldg8_rel...         0.00%       0.000us         0.00%       0.000us       0.000us     763.558us         1.47%     763.558us      27.270us            28  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us     636.454us         1.22%     636.454us      22.730us            28  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     533.350us         1.02%     533.350us       9.357us            57  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     488.555us         0.94%     488.555us       5.816us            84  
+                              _rms_norm_backward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     466.115us         0.89%     466.115us       8.177us            57  
+void pytorch_flash::flash_fwd_splitkv_kernel<Flash_f...         0.00%       0.000us         0.00%       0.000us       0.000us     461.321us         0.89%     461.321us      16.476us            28  
+void at::native::vectorized_elementwise_kernel<2, at...         0.00%       0.000us         0.00%       0.000us       0.000us     448.005us         0.86%     448.005us       3.829us           117  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     413.859us         0.79%     413.859us       3.695us           112  
+                                     _loss_and_gradient         0.00%       0.000us         0.00%       0.000us       0.000us     289.251us         0.56%     289.251us     289.251us             1  
+                                      _local_statistics         0.00%       0.000us         0.00%       0.000us       0.000us     191.682us         0.37%     191.682us     191.682us             1  
+void pytorch_flash::flash_fwd_splitkv_combine_kernel...         0.00%       0.000us         0.00%       0.000us       0.000us     156.100us         0.30%     156.100us       5.575us            28  
+                               _rms_norm_forward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     140.543us         0.27%     140.543us       2.466us            57  
+                                           _triton_rope         0.00%       0.000us         0.00%       0.000us       0.000us     120.610us         0.23%     120.610us       2.154us            56  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     113.791us         0.22%     113.791us       2.032us            56  
+void pytorch_flash::flash_bwd_dot_do_o_kernel<true, ...         0.00%       0.000us         0.00%       0.000us       0.000us     108.737us         0.21%     108.737us       3.883us            28  
+void pytorch_flash::flash_bwd_convert_dq_kernel<Flas...         0.00%       0.000us         0.00%       0.000us       0.000us      88.286us         0.17%      88.286us       3.153us            28  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us      61.279us         0.12%      61.279us       2.189us            28  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      59.777us         0.11%      59.777us       1.013us            59  
+                                       Memset (Unknown)         0.00%       0.000us         0.00%       0.000us       0.000us      59.584us         0.11%      59.584us       0.701us            85  
+void at::native::radixSortKVInPlace<-2, -1, 32, 32, ...         0.00%       0.000us         0.00%       0.000us       0.000us      19.105us         0.04%      19.105us      19.105us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us      11.328us         0.02%      11.328us       3.776us             3  
+                                        _scale_gradient         0.00%       0.000us         0.00%       0.000us       0.000us       9.888us         0.02%       9.888us       9.888us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us       7.872us         0.02%       7.872us       7.872us             1  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       6.464us         0.01%       6.464us       3.232us             2  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       6.336us         0.01%       6.336us       1.267us             5  
+void (anonymous namespace)::elementwise_kernel_with_...         0.00%       0.000us         0.00%       0.000us       0.000us       5.024us         0.01%       5.024us       0.837us             6  
+                                          _compact_rows         0.00%       0.000us         0.00%       0.000us       0.000us       4.801us         0.01%       4.801us       4.801us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       2.976us         0.01%       2.976us       1.488us             2  
+void at::native::vectorized_gather_kernel<16, long>(...         0.00%       0.000us         0.00%       0.000us       0.000us       2.880us         0.01%       2.880us       2.880us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.208us         0.00%       2.208us       2.208us             1  
+void at::native::reduce_kernel<512, 1, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us       2.112us         0.00%       2.112us       2.112us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       2.112us         0.00%       2.112us       2.112us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.111us         0.00%       2.111us       2.111us             1  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.017us         0.00%       2.017us       1.009us             2  
+                                            _begin_step         0.00%       0.000us         0.00%       0.000us       0.000us       1.984us         0.00%       1.984us       1.984us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.952us         0.00%       1.952us       0.976us             2  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.856us         0.00%       1.856us       1.856us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       1.760us         0.00%       1.760us       1.760us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.536us         0.00%       1.536us       1.536us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.536us         0.00%       1.536us       1.536us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.408us         0.00%       1.408us       1.408us             1  
+void at_cuda_detail::cub::DeviceScanKernel<at_cuda_d...         0.00%       0.000us         0.00%       0.000us       0.000us       1.344us         0.00%       1.344us       1.344us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.248us         0.00%       1.248us       1.248us             1  
+void gemmk1_kernel<int, float, 256, 5, false, false,...         0.00%       0.000us         0.00%       0.000us       0.000us       1.153us         0.00%       1.153us       1.153us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.056us         0.00%       1.056us       1.056us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       1.024us         0.00%       1.024us       1.024us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       0.897us         0.00%       0.897us       0.897us             1  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 49.911ms
+Self CUDA time total: 52.105ms
+
+attention_tied_gate 4: 0.050s, loss 3.542417
+attention_tied_gate 5: 0.049s, loss 3.198306
+D 49.49692403897643 {'forward_loss': 14.369919776916504, 'backward_with_gradient_release': 32.619808197021484, 'optimizer_after_backward': 2.282415986061096}
+attention_tied_gate 1: 0.145s, loss 2.163426
+attention_tied_gate 2: 0.097s, loss 3.565306
+attention_tied_gate 3: 0.087s, loss 3.128452
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                  _weight_gradient_adam         0.00%       0.000us         0.00%       0.000us       0.000us      19.937ms        46.28%      19.937ms     176.435us           113  
+sm89_xmma_gemm_e4m3e5m2bf16_e4m3e5m2f32_f32_tn_n_til...         0.00%       0.000us         0.00%       0.000us       0.000us       3.417ms         7.93%       3.417ms     122.045us            28  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize64x...         0.00%       0.000us         0.00%       0.000us       0.000us       2.629ms         6.10%       2.629ms      93.893us            28  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize32x...         0.00%       0.000us         0.00%       0.000us       0.000us       2.032ms         4.72%       2.032ms      72.554us            28  
+                                             _dx_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       1.700ms         3.95%       1.700ms      60.714us            28  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us       1.516ms         3.52%       1.516ms      27.070us            56  
+ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f...         0.00%       0.000us         0.00%       0.000us       0.000us       1.462ms         3.39%       1.462ms       1.462ms             1  
+ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_3...         0.00%       0.000us         0.00%       0.000us       0.000us       1.448ms         3.36%       1.448ms       1.448ms             1  
+void pytorch_flash::flash_bwd_dq_dk_dv_loop_seqk_par...         0.00%       0.000us         0.00%       0.000us       0.000us       1.207ms         2.80%       1.207ms      43.119us            28  
+                                     _swiglu_back_quant         0.00%       0.000us         0.00%       0.000us       0.000us       1.167ms         2.71%       1.167ms      41.687us            28  
+ampere_bf16_s1688gemm_bf16_128x64_sliced1x2_ldg8_rel...         0.00%       0.000us         0.00%       0.000us       0.000us     752.394us         1.75%     752.394us      26.871us            28  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us     638.343us         1.48%     638.343us      22.798us            28  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     537.383us         1.25%     537.383us       6.397us            84  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     518.890us         1.20%     518.890us       9.103us            57  
+                              _rms_norm_backward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     504.517us         1.17%     504.517us       8.851us            57  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     494.341us         1.15%     494.341us       5.885us            84  
+void pytorch_flash::flash_fwd_splitkv_kernel<Flash_f...         0.00%       0.000us         0.00%       0.000us       0.000us     464.072us         1.08%     464.072us      16.574us            28  
+void at::native::vectorized_elementwise_kernel<2, at...         0.00%       0.000us         0.00%       0.000us       0.000us     363.556us         0.84%     363.556us       3.107us           117  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     352.233us         0.82%     352.233us       3.145us           112  
+                                          _swiglu_quant         0.00%       0.000us         0.00%       0.000us       0.000us     306.213us         0.71%     306.213us      10.936us            28  
+                                     _loss_and_gradient         0.00%       0.000us         0.00%       0.000us       0.000us     290.659us         0.67%     290.659us     290.659us             1  
+                                      _local_statistics         0.00%       0.000us         0.00%       0.000us       0.000us     191.778us         0.45%     191.778us     191.778us             1  
+void pytorch_flash::flash_fwd_splitkv_combine_kernel...         0.00%       0.000us         0.00%       0.000us       0.000us     167.205us         0.39%     167.205us       5.972us            28  
+                                                _cast2d         0.00%       0.000us         0.00%       0.000us       0.000us     161.888us         0.38%     161.888us       2.891us            56  
+                               _rms_norm_forward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     130.335us         0.30%     130.335us       2.287us            57  
+                                           _triton_rope         0.00%       0.000us         0.00%       0.000us       0.000us     109.636us         0.25%     109.636us       1.958us            56  
+void pytorch_flash::flash_bwd_dot_do_o_kernel<true, ...         0.00%       0.000us         0.00%       0.000us       0.000us     106.081us         0.25%     106.081us       3.789us            28  
+void pytorch_flash::flash_bwd_convert_dq_kernel<Flas...         0.00%       0.000us         0.00%       0.000us       0.000us      93.346us         0.22%      93.346us       3.334us            28  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      92.994us         0.22%      92.994us       3.207us            29  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us      61.346us         0.14%      61.346us       2.191us            28  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      60.001us         0.14%      60.001us       1.017us            59  
+                                       Memset (Unknown)         0.00%       0.000us         0.00%       0.000us       0.000us      59.297us         0.14%      59.297us       0.698us            85  
+void at::native::radixSortKVInPlace<-2, -1, 32, 32, ...         0.00%       0.000us         0.00%       0.000us       0.000us      19.072us         0.04%      19.072us      19.072us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us      10.784us         0.03%      10.784us       3.595us             3  
+                                        _scale_gradient         0.00%       0.000us         0.00%       0.000us       0.000us       9.921us         0.02%       9.921us       9.921us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us       8.417us         0.02%       8.417us       8.417us             1  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       6.496us         0.02%       6.496us       3.248us             2  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       6.336us         0.01%       6.336us       1.267us             5  
+void (anonymous namespace)::elementwise_kernel_with_...         0.00%       0.000us         0.00%       0.000us       0.000us       4.992us         0.01%       4.992us       0.832us             6  
+                                          _compact_rows         0.00%       0.000us         0.00%       0.000us       0.000us       4.896us         0.01%       4.896us       4.896us             1  
+void at::native::vectorized_gather_kernel<16, long>(...         0.00%       0.000us         0.00%       0.000us       0.000us       3.040us         0.01%       3.040us       3.040us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       2.976us         0.01%       2.976us       1.488us             2  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.208us         0.01%       2.208us       2.208us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.112us         0.00%       2.112us       2.112us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       2.112us         0.00%       2.112us       2.112us             1  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.016us         0.00%       2.016us       1.008us             2  
+void at::native::reduce_kernel<512, 1, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us       2.016us         0.00%       2.016us       2.016us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.920us         0.00%       1.920us       0.960us             2  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.856us         0.00%       1.856us       1.856us             1  
+                                            _begin_step         0.00%       0.000us         0.00%       0.000us       0.000us       1.792us         0.00%       1.792us       1.792us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       1.760us         0.00%       1.760us       1.760us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.568us         0.00%       1.568us       1.568us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.472us         0.00%       1.472us       1.472us             1  
+void at_cuda_detail::cub::DeviceScanKernel<at_cuda_d...         0.00%       0.000us         0.00%       0.000us       0.000us       1.376us         0.00%       1.376us       1.376us             1  
+void gemmk1_kernel<int, float, 256, 5, false, false,...         0.00%       0.000us         0.00%       0.000us       0.000us       1.152us         0.00%       1.152us       1.152us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.152us         0.00%       1.152us       1.152us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.056us         0.00%       1.056us       1.056us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       1.024us         0.00%       1.024us       1.024us             1  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 41.053ms
+Self CUDA time total: 43.080ms
+
+attention_tied_gate 4: 0.041s, loss 3.552231
+attention_tied_gate 5: 0.040s, loss 3.199920
+E 40.720665361732244 {'forward_loss': 9.597407817840576, 'backward_with_gradient_release': 28.61990451812744, 'optimizer_after_backward': 2.2831199169158936}
+attention_tied_gate 1: 0.161s, loss 2.169053
+attention_tied_gate 2: 0.102s, loss 3.559414
+attention_tied_gate 3: 0.101s, loss 3.129150
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                  _weight_gradient_adam         0.00%       0.000us         0.00%       0.000us       0.000us      19.879ms        47.01%      19.879ms     175.922us           113  
+sm89_xmma_gemm_e4m3e5m2bf16_e4m3e5m2f32_f32_tn_n_til...         0.00%       0.000us         0.00%       0.000us       0.000us       3.419ms         8.09%       3.419ms     122.110us            28  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize64x...         0.00%       0.000us         0.00%       0.000us       0.000us       2.982ms         7.05%       2.982ms      53.254us            56  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize32x...         0.00%       0.000us         0.00%       0.000us       0.000us       2.423ms         5.73%       2.423ms      43.261us            56  
+                                             _dx_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       2.347ms         5.55%       2.347ms      41.904us            56  
+ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f...         0.00%       0.000us         0.00%       0.000us       0.000us       1.459ms         3.45%       1.459ms       1.459ms             1  
+ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_3...         0.00%       0.000us         0.00%       0.000us       0.000us       1.448ms         3.42%       1.448ms       1.448ms             1  
+void pytorch_flash::flash_bwd_dq_dk_dv_loop_seqk_par...         0.00%       0.000us         0.00%       0.000us       0.000us       1.244ms         2.94%       1.244ms      44.430us            28  
+                                     _swiglu_back_quant         0.00%       0.000us         0.00%       0.000us       0.000us       1.162ms         2.75%       1.162ms      41.501us            28  
+                              _rms_norm_backward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     559.045us         1.32%     559.045us       9.808us            57  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     538.727us         1.27%     538.727us       6.413us            84  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     520.104us         1.23%     520.104us       9.125us            57  
+                                                _cast2d         0.00%       0.000us         0.00%       0.000us       0.000us     495.177us         1.17%     495.177us       2.947us           168  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     465.350us         1.10%     465.350us       5.540us            84  
+void pytorch_flash::flash_fwd_splitkv_kernel<Flash_f...         0.00%       0.000us         0.00%       0.000us       0.000us     459.684us         1.09%     459.684us      16.417us            28  
+sm89_xmma_gemm_e4m3e5m2bf16_e4m3e5m2f32_f32_tn_n_til...         0.00%       0.000us         0.00%       0.000us       0.000us     415.301us         0.98%     415.301us      14.832us            28  
+void at::native::vectorized_elementwise_kernel<2, at...         0.00%       0.000us         0.00%       0.000us       0.000us     377.862us         0.89%     377.862us       3.230us           117  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     357.543us         0.85%     357.543us       3.192us           112  
+                                          _swiglu_quant         0.00%       0.000us         0.00%       0.000us       0.000us     306.308us         0.72%     306.308us      10.940us            28  
+                                     _loss_and_gradient         0.00%       0.000us         0.00%       0.000us       0.000us     290.371us         0.69%     290.371us     290.371us             1  
+                                      _local_statistics         0.00%       0.000us         0.00%       0.000us       0.000us     191.906us         0.45%     191.906us     191.906us             1  
+void pytorch_flash::flash_fwd_splitkv_combine_kernel...         0.00%       0.000us         0.00%       0.000us       0.000us     156.546us         0.37%     156.546us       5.591us            28  
+void pytorch_flash::flash_bwd_dot_do_o_kernel<true, ...         0.00%       0.000us         0.00%       0.000us       0.000us     153.219us         0.36%     153.219us       5.472us            28  
+                               _rms_norm_forward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     124.004us         0.29%     124.004us       2.176us            57  
+                                           _triton_rope         0.00%       0.000us         0.00%       0.000us       0.000us     113.060us         0.27%     113.060us       2.019us            56  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      94.880us         0.22%      94.880us       3.272us            29  
+void pytorch_flash::flash_bwd_convert_dq_kernel<Flas...         0.00%       0.000us         0.00%       0.000us       0.000us      70.272us         0.17%      70.272us       2.510us            28  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us      61.348us         0.15%      61.348us       2.191us            28  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      59.874us         0.14%      59.874us       1.015us            59  
+void at::native::radixSortKVInPlace<-2, -1, 32, 32, ...         0.00%       0.000us         0.00%       0.000us       0.000us      19.104us         0.05%      19.104us      19.104us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us      10.528us         0.02%      10.528us       3.509us             3  
+                                        _scale_gradient         0.00%       0.000us         0.00%       0.000us       0.000us       9.921us         0.02%       9.921us       9.921us             1  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       7.616us         0.02%       7.616us       3.808us             2  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us       7.328us         0.02%       7.328us       7.328us             1  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       6.430us         0.02%       6.430us       1.286us             5  
+void (anonymous namespace)::elementwise_kernel_with_...         0.00%       0.000us         0.00%       0.000us       0.000us       5.184us         0.01%       5.184us       0.864us             6  
+                                          _compact_rows         0.00%       0.000us         0.00%       0.000us       0.000us       4.960us         0.01%       4.960us       4.960us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       3.168us         0.01%       3.168us       1.584us             2  
+void at::native::vectorized_gather_kernel<16, long>(...         0.00%       0.000us         0.00%       0.000us       0.000us       3.136us         0.01%       3.136us       3.136us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.496us         0.01%       2.496us       2.496us             1  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.400us         0.01%       2.400us       1.200us             2  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.336us         0.01%       2.336us       2.336us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       2.176us         0.01%       2.176us       2.176us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       2.080us         0.00%       2.080us       2.080us             1  
+void at::native::reduce_kernel<512, 1, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us       2.048us         0.00%       2.048us       2.048us             1  
+                                            _begin_step         0.00%       0.000us         0.00%       0.000us       0.000us       2.016us         0.00%       2.016us       2.016us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.920us         0.00%       1.920us       0.960us             2  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       1.760us         0.00%       1.760us       1.760us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.696us         0.00%       1.696us       1.696us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.568us         0.00%       1.568us       1.568us             1  
+void at_cuda_detail::cub::DeviceScanKernel<at_cuda_d...         0.00%       0.000us         0.00%       0.000us       0.000us       1.344us         0.00%       1.344us       1.344us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.344us         0.00%       1.344us       1.344us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.312us         0.00%       1.312us       1.312us             1  
+void gemmk1_kernel<int, float, 256, 5, false, false,...         0.00%       0.000us         0.00%       0.000us       0.000us       1.152us         0.00%       1.152us       1.152us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.088us         0.00%       1.088us       1.088us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       1.056us         0.00%       1.056us       1.056us             1  
+                                       Memset (Unknown)         0.00%       0.000us         0.00%       0.000us       0.000us       0.929us         0.00%       0.929us       0.929us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       0.896us         0.00%       0.896us       0.896us             1  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 40.523ms
+Self CUDA time total: 42.285ms
+
+attention_tied_gate 4: 0.041s, loss 3.560612
+attention_tied_gate 5: 0.040s, loss 3.204925
+F 40.16635031439364 {'forward_loss': 9.329103946685791, 'backward_with_gradient_release': 28.331520080566406, 'optimizer_after_backward': 2.2868319749832153}
+attention_tied_gate 1: 0.161s, loss 2.179005
+attention_tied_gate 2: 0.102s, loss 3.566306
+attention_tied_gate 3: 0.101s, loss 3.142323
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                  _weight_gradient_adam         0.00%       0.000us         0.00%       0.000us       0.000us      20.161ms        48.53%      20.161ms     178.419us           113  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize64x...         0.00%       0.000us         0.00%       0.000us       0.000us       3.700ms         8.91%       3.700ms      64.916us            57  
+                                             _dx_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       3.455ms         8.32%       3.455ms      60.610us            57  
+sm89_xmma_gemm_e4m3e5m2bf16_e4m3e5m2f32_f32_tn_n_til...         0.00%       0.000us         0.00%       0.000us       0.000us       3.414ms         8.22%       3.414ms     121.927us            28  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize32x...         0.00%       0.000us         0.00%       0.000us       0.000us       2.419ms         5.82%       2.419ms      43.205us            56  
+void pytorch_flash::flash_bwd_dq_dk_dv_loop_seqk_par...         0.00%       0.000us         0.00%       0.000us       0.000us       1.245ms         3.00%       1.245ms      44.466us            28  
+                                     _swiglu_back_quant         0.00%       0.000us         0.00%       0.000us       0.000us       1.163ms         2.80%       1.163ms      41.547us            28  
+                              _rms_norm_backward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     566.472us         1.36%     566.472us       9.938us            57  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     526.569us         1.27%     526.569us       6.269us            84  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     522.855us         1.26%     522.855us       9.173us            57  
+                                                _cast2d         0.00%       0.000us         0.00%       0.000us       0.000us     504.743us         1.22%     504.743us       2.987us           169  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     466.566us         1.12%     466.566us       5.554us            84  
+void pytorch_flash::flash_fwd_splitkv_kernel<Flash_f...         0.00%       0.000us         0.00%       0.000us       0.000us     461.641us         1.11%     461.641us      16.487us            28  
+sm89_xmma_gemm_e4m3e5m2bf16_e4m3e5m2f32_f32_tn_n_til...         0.00%       0.000us         0.00%       0.000us       0.000us     415.686us         1.00%     415.686us      14.846us            28  
+void at::native::vectorized_elementwise_kernel<2, at...         0.00%       0.000us         0.00%       0.000us       0.000us     372.554us         0.90%     372.554us       3.184us           117  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     368.582us         0.89%     368.582us       3.291us           112  
+                                          _swiglu_quant         0.00%       0.000us         0.00%       0.000us       0.000us     307.393us         0.74%     307.393us      10.978us            28  
+                                     _loss_and_gradient         0.00%       0.000us         0.00%       0.000us       0.000us     290.819us         0.70%     290.819us     290.819us             1  
+                                      _local_statistics         0.00%       0.000us         0.00%       0.000us       0.000us     200.514us         0.48%     200.514us     200.514us             1  
+void pytorch_flash::flash_fwd_splitkv_combine_kernel...         0.00%       0.000us         0.00%       0.000us       0.000us     156.867us         0.38%     156.867us       5.602us            28  
+void pytorch_flash::flash_bwd_dot_do_o_kernel<true, ...         0.00%       0.000us         0.00%       0.000us       0.000us     156.322us         0.38%     156.322us       5.583us            28  
+                               _rms_norm_forward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     121.635us         0.29%     121.635us       2.134us            57  
+                                           _triton_rope         0.00%       0.000us         0.00%       0.000us       0.000us     114.532us         0.28%     114.532us       2.045us            56  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     100.736us         0.24%     100.736us       3.474us            29  
+void pytorch_flash::flash_bwd_convert_dq_kernel<Flas...         0.00%       0.000us         0.00%       0.000us       0.000us      70.433us         0.17%      70.433us       2.515us            28  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us      61.440us         0.15%      61.440us       2.194us            28  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      59.777us         0.14%      59.777us       1.013us            59  
+                                          _split_reduce         0.00%       0.000us         0.00%       0.000us       0.000us      24.768us         0.06%      24.768us      24.768us             1  
+void at::native::radixSortKVInPlace<-2, -1, 32, 32, ...         0.00%       0.000us         0.00%       0.000us       0.000us      19.072us         0.05%      19.072us      19.072us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us      11.712us         0.03%      11.712us       3.904us             3  
+                                        _scale_gradient         0.00%       0.000us         0.00%       0.000us       0.000us      10.080us         0.02%      10.080us      10.080us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us       7.744us         0.02%       7.744us       7.744us             1  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       7.520us         0.02%       7.520us       3.760us             2  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       6.400us         0.02%       6.400us       1.280us             5  
+void (anonymous namespace)::elementwise_kernel_with_...         0.00%       0.000us         0.00%       0.000us       0.000us       5.088us         0.01%       5.088us       0.848us             6  
+                                          _compact_rows         0.00%       0.000us         0.00%       0.000us       0.000us       4.672us         0.01%       4.672us       4.672us             1  
+void at::native::vectorized_gather_kernel<16, long>(...         0.00%       0.000us         0.00%       0.000us       0.000us       3.328us         0.01%       3.328us       3.328us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       3.040us         0.01%       3.040us       1.520us             2  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       2.624us         0.01%       2.624us       2.624us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.528us         0.01%       2.528us       2.528us             1  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.432us         0.01%       2.432us       1.216us             2  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.336us         0.01%       2.336us       2.336us             1  
+                                            _begin_step         0.00%       0.000us         0.00%       0.000us       0.000us       2.112us         0.01%       2.112us       2.112us             1  
+void at::native::reduce_kernel<512, 1, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us       2.048us         0.00%       2.048us       2.048us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.985us         0.00%       1.985us       0.992us             2  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.888us         0.00%       1.888us       1.888us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       1.760us         0.00%       1.760us       1.760us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.664us         0.00%       1.664us       1.664us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.440us         0.00%       1.440us       1.440us             1  
+void at_cuda_detail::cub::DeviceScanKernel<at_cuda_d...         0.00%       0.000us         0.00%       0.000us       0.000us       1.344us         0.00%       1.344us       1.344us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.312us         0.00%       1.312us       1.312us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.217us         0.00%       1.217us       1.217us             1  
+void gemmk1_kernel<int, float, 256, 5, false, false,...         0.00%       0.000us         0.00%       0.000us       0.000us       1.153us         0.00%       1.153us       1.153us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       1.024us         0.00%       1.024us       1.024us             1  
+void at_cuda_detail::cub::DeviceScanInitKernel<at_cu...         0.00%       0.000us         0.00%       0.000us       0.000us       0.896us         0.00%       0.896us       0.896us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       0.864us         0.00%       0.864us       0.864us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       0.864us         0.00%       0.864us       0.864us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       0.800us         0.00%       0.800us       0.800us             1  
+                                        cudaMemcpyAsync         0.44%     176.000us         0.73%     290.312us     290.312us       0.000us         0.00%       0.000us       0.000us             1  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 39.768ms
+Self CUDA time total: 41.541ms
+
+attention_tied_gate 4: 0.040s, loss 3.563716
+attention_tied_gate 5: 0.039s, loss 3.206315
+G 39.42294116131961 {'forward_loss': 8.616080284118652, 'backward_with_gradient_release': 28.053471565246582, 'optimizer_after_backward': 2.5337599515914917}
+attention_tied_gate 1: 0.161s, loss 2.179005
+attention_tied_gate 2: 0.101s, loss 3.557729
+attention_tied_gate 3: 0.100s, loss 3.139645
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                  _weight_gradient_adam         0.00%       0.000us         0.00%       0.000us       0.000us      18.102ms        46.01%      18.102ms     160.193us           113  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize64x...         0.00%       0.000us         0.00%       0.000us       0.000us       3.701ms         9.41%       3.701ms      64.933us            57  
+                                             _dx_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       3.402ms         8.65%       3.402ms      59.681us            57  
+sm89_xmma_gemm_e4m3e5m2bf16_e4m3e5m2f32_f32_tn_n_til...         0.00%       0.000us         0.00%       0.000us       0.000us       3.390ms         8.62%       3.390ms     121.077us            28  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize32x...         0.00%       0.000us         0.00%       0.000us       0.000us       2.419ms         6.15%       2.419ms      43.204us            56  
+                                     _swiglu_back_quant         0.00%       0.000us         0.00%       0.000us       0.000us       1.264ms         3.21%       1.264ms      45.156us            28  
+void pytorch_flash::flash_bwd_dq_dk_dv_loop_seqk_par...         0.00%       0.000us         0.00%       0.000us       0.000us       1.221ms         3.10%       1.221ms      43.592us            28  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     515.016us         1.31%     515.016us       9.035us            57  
+                                                _cast2d         0.00%       0.000us         0.00%       0.000us       0.000us     502.506us         1.28%     502.506us       2.973us           169  
+                              _rms_norm_backward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     501.480us         1.27%     501.480us       8.798us            57  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     496.324us         1.26%     496.324us       5.909us            84  
+void pytorch_flash::flash_fwd_splitkv_kernel<Flash_f...         0.00%       0.000us         0.00%       0.000us       0.000us     460.868us         1.17%     460.868us      16.460us            28  
+void at::native::reduce_kernel<128, 4, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us     428.486us         1.09%     428.486us       5.101us            84  
+sm89_xmma_gemm_e4m3e5m2bf16_e4m3e5m2f32_f32_tn_n_til...         0.00%       0.000us         0.00%       0.000us       0.000us     412.517us         1.05%     412.517us      14.733us            28  
+void at::native::vectorized_elementwise_kernel<2, at...         0.00%       0.000us         0.00%       0.000us       0.000us     378.311us         0.96%     378.311us       3.233us           117  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     356.801us         0.91%     356.801us       3.186us           112  
+                                          _swiglu_quant         0.00%       0.000us         0.00%       0.000us       0.000us     307.458us         0.78%     307.458us      10.981us            28  
+                                     _loss_and_gradient         0.00%       0.000us         0.00%       0.000us       0.000us     289.955us         0.74%     289.955us     289.955us             1  
+                                      _local_statistics         0.00%       0.000us         0.00%       0.000us       0.000us     200.482us         0.51%     200.482us     200.482us             1  
+void pytorch_flash::flash_fwd_splitkv_combine_kernel...         0.00%       0.000us         0.00%       0.000us       0.000us     156.866us         0.40%     156.866us       5.602us            28  
+void pytorch_flash::flash_bwd_dot_do_o_kernel<true, ...         0.00%       0.000us         0.00%       0.000us       0.000us     147.041us         0.37%     147.041us       5.251us            28  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     125.250us         0.32%     125.250us       4.319us            29  
+                               _rms_norm_forward_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     122.014us         0.31%     122.014us       2.141us            57  
+                                           _triton_rope         0.00%       0.000us         0.00%       0.000us       0.000us     113.693us         0.29%     113.693us       2.030us            56  
+void pytorch_flash::flash_bwd_convert_dq_kernel<Flas...         0.00%       0.000us         0.00%       0.000us       0.000us      71.072us         0.18%      71.072us       2.538us            28  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us      61.568us         0.16%      61.568us       2.199us            28  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      60.002us         0.15%      60.002us       1.017us            59  
+                                          _split_reduce         0.00%       0.000us         0.00%       0.000us       0.000us      21.056us         0.05%      21.056us      21.056us             1  
+void at::native::radixSortKVInPlace<-2, -1, 32, 32, ...         0.00%       0.000us         0.00%       0.000us       0.000us      19.073us         0.05%      19.073us      19.073us             1  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us      11.264us         0.03%      11.264us       3.755us             3  
+                                        _scale_gradient         0.00%       0.000us         0.00%       0.000us       0.000us      10.080us         0.03%      10.080us      10.080us             1  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       8.768us         0.02%       8.768us       4.384us             2  
+void at::native::(anonymous namespace)::multi_tensor...         0.00%       0.000us         0.00%       0.000us       0.000us       8.032us         0.02%       8.032us       8.032us             1  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       6.431us         0.02%       6.431us       1.286us             5  
+void (anonymous namespace)::elementwise_kernel_with_...         0.00%       0.000us         0.00%       0.000us       0.000us       5.217us         0.01%       5.217us       0.869us             6  
+                                          _compact_rows         0.00%       0.000us         0.00%       0.000us       0.000us       4.992us         0.01%       4.992us       4.992us             1  
+void at::native::vectorized_gather_kernel<16, long>(...         0.00%       0.000us         0.00%       0.000us       0.000us       3.552us         0.01%       3.552us       3.552us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       3.328us         0.01%       3.328us       1.664us             2  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.464us         0.01%       2.464us       2.464us             1  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.272us         0.01%       2.272us       2.272us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       2.208us         0.01%       2.208us       2.208us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       2.176us         0.01%       2.176us       1.088us             2  
+                                            _begin_step         0.00%       0.000us         0.00%       0.000us       0.000us       2.144us         0.01%       2.144us       2.144us             1  
+void at::native::reduce_kernel<512, 1, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us       2.112us         0.01%       2.112us       2.112us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       2.080us         0.01%       2.080us       2.080us             1  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       2.016us         0.01%       2.016us       1.008us             2  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       1.984us         0.01%       1.984us       1.984us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.472us         0.00%       1.472us       1.472us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.440us         0.00%       1.440us       1.440us             1  
+void at_cuda_detail::cub::DeviceScanKernel<at_cuda_d...         0.00%       0.000us         0.00%       0.000us       0.000us       1.344us         0.00%       1.344us       1.344us             1  
+void gemmk1_kernel<int, float, 256, 5, false, false,...         0.00%       0.000us         0.00%       0.000us       0.000us       1.152us         0.00%       1.152us       1.152us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.120us         0.00%       1.120us       1.120us             1  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       1.088us         0.00%       1.088us       1.088us             1  
+void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       1.024us         0.00%       1.024us       1.024us             1  
+void at_cuda_detail::cub::DeviceScanInitKernel<at_cu...         0.00%       0.000us         0.00%       0.000us       0.000us       0.992us         0.00%       0.992us       0.992us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       0.896us         0.00%       0.896us       0.896us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       0.864us         0.00%       0.864us       0.864us             1  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       0.832us         0.00%       0.832us       0.832us             1  
+                                        cudaMemcpyAsync         0.47%     179.263us         0.76%     287.016us     287.016us       0.000us         0.00%       0.000us       0.000us             1  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 37.780ms
+Self CUDA time total: 39.342ms
+
+attention_tied_gate 4: 0.038s, loss 3.565181
+attention_tied_gate 5: 0.037s, loss 3.208398
+H 37.42390079423785 {'forward_loss': 8.615632057189941, 'backward_with_gradient_release': 26.05855941772461, 'optimizer_after_backward': 2.5315359830856323}

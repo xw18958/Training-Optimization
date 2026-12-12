@@ -1,0 +1,15 @@
+Native PyTorch under the same 2.5 GiB cap
+megatrain_original
+Step 1: 4.695 s (loss 12.28346)
+Step 2: 4.007 s (loss 11.46457)
+Step 3: 4.009 s (loss 10.64567)
+Step 4: 4.009 s (loss 9.88976)
+Step 5: 4.023 s (loss 9.13386)
+Step 6: 4.020 s (loss 8.44094)
+megatrain_fused_cpu
+Step 1: 2.885 s (loss 12.28346)
+Step 2: 2.437 s (loss 11.46457)
+Step 3: 2.443 s (loss 10.64567)
+Step 4: 2.436 s (loss 9.88976)
+Step 5: 2.428 s (loss 9.13386)
+Step 6: 2.433 s (loss 8.44094)

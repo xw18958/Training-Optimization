@@ -1,0 +1,7 @@
+<WORK_DIR>/sota_training.py:106: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `Qwen2RotaryEmbedding.__init__`.
+  model.model.rotary_emb = rotary_type(config, device=torch.device("cpu"))
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 490.50it/s]
+1.5b llmq_bf16
+Thread 0 exited with uncaught exception
+1.5b llmq_fp8
+Thread 0 exited with uncaught exception

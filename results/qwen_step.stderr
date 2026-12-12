@@ -1,0 +1,55 @@
+Downloading official Qwen2.5-1.5B checkpoint
+Checkpoint downloaded: 512 MiB
+Checkpoint downloaded: 1024 MiB
+Checkpoint downloaded: 1536 MiB
+Checkpoint downloaded: 2048 MiB
+Checkpoint downloaded: 2560 MiB
+Verified checkpoint. Comparing 1,543,714,304 FP32 parameters
+Native FP32 load exceeded the cap. Running one offloaded update.
+Traceback (most recent call last):
+  File "<WORK_DIR>/qwen_step.py", line 178, in <module>
+    main()
+    ~~~~^^
+  File "<WORK_DIR>/qwen_step.py", line 172, in main
+    "megatrain_fp32": check_step(model, tokens),
+                      ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<WORK_DIR>/qwen_step.py", line 89, in check_step
+    forward_loss, _, _ = engine.forward_and_backward(tokens, mask, tokens)
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORK_DIR>/upstream/infinity/model/cpu_master.py", line 1357, in forward_and_backward
+    loss_val, total_tokens, timing, _ = self._forward_and_backward_single_gpu(
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        ctx, input_ids, attention_mask, labels, 0,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pixel_values, **vision_kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<WORK_DIR>/upstream/infinity/model/cpu_master.py", line 1619, in _forward_and_backward_single_gpu
+    emb_out.backward(grad_hidden)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "<HOME>/miniconda3/envs/env1/lib/python3.13/site-packages/torch/_tensor.py", line 626, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<HOME>/miniconda3/envs/env1/lib/python3.13/site-packages/torch/autograd/__init__.py", line 347, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<HOME>/miniconda3/envs/env1/lib/python3.13/site-packages/torch/autograd/graph.py", line 823, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 892.00 MiB. GPU 0 has a total capacity of 23.63 GiB of which 19.80 GiB is free. Including non-PyTorch memory, this process has 3.80 GiB memory in use. 4.00 GiB allowed; Of the allocated memory 2.63 GiB is allocated by PyTorch, and 732.52 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

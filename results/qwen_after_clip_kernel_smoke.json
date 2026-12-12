@@ -1,0 +1,126 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "precision": "BF16 weights; FP8 matmuls in the designated variants",
+  "blas": "default",
+  "attention": "SDPA in every group",
+  "smoke": true,
+  "parameters": 1247488,
+  "batch_size": 1,
+  "sequence_length": 128,
+  "warmup_steps": 3,
+  "timed_steps": 2,
+  "quality_workload": null,
+  "evaluation_model": null,
+  "max_absolute_loss_difference": 0.00030803680419921875,
+  "results": {
+    "native": {
+      "optimizer": "adamw",
+      "gradient_release": false,
+      "flash_parameter_count": 0,
+      "flash_parameter_tensors": 0,
+      "bulk_parameter_tensors": 26,
+      "loss_implementation": "pytorch",
+      "liger_model_kernels": false,
+      "fp8_linear_layers": false,
+      "fp8_lm_head": false,
+      "packed_projections": false,
+      "fused_ffn_grad_adam": false,
+      "compiled_layers": false,
+      "cuda_graph_setup_seconds": null,
+      "separate_optimizer_stream": false,
+      "separate_lm_head_gradient": false,
+      "sparse_embedding_gradient": false,
+      "force_flash_attention": false,
+      "median_phase_ms": {},
+      "median_step_seconds": 0.007031857734546065,
+      "timed_step_seconds": [
+        0.007041192147880793,
+        0.007022523321211338
+      ],
+      "peak_allocated_mib": 75.509765625,
+      "peak_reserved_mib": 76.0,
+      "allocated_mib_by_step": [
+        74.53759765625,
+        75.509765625,
+        75.509765625,
+        75.509765625,
+        75.509765625
+      ],
+      "losses": [
+        5.648399829864502,
+        5.643942832946777,
+        5.639351844787598,
+        5.6345601081848145,
+        5.630091190338135
+      ],
+      "validation_loss_before": null,
+      "validation_loss_after": null,
+      "validation_batch_losses_after": null,
+      "updated_parameter_tensors": 26,
+      "changed_sampled_parameter_tensors": 21,
+      "initial_weight_sample_sha256": "cffbd14a9c9f591790b38ffff3c5c066a8d329141b29388c29093f1db6122310",
+      "optimizer_tensor_dtypes": [
+        "torch.bfloat16",
+        "torch.float32"
+      ],
+      "max_absolute_loss_difference": 0.0,
+      "passed_loss_tolerance": true
+    },
+    "hybrid_fused_grad_flash_ce_sparse_head_overlap_graph": {
+      "optimizer": "hybrid",
+      "gradient_release": true,
+      "flash_parameter_count": 1114112,
+      "flash_parameter_tensors": 7,
+      "bulk_parameter_tensors": 9,
+      "loss_implementation": "graph_ce",
+      "liger_model_kernels": true,
+      "fp8_linear_layers": false,
+      "fp8_lm_head": false,
+      "packed_projections": true,
+      "fused_ffn_grad_adam": true,
+      "compiled_layers": false,
+      "cuda_graph_setup_seconds": 0.030081559903919697,
+      "separate_optimizer_stream": true,
+      "separate_lm_head_gradient": true,
+      "sparse_embedding_gradient": true,
+      "force_flash_attention": true,
+      "median_phase_ms": {},
+      "median_step_seconds": 0.0002818014472723007,
+      "timed_step_seconds": [
+        0.00029473379254341125,
+        0.0002688691020011902
+      ],
+      "peak_allocated_mib": 423.65771484375,
+      "peak_reserved_mib": 430.0,
+      "allocated_mib_by_step": [
+        423.65771484375,
+        169.447265625,
+        169.447265625,
+        169.4482421875,
+        167.158203125
+      ],
+      "losses": [
+        5.6486968994140625,
+        5.6437668800354,
+        5.639043807983398,
+        5.63450813293457,
+        5.63012170791626
+      ],
+      "validation_loss_before": null,
+      "validation_loss_after": null,
+      "validation_batch_losses_after": null,
+      "updated_parameter_tensors": 16,
+      "changed_sampled_parameter_tensors": 11,
+      "initial_weight_sample_sha256": "cffbd14a9c9f591790b38ffff3c5c066a8d329141b29388c29093f1db6122310",
+      "optimizer_tensor_dtypes": [
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.int64",
+        "torch.int8",
+        "torch.uint8"
+      ],
+      "max_absolute_loss_difference": 0.00030803680419921875,
+      "passed_loss_tolerance": true
+    }
+  }
+}

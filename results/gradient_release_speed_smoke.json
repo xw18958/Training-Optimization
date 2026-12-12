@@ -1,0 +1,119 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "precision": "BF16 weights and model computation",
+  "attention": "SDPA in every group",
+  "smoke": true,
+  "parameters": 1247488,
+  "batch_size": 1,
+  "sequence_length": 128,
+  "warmup_steps": 1,
+  "timed_steps": 2,
+  "max_absolute_loss_difference": 0.0003943443298339844,
+  "results": {
+    "native": {
+      "optimizer": "adamw",
+      "gradient_release": false,
+      "flash_parameter_count": 0,
+      "flash_parameter_tensors": 0,
+      "bulk_parameter_tensors": 26,
+      "loss_implementation": "pytorch",
+      "median_step_seconds": 0.007449390133842826,
+      "timed_step_seconds": [
+        0.0077506122179329395,
+        0.007148168049752712
+      ],
+      "peak_allocated_mib": 75.5712890625,
+      "peak_reserved_mib": 78.0,
+      "allocated_mib_by_step": [
+        74.53662109375,
+        75.5712890625,
+        75.5712890625
+      ],
+      "losses": [
+        5.648399829864502,
+        5.643942832946777,
+        5.639351844787598
+      ],
+      "updated_parameter_tensors": 26,
+      "changed_sampled_parameter_tensors": 21,
+      "initial_weight_sample_sha256": "cffbd14a9c9f591790b38ffff3c5c066a8d329141b29388c29093f1db6122310",
+      "optimizer_tensor_dtypes": [
+        "torch.bfloat16",
+        "torch.float32"
+      ],
+      "max_absolute_loss_difference": 0.0
+    },
+    "hybrid_release": {
+      "optimizer": "hybrid",
+      "gradient_release": true,
+      "flash_parameter_count": 1114112,
+      "flash_parameter_tensors": 11,
+      "bulk_parameter_tensors": 15,
+      "loss_implementation": "pytorch",
+      "median_step_seconds": 0.00875610881485045,
+      "timed_step_seconds": [
+        0.00943788979202509,
+        0.00807432783767581
+      ],
+      "peak_allocated_mib": 326.8134765625,
+      "peak_reserved_mib": 330.0,
+      "allocated_mib_by_step": [
+        326.8134765625,
+        73.51123046875,
+        73.51123046875
+      ],
+      "losses": [
+        5.648399829864502,
+        5.643942832946777,
+        5.638957500457764
+      ],
+      "updated_parameter_tensors": 26,
+      "changed_sampled_parameter_tensors": 21,
+      "initial_weight_sample_sha256": "cffbd14a9c9f591790b38ffff3c5c066a8d329141b29388c29093f1db6122310",
+      "optimizer_tensor_dtypes": [
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.int64",
+        "torch.int8",
+        "torch.uint8"
+      ],
+      "max_absolute_loss_difference": 0.0003943443298339844
+    },
+    "hybrid_liger_ce_release": {
+      "optimizer": "hybrid",
+      "gradient_release": true,
+      "flash_parameter_count": 1114112,
+      "flash_parameter_tensors": 11,
+      "bulk_parameter_tensors": 15,
+      "loss_implementation": "liger_ce",
+      "median_step_seconds": 0.008549935650080442,
+      "timed_step_seconds": [
+        0.00869810301810503,
+        0.008401768282055855
+      ],
+      "peak_allocated_mib": 73.51123046875,
+      "peak_reserved_mib": 74.0,
+      "allocated_mib_by_step": [
+        70.8916015625,
+        73.51123046875,
+        73.51123046875
+      ],
+      "losses": [
+        5.648399829864502,
+        5.6439433097839355,
+        5.639153957366943
+      ],
+      "updated_parameter_tensors": 26,
+      "changed_sampled_parameter_tensors": 21,
+      "initial_weight_sample_sha256": "cffbd14a9c9f591790b38ffff3c5c066a8d329141b29388c29093f1db6122310",
+      "optimizer_tensor_dtypes": [
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.int64",
+        "torch.int8",
+        "torch.uint8"
+      ],
+      "max_absolute_loss_difference": 0.00019788742065429688
+    }
+  }
+}

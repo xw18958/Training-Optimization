@@ -1,0 +1,352 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "precision": "BF16 weights; FP8 matmuls in the designated variants",
+  "blas": "default",
+  "attention": "SDPA in every group",
+  "smoke": true,
+  "parameters": 1247488,
+  "batch_size": 1,
+  "sequence_length": 128,
+  "warmup_steps": 3,
+  "timed_steps": 2,
+  "shared_setup_seconds": 0.019143009092658758,
+  "quality_workload": null,
+  "gradient_checks": [
+    {
+      "weight_shape": [
+        17920,
+        1536
+      ],
+      "schedule": "serial",
+      "bitwise_equal": [
+        true,
+        true
+      ]
+    },
+    {
+      "weight_shape": [
+        17920,
+        1536
+      ],
+      "schedule": "parallel",
+      "bitwise_equal": [
+        true,
+        true
+      ]
+    },
+    {
+      "weight_shape": [
+        1536,
+        8960
+      ],
+      "schedule": "serial",
+      "bitwise_equal": [
+        true,
+        true
+      ]
+    },
+    {
+      "weight_shape": [
+        1536,
+        8960
+      ],
+      "schedule": "parallel",
+      "bitwise_equal": [
+        true,
+        true
+      ]
+    }
+  ],
+  "evaluation_model": null,
+  "max_absolute_loss_difference": 0.0003910064697265625,
+  "results": {
+    "current": {
+      "ablation": "Qwen optimized reference",
+      "ffn_backward_schedule": "current",
+      "cuda_graph": true,
+      "optimizer": "hybrid",
+      "gradient_release": true,
+      "flash_parameter_count": 1114112,
+      "flash_parameter_tensors": 7,
+      "bulk_parameter_tensors": 9,
+      "loss_implementation": "graph_ce",
+      "liger_model_kernels": true,
+      "fp8_linear_layers": false,
+      "fp8_lm_head": false,
+      "packed_projections": true,
+      "fused_ffn_grad_adam": true,
+      "compiled_layers": false,
+      "cuda_graph_setup_seconds": 0.030569021124392748,
+      "separate_optimizer_stream": true,
+      "separate_lm_head_gradient": true,
+      "sparse_embedding_gradient": true,
+      "force_flash_attention": true,
+      "median_phase_ms": {},
+      "backward_and_update_ms": [],
+      "median_step_seconds": 0.0002839283552020788,
+      "timed_step_seconds": [
+        0.000298455823212862,
+        0.0002694008871912956
+      ],
+      "all_step_seconds": [
+        5.7605437892489135,
+        0.006875152233988047,
+        0.006258182227611542,
+        0.000298455823212862,
+        0.0002694008871912956
+      ],
+      "loop_and_evaluation_seconds": 5.806588998995721,
+      "training_loop_seconds": 5.806588998995721,
+      "peak_allocated_mib": 454.65771484375,
+      "peak_reserved_mib": 460.0,
+      "allocated_mib_by_step": [
+        454.65771484375,
+        200.447265625,
+        200.447265625,
+        200.4482421875,
+        198.158203125
+      ],
+      "losses": [
+        5.6486968994140625,
+        5.6437668800354,
+        5.639043807983398,
+        5.63450813293457,
+        5.63012170791626
+      ],
+      "final_100_step_mean_loss": 5.639227485656738,
+      "validation_curve": [],
+      "validation_loss_before": null,
+      "validation_loss_after": null,
+      "validation_batch_losses_after": null,
+      "updated_parameter_tensors": 16,
+      "changed_sampled_parameter_tensors": 11,
+      "initial_weight_sample_sha256": "cffbd14a9c9f591790b38ffff3c5c066a8d329141b29388c29093f1db6122310",
+      "final_weight_sample_sha256": "cd1ab702493913d02cdce0ddc45e91aefa71d80d705c9e518d22a0ba592f823c",
+      "optimizer_tensor_dtypes": [
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.int64",
+        "torch.int8",
+        "torch.uint8"
+      ],
+      "max_absolute_loss_difference": 0.0,
+      "passed_loss_tolerance": true
+    },
+    "grouped_tiles": {
+      "ablation": "Qwen optimized reference",
+      "ffn_backward_schedule": "grouped_tiles",
+      "cuda_graph": true,
+      "optimizer": "hybrid",
+      "gradient_release": true,
+      "flash_parameter_count": 1114112,
+      "flash_parameter_tensors": 7,
+      "bulk_parameter_tensors": 9,
+      "loss_implementation": "graph_ce",
+      "liger_model_kernels": true,
+      "fp8_linear_layers": false,
+      "fp8_lm_head": false,
+      "packed_projections": true,
+      "fused_ffn_grad_adam": true,
+      "compiled_layers": false,
+      "cuda_graph_setup_seconds": 0.007302095647901297,
+      "separate_optimizer_stream": true,
+      "separate_lm_head_gradient": true,
+      "sparse_embedding_gradient": true,
+      "force_flash_attention": true,
+      "median_phase_ms": {},
+      "backward_and_update_ms": [],
+      "median_step_seconds": 0.00028294511139392853,
+      "timed_step_seconds": [
+        0.00029662903398275375,
+        0.0002692611888051033
+      ],
+      "all_step_seconds": [
+        0.9939032653346658,
+        0.006671606097370386,
+        0.0064149596728384495,
+        0.00029662903398275375,
+        0.0002692611888051033
+      ],
+      "loop_and_evaluation_seconds": 1.0167426387779415,
+      "training_loop_seconds": 1.0167426387779415,
+      "peak_allocated_mib": 297.4482421875,
+      "peak_reserved_mib": 308.0,
+      "allocated_mib_by_step": [
+        295.9384765625,
+        297.447265625,
+        297.447265625,
+        297.4482421875,
+        295.158203125
+      ],
+      "losses": [
+        5.6486968994140625,
+        5.6437668800354,
+        5.639043807983398,
+        5.63450813293457,
+        5.63012170791626
+      ],
+      "final_100_step_mean_loss": 5.639227485656738,
+      "validation_curve": [],
+      "validation_loss_before": null,
+      "validation_loss_after": null,
+      "validation_batch_losses_after": null,
+      "updated_parameter_tensors": 16,
+      "changed_sampled_parameter_tensors": 11,
+      "initial_weight_sample_sha256": "cffbd14a9c9f591790b38ffff3c5c066a8d329141b29388c29093f1db6122310",
+      "final_weight_sample_sha256": "cd1ab702493913d02cdce0ddc45e91aefa71d80d705c9e518d22a0ba592f823c",
+      "optimizer_tensor_dtypes": [
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.int64",
+        "torch.int8",
+        "torch.uint8"
+      ],
+      "max_absolute_loss_difference": 0.0,
+      "passed_loss_tolerance": true
+    },
+    "serial": {
+      "ablation": "Qwen optimized reference",
+      "ffn_backward_schedule": "serial",
+      "cuda_graph": true,
+      "optimizer": "hybrid",
+      "gradient_release": true,
+      "flash_parameter_count": 1114112,
+      "flash_parameter_tensors": 7,
+      "bulk_parameter_tensors": 9,
+      "loss_implementation": "graph_ce",
+      "liger_model_kernels": true,
+      "fp8_linear_layers": false,
+      "fp8_lm_head": false,
+      "packed_projections": true,
+      "fused_ffn_grad_adam": false,
+      "compiled_layers": false,
+      "cuda_graph_setup_seconds": 0.007502857130020857,
+      "separate_optimizer_stream": true,
+      "separate_lm_head_gradient": true,
+      "sparse_embedding_gradient": true,
+      "force_flash_attention": true,
+      "median_phase_ms": {},
+      "backward_and_update_ms": [],
+      "median_step_seconds": 0.00029554078355431557,
+      "timed_step_seconds": [
+        0.0003102552145719528,
+        0.0002808263525366783
+      ],
+      "all_step_seconds": [
+        0.010157058946788311,
+        0.006731673609465361,
+        0.006517439149320126,
+        0.0003102552145719528,
+        0.0002808263525366783
+      ],
+      "loop_and_evaluation_seconds": 0.03338315896689892,
+      "training_loop_seconds": 0.03338315896689892,
+      "peak_allocated_mib": 394.6357421875,
+      "peak_reserved_mib": 406.0,
+      "allocated_mib_by_step": [
+        393.4384765625,
+        394.634765625,
+        394.634765625,
+        394.6357421875,
+        392.158203125
+      ],
+      "losses": [
+        5.6486968994140625,
+        5.6437668800354,
+        5.639179706573486,
+        5.634899139404297,
+        5.6301374435424805
+      ],
+      "final_100_step_mean_loss": 5.639336013793946,
+      "validation_curve": [],
+      "validation_loss_before": null,
+      "validation_loss_after": null,
+      "validation_batch_losses_after": null,
+      "updated_parameter_tensors": 16,
+      "changed_sampled_parameter_tensors": 11,
+      "initial_weight_sample_sha256": "cffbd14a9c9f591790b38ffff3c5c066a8d329141b29388c29093f1db6122310",
+      "final_weight_sample_sha256": "6915a5606adcd723498e9859daa394d2035a28f025ef3c6ea2adee85a31567e8",
+      "optimizer_tensor_dtypes": [
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.int64",
+        "torch.int8",
+        "torch.uint8"
+      ],
+      "max_absolute_loss_difference": 0.0003910064697265625,
+      "passed_loss_tolerance": true
+    },
+    "parallel": {
+      "ablation": "Qwen optimized reference",
+      "ffn_backward_schedule": "parallel",
+      "cuda_graph": true,
+      "optimizer": "hybrid",
+      "gradient_release": true,
+      "flash_parameter_count": 1114112,
+      "flash_parameter_tensors": 7,
+      "bulk_parameter_tensors": 9,
+      "loss_implementation": "graph_ce",
+      "liger_model_kernels": true,
+      "fp8_linear_layers": false,
+      "fp8_lm_head": false,
+      "packed_projections": true,
+      "fused_ffn_grad_adam": false,
+      "compiled_layers": false,
+      "cuda_graph_setup_seconds": 0.007655729074031115,
+      "separate_optimizer_stream": true,
+      "separate_lm_head_gradient": true,
+      "sparse_embedding_gradient": true,
+      "force_flash_attention": true,
+      "median_phase_ms": {},
+      "backward_and_update_ms": [],
+      "median_step_seconds": 0.0002879686653614044,
+      "timed_step_seconds": [
+        0.00030112219974398613,
+        0.0002748151309788227
+      ],
+      "all_step_seconds": [
+        0.009697586297988892,
+        0.006791969761252403,
+        0.006703022867441177,
+        0.00030112219974398613,
+        0.0002748151309788227
+      ],
+      "loop_and_evaluation_seconds": 0.03325770888477564,
+      "training_loop_seconds": 0.03325770888477564,
+      "peak_allocated_mib": 523.6357421875,
+      "peak_reserved_mib": 538.0,
+      "allocated_mib_by_step": [
+        522.4384765625,
+        523.634765625,
+        523.634765625,
+        523.6357421875,
+        521.158203125
+      ],
+      "losses": [
+        5.6486968994140625,
+        5.6437668800354,
+        5.639179706573486,
+        5.634899139404297,
+        5.6301374435424805
+      ],
+      "final_100_step_mean_loss": 5.639336013793946,
+      "validation_curve": [],
+      "validation_loss_before": null,
+      "validation_loss_after": null,
+      "validation_batch_losses_after": null,
+      "updated_parameter_tensors": 16,
+      "changed_sampled_parameter_tensors": 11,
+      "initial_weight_sample_sha256": "cffbd14a9c9f591790b38ffff3c5c066a8d329141b29388c29093f1db6122310",
+      "final_weight_sample_sha256": "6915a5606adcd723498e9859daa394d2035a28f025ef3c6ea2adee85a31567e8",
+      "optimizer_tensor_dtypes": [
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.int64",
+        "torch.int8",
+        "torch.uint8"
+      ],
+      "max_absolute_loss_difference": 0.0003910064697265625,
+      "passed_loss_tolerance": true
+    }
+  }
+}

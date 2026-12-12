@@ -1,0 +1,70 @@
+{
+  "model_architecture": "Qwen/Qwen3-4B",
+  "config_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "weights": "random_init_seed_42",
+  "parameters": 4022468096,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "physical_vram_mib": 24202.125,
+  "allocator_cap_set": false,
+  "dtype": "bfloat16",
+  "batch_size": 1,
+  "sequence_length": 128,
+  "warmup_steps": 1,
+  "timed_steps": 3,
+  "native": {
+    "status": "cuda_oom",
+    "stage": "adamw_update",
+    "completed_steps": 0,
+    "error": "CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 23.63 GiB of which 10.62 MiB is free. Including non-PyTorch memory, this process has 23.62 GiB memory in use. Of the allocated memory 23.05 GiB is allocated by PyTorch, and 130.26 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+    "peak_pytorch_cuda_allocated_mib": 23599.74462890625,
+    "peak_pytorch_cuda_reserved_mib": 23730.0
+  },
+  "offloaded": {
+    "megatrain_original": {
+      "step_seconds": [
+        10.97131825517863,
+        11.143297826871276,
+        11.076148697640747
+      ],
+      "total_seconds": 33.19076477969065,
+      "mean_step_seconds": 11.063588259896884,
+      "training_losses_including_warmup": [
+        12.472440719604492,
+        10.330708503723145,
+        8.377952575683594,
+        6.677165508270264
+      ],
+      "peak_pytorch_cuda_allocated_mib": 3245.0859375,
+      "peak_pytorch_cuda_reserved_mib": 3776.0,
+      "mean_phase_seconds": {
+        "forward_backward_and_weight_gradient_transfers": 2.2082408225784698,
+        "cpu_gradient_clipping_and_adamw": 7.859458066367854,
+        "refresh_weight_buffers_and_zero_gradients": 0.9958893709505597
+      }
+    },
+    "megatrain_fused_cpu": {
+      "step_seconds": [
+        6.331288983579725,
+        6.278522275388241,
+        6.281656224280596
+      ],
+      "total_seconds": 18.89146748324856,
+      "mean_step_seconds": 6.2971558277495205,
+      "training_losses_including_warmup": [
+        12.472440719604492,
+        10.330708503723145,
+        8.377952575683594,
+        6.677165508270264
+      ],
+      "peak_pytorch_cuda_allocated_mib": 3245.0859375,
+      "peak_pytorch_cuda_reserved_mib": 3776.0,
+      "mean_phase_seconds": {
+        "forward_backward_and_weight_gradient_transfers": 2.213212010450661,
+        "cpu_gradient_clipping_and_adamw": 3.091619688241432,
+        "refresh_weight_buffers_and_zero_gradients": 0.9923241290574273
+      }
+    }
+  },
+  "max_loss_difference": 0.0,
+  "offloaded_speedup": 1.7569182917696342
+}

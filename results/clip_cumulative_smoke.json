@@ -1,0 +1,451 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "model": "BiomedCLIP ViT-B/16 + PubMedBERT",
+  "checkpoint_sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be",
+  "split_sha256": "8ba70e0e868f4718865a0386739c60ba6ca24bf91b995e4862f270536cec56c3",
+  "seed": 42,
+  "smoke": true,
+  "parameters": 195902721,
+  "weights": "BF16",
+  "dropout": 0,
+  "dataset": "ARCH PubMed subset",
+  "corpus_pairs": 3309,
+  "train_pairs": 10,
+  "unique_training_pairs_in_split": 10,
+  "shared_setup_ms": 4035.0300413556397,
+  "heldout_pairs": 8,
+  "batch_size": 2,
+  "text_context": 32,
+  "warmup_steps": 3,
+  "timed_steps": 2,
+  "heldout_before": {
+    "contrastive_loss": 0.014748655259609222,
+    "image_to_text_r1": 1.0,
+    "image_to_text_r5": 1.0,
+    "text_to_image_r1": 1.0,
+    "text_to_image_r5": 1.0
+  },
+  "results": {
+    "native": {
+      "median_step_ms": 47.36025887541473,
+      "timed_step_ms": [
+        47.41184180602431,
+        47.308675944805145
+      ],
+      "ablation": "A",
+      "all_step_ms": [
+        126.4261961914599,
+        49.21226482838392,
+        47.62466484680772,
+        47.41184180602431,
+        47.308675944805145
+      ],
+      "loop_and_evaluation_ms": 528.7426398135722,
+      "training_loop_total_ms": 319.7601577267051,
+      "peak_allocated_gib": 1.5966691970825195,
+      "peak_reserved_gib": 1.6796875,
+      "graph_capture_ms": null,
+      "losses": [
+        0.0,
+        0.0007519305218011141,
+        4.768368739860307e-07,
+        8.940695295223122e-08,
+        1.7881390590446244e-07
+      ],
+      "mean_training_loss": 0.00015053511590679136,
+      "final_100_step_mean_loss": 0.00015053511590679136,
+      "heldout": {
+        "contrastive_loss": 0.01434984989464283,
+        "image_to_text_r1": 1.0,
+        "image_to_text_r5": 1.0,
+        "text_to_image_r1": 1.0,
+        "text_to_image_r5": 1.0
+      },
+      "heldout_curve": [
+        {
+          "step": 5,
+          "evaluation_ms": 208.9824820868671,
+          "contrastive_loss": 0.01434984989464283,
+          "image_to_text_r1": 1.0,
+          "image_to_text_r5": 1.0,
+          "text_to_image_r1": 1.0,
+          "text_to_image_r5": 1.0
+        }
+      ],
+      "features": {
+        "cuda_graph": false,
+        "hybrid_8bit_adamw": false,
+        "immediate_release": false,
+        "separate_update_stream": false,
+        "fused_ffn_weight_gradient_update": false
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 71,
+        "text.": 117
+      },
+      "fused_weight_gradients": [],
+      "max_step_loss_difference": 0.0
+    },
+    "native_graph": {
+      "median_step_ms": 9.040477219969034,
+      "timed_step_ms": [
+        9.086442645639181,
+        8.994511794298887
+      ],
+      "ablation": "A+B",
+      "all_step_ms": [
+        63.500870019197464,
+        47.96163318678737,
+        47.37846693024039,
+        9.086442645639181,
+        8.994511794298887
+      ],
+      "loop_and_evaluation_ms": 463.4246858768165,
+      "training_loop_total_ms": 239.22562785446644,
+      "peak_allocated_gib": 1.659287452697754,
+      "peak_reserved_gib": 1.837890625,
+      "graph_capture_ms": 60.620456002652645,
+      "losses": [
+        0.0,
+        0.0007519305218011141,
+        4.768368739860307e-07,
+        8.940695295223122e-08,
+        1.7881390590446244e-07
+      ],
+      "mean_training_loss": 0.00015053511590679136,
+      "final_100_step_mean_loss": 0.00015053511590679136,
+      "heldout": {
+        "contrastive_loss": 0.01434984989464283,
+        "image_to_text_r1": 1.0,
+        "image_to_text_r5": 1.0,
+        "text_to_image_r1": 1.0,
+        "text_to_image_r5": 1.0
+      },
+      "heldout_curve": [
+        {
+          "step": 5,
+          "evaluation_ms": 224.19905802235007,
+          "contrastive_loss": 0.01434984989464283,
+          "image_to_text_r1": 1.0,
+          "image_to_text_r5": 1.0,
+          "text_to_image_r1": 1.0,
+          "text_to_image_r5": 1.0
+        }
+      ],
+      "features": {
+        "cuda_graph": true,
+        "hybrid_8bit_adamw": false,
+        "immediate_release": false,
+        "separate_update_stream": false,
+        "fused_ffn_weight_gradient_update": false
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 71,
+        "text.": 117
+      },
+      "fused_weight_gradients": [],
+      "max_step_loss_difference": 0.0
+    },
+    "int8_deferred_graph": {
+      "median_step_ms": 8.195413509383798,
+      "timed_step_ms": [
+        8.236745838075876,
+        8.154081180691719
+      ],
+      "ablation": "A+B+C",
+      "all_step_ms": [
+        4589.838497340679,
+        49.84800424426794,
+        48.016101121902466,
+        8.236745838075876,
+        8.154081180691719
+      ],
+      "loop_and_evaluation_ms": 4991.8123758398,
+      "training_loop_total_ms": 4766.030578874052,
+      "peak_allocated_gib": 1.522193431854248,
+      "peak_reserved_gib": 1.794921875,
+      "graph_capture_ms": 60.24785013869405,
+      "losses": [
+        0.0,
+        0.0007519305218011141,
+        4.768368739860307e-07,
+        8.940695295223122e-08,
+        1.7881390590446244e-07
+      ],
+      "mean_training_loss": 0.00015053511590679136,
+      "final_100_step_mean_loss": 0.00015053511590679136,
+      "heldout": {
+        "contrastive_loss": 0.0168895423412323,
+        "image_to_text_r1": 1.0,
+        "image_to_text_r5": 1.0,
+        "text_to_image_r1": 1.0,
+        "text_to_image_r5": 1.0
+      },
+      "heldout_curve": [
+        {
+          "step": 5,
+          "evaluation_ms": 225.78179696574807,
+          "contrastive_loss": 0.0168895423412323,
+          "image_to_text_r1": 1.0,
+          "image_to_text_r5": 1.0,
+          "text_to_image_r1": 1.0,
+          "text_to_image_r5": 1.0
+        }
+      ],
+      "features": {
+        "cuda_graph": true,
+        "hybrid_8bit_adamw": true,
+        "immediate_release": false,
+        "separate_update_stream": false,
+        "fused_ffn_weight_gradient_update": false
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 72,
+        "text.": 117
+      },
+      "fused_weight_gradients": [],
+      "max_step_loss_difference": 0.0
+    },
+    "int8_release_graph": {
+      "median_step_ms": 7.617807015776634,
+      "timed_step_ms": [
+        7.660991046577692,
+        7.574622984975576
+      ],
+      "ablation": "A+B+C+D",
+      "all_step_ms": [
+        73.69189616292715,
+        52.2365840151906,
+        50.738222897052765,
+        7.660991046577692,
+        7.574622984975576
+      ],
+      "loop_and_evaluation_ms": 477.4615280330181,
+      "training_loop_total_ms": 250.75193401426077,
+      "peak_allocated_gib": 1.3181567192077637,
+      "peak_reserved_gib": 1.48046875,
+      "graph_capture_ms": 57.159094139933586,
+      "losses": [
+        0.0,
+        0.0007519305218011141,
+        4.768368739860307e-07,
+        8.940695295223122e-08,
+        1.7881390590446244e-07
+      ],
+      "mean_training_loss": 0.00015053511590679136,
+      "final_100_step_mean_loss": 0.00015053511590679136,
+      "heldout": {
+        "contrastive_loss": 0.0168895423412323,
+        "image_to_text_r1": 1.0,
+        "image_to_text_r5": 1.0,
+        "text_to_image_r1": 1.0,
+        "text_to_image_r5": 1.0
+      },
+      "heldout_curve": [
+        {
+          "step": 5,
+          "evaluation_ms": 226.70959401875734,
+          "contrastive_loss": 0.0168895423412323,
+          "image_to_text_r1": 1.0,
+          "image_to_text_r5": 1.0,
+          "text_to_image_r1": 1.0,
+          "text_to_image_r5": 1.0
+        }
+      ],
+      "features": {
+        "cuda_graph": true,
+        "hybrid_8bit_adamw": true,
+        "immediate_release": true,
+        "separate_update_stream": false,
+        "fused_ffn_weight_gradient_update": false
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 72,
+        "text.": 117
+      },
+      "fused_weight_gradients": [],
+      "max_step_loss_difference": 0.0
+    },
+    "int8_graph": {
+      "median_step_ms": 7.506868103519082,
+      "timed_step_ms": [
+        7.574762217700481,
+        7.438973989337683
+      ],
+      "ablation": "A+B+C+D+E",
+      "all_step_ms": [
+        76.83272287249565,
+        54.56288484856486,
+        53.747412748634815,
+        7.574762217700481,
+        7.438973989337683
+      ],
+      "loop_and_evaluation_ms": 491.26665387302637,
+      "training_loop_total_ms": 265.26717469096184,
+      "peak_allocated_gib": 1.3827996253967285,
+      "peak_reserved_gib": 1.70703125,
+      "graph_capture_ms": 63.3962438441813,
+      "losses": [
+        0.0,
+        0.0007519305218011141,
+        4.768368739860307e-07,
+        8.940695295223122e-08,
+        1.7881390590446244e-07
+      ],
+      "mean_training_loss": 0.00015053511590679136,
+      "final_100_step_mean_loss": 0.00015053511590679136,
+      "heldout": {
+        "contrastive_loss": 0.0168895423412323,
+        "image_to_text_r1": 1.0,
+        "image_to_text_r5": 1.0,
+        "text_to_image_r1": 1.0,
+        "text_to_image_r5": 1.0
+      },
+      "heldout_curve": [
+        {
+          "step": 5,
+          "evaluation_ms": 225.99947918206453,
+          "contrastive_loss": 0.0168895423412323,
+          "image_to_text_r1": 1.0,
+          "image_to_text_r5": 1.0,
+          "text_to_image_r1": 1.0,
+          "text_to_image_r5": 1.0
+        }
+      ],
+      "features": {
+        "cuda_graph": true,
+        "hybrid_8bit_adamw": true,
+        "immediate_release": true,
+        "separate_update_stream": true,
+        "fused_ffn_weight_gradient_update": false
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 72,
+        "text.": 117
+      },
+      "fused_weight_gradients": [],
+      "max_step_loss_difference": 0.0
+    },
+    "int8_fused_graph": {
+      "median_step_ms": 7.344215409830213,
+      "timed_step_ms": [
+        7.408050820231438,
+        7.2803799994289875
+      ],
+      "ablation": "A+B+C+D+E+F",
+      "all_step_ms": [
+        82.28456089273095,
+        52.50666989013553,
+        51.81941110640764,
+        7.408050820231438,
+        7.2803799994289875
+      ],
+      "loop_and_evaluation_ms": 499.37809724360704,
+      "training_loop_total_ms": 264.16930416598916,
+      "peak_allocated_gib": 1.443397045135498,
+      "peak_reserved_gib": 1.6171875,
+      "graph_capture_ms": 61.17293518036604,
+      "losses": [
+        0.0,
+        0.0007519305218011141,
+        4.768368739860307e-07,
+        8.940695295223122e-08,
+        1.7881390590446244e-07
+      ],
+      "mean_training_loss": 0.00015053511590679136,
+      "final_100_step_mean_loss": 0.00015053511590679136,
+      "heldout": {
+        "contrastive_loss": 0.015688372775912285,
+        "image_to_text_r1": 1.0,
+        "image_to_text_r5": 1.0,
+        "text_to_image_r1": 1.0,
+        "text_to_image_r5": 1.0
+      },
+      "heldout_curve": [
+        {
+          "step": 5,
+          "evaluation_ms": 235.20879307761788,
+          "contrastive_loss": 0.015688372775912285,
+          "image_to_text_r1": 1.0,
+          "image_to_text_r5": 1.0,
+          "text_to_image_r1": 1.0,
+          "text_to_image_r5": 1.0
+        }
+      ],
+      "features": {
+        "cuda_graph": true,
+        "hybrid_8bit_adamw": true,
+        "immediate_release": true,
+        "separate_update_stream": true,
+        "fused_ffn_weight_gradient_update": true
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 72,
+        "text.": 117
+      },
+      "fused_weight_gradients": [
+        "visual.trunk.blocks.0.mlp.fc1",
+        "visual.trunk.blocks.0.mlp.fc2",
+        "visual.trunk.blocks.1.mlp.fc1",
+        "visual.trunk.blocks.1.mlp.fc2",
+        "visual.trunk.blocks.2.mlp.fc1",
+        "visual.trunk.blocks.2.mlp.fc2",
+        "visual.trunk.blocks.3.mlp.fc1",
+        "visual.trunk.blocks.3.mlp.fc2",
+        "visual.trunk.blocks.4.mlp.fc1",
+        "visual.trunk.blocks.4.mlp.fc2",
+        "visual.trunk.blocks.5.mlp.fc1",
+        "visual.trunk.blocks.5.mlp.fc2",
+        "visual.trunk.blocks.6.mlp.fc1",
+        "visual.trunk.blocks.6.mlp.fc2",
+        "visual.trunk.blocks.7.mlp.fc1",
+        "visual.trunk.blocks.7.mlp.fc2",
+        "visual.trunk.blocks.8.mlp.fc1",
+        "visual.trunk.blocks.8.mlp.fc2",
+        "visual.trunk.blocks.9.mlp.fc1",
+        "visual.trunk.blocks.9.mlp.fc2",
+        "visual.trunk.blocks.10.mlp.fc1",
+        "visual.trunk.blocks.10.mlp.fc2",
+        "visual.trunk.blocks.11.mlp.fc1",
+        "visual.trunk.blocks.11.mlp.fc2",
+        "text.transformer.encoder.layer.0.intermediate.dense",
+        "text.transformer.encoder.layer.0.output.dense",
+        "text.transformer.encoder.layer.1.intermediate.dense",
+        "text.transformer.encoder.layer.1.output.dense",
+        "text.transformer.encoder.layer.2.intermediate.dense",
+        "text.transformer.encoder.layer.2.output.dense",
+        "text.transformer.encoder.layer.3.intermediate.dense",
+        "text.transformer.encoder.layer.3.output.dense",
+        "text.transformer.encoder.layer.4.intermediate.dense",
+        "text.transformer.encoder.layer.4.output.dense",
+        "text.transformer.encoder.layer.5.intermediate.dense",
+        "text.transformer.encoder.layer.5.output.dense",
+        "text.transformer.encoder.layer.6.intermediate.dense",
+        "text.transformer.encoder.layer.6.output.dense",
+        "text.transformer.encoder.layer.7.intermediate.dense",
+        "text.transformer.encoder.layer.7.output.dense",
+        "text.transformer.encoder.layer.8.intermediate.dense",
+        "text.transformer.encoder.layer.8.output.dense",
+        "text.transformer.encoder.layer.9.intermediate.dense",
+        "text.transformer.encoder.layer.9.output.dense",
+        "text.transformer.encoder.layer.10.intermediate.dense",
+        "text.transformer.encoder.layer.10.output.dense",
+        "text.transformer.encoder.layer.11.intermediate.dense",
+        "text.transformer.encoder.layer.11.output.dense"
+      ],
+      "max_step_loss_difference": 0.0
+    }
+  }
+}

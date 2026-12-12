@@ -1,0 +1,16 @@
+Native PyTorch torch.float32: one warmup step, then five timed steps
+Native FP32 did not fit. Retrying both methods with BF16.
+Native PyTorch torch.bfloat16: one warmup step, then five timed steps
+Step 1: 0.332 s (loss 1.06250)
+Step 2: 0.193 s (loss 0.80469)
+Step 3: 0.185 s (loss 0.58984)
+Step 4: 0.184 s (loss 0.44727)
+Step 5: 0.185 s (loss 0.31445)
+Step 6: 0.185 s (loss 0.17676)
+MegaTrain torch.bfloat16: one warmup step, then five timed steps
+Step 1: 4.493 s (loss 1.06299)
+Step 2: 4.009 s (loss 0.79921)
+Step 3: 4.014 s (loss 0.59055)
+Step 4: 4.019 s (loss 0.44685)
+Step 5: 4.021 s (loss 0.30906)
+Step 6: 4.012 s (loss 0.17520)

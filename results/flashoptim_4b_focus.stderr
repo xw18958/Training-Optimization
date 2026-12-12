@@ -1,0 +1,5 @@
+<WORK_DIR>/sota_training.py:106: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `Qwen3RotaryEmbedding.__init__`.
+  model.model.rotary_emb = rotary_type(config, device=torch.device("cpu"))
+4b flashoptim
+<WORK_DIR>/sota-deps/python/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(

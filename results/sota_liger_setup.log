@@ -1,0 +1,6 @@
+Collecting liger-kernel
+  Downloading liger_kernel-0.8.6-py3-none-any.whl.metadata (44 kB)
+Downloading liger_kernel-0.8.6-py3-none-any.whl (936 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 936.5/936.5 kB 6.9 MB/s  0:00:00
+Installing collected packages: liger-kernel
+Successfully installed liger-kernel-0.8.6

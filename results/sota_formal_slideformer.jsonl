@@ -1,0 +1,56 @@
+[INFO] Detected tied weights between input and output embeddings.
+Loading CPU Adam optimizer...
+CPU Adam Load finished, cost 0.01 seconds
+Adam Optimizer #0 is created with AVX2 arithmetic capability.
+Config: alpha=0.000010, betas=(0.900000, 0.999000), weight_decay=0.000000, adam_w=1
+
+Model Structure:
+EmbeddingWrapper (device: cuda:0) (dtype: torch.bfloat16)
+  Parameters: 233,373,696
+  layer: Embedding (device: cpu) (dtype: torch.float32)
+    Parameters: 233,373,696
+DecoderWrapper (device: cuda:0) (dtype: torch.bfloat16)
+  Parameters: 46,797,824
+  layer: Qwen2DecoderLayer (device: cpu) (dtype: torch.float32)
+    Parameters: 46,797,824
+    self_attn: Qwen2Attention (device: cpu) (dtype: torch.float32)
+      Parameters: 5,507,072
+      q_proj: Linear (device: cpu) (dtype: torch.float32)
+        Parameters: 2,360,832
+      k_proj: Linear (device: cpu) (dtype: torch.float32)
+        Parameters: 393,472
+      v_proj: Linear (device: cpu) (dtype: torch.float32)
+        Parameters: 393,472
+      o_proj: Linear (device: cpu) (dtype: torch.float32)
+        Parameters: 2,359,296
+    mlp: Qwen2MLP (device: cpu) (dtype: torch.float32)
+      Parameters: 41,287,680
+      gate_proj: Linear (device: cpu) (dtype: torch.float32)
+        Parameters: 13,762,560
+      up_proj: Linear (device: cpu) (dtype: torch.float32)
+        Parameters: 13,762,560
+      down_proj: Linear (device: cpu) (dtype: torch.float32)
+        Parameters: 13,762,560
+      act_fn: SiLUActivation
+    input_layernorm: Qwen2RMSNorm (device: cpu) (dtype: torch.float32)
+      Parameters: 1,536
+    post_attention_layernorm: Qwen2RMSNorm (device: cpu) (dtype: torch.float32)
+      Parameters: 1,536
+OutputWrapper (device: cuda:0) (dtype: torch.bfloat16)
+  Parameters: 233,375,232
+  layer: Sequential (device: cpu) (dtype: torch.float32)
+    Parameters: 233,375,232
+    0: Qwen2RMSNorm (device: cpu) (dtype: torch.float32)
+      Parameters: 1,536
+    1: Linear (device: cpu) (dtype: torch.float32)
+      Parameters: 233,373,696
+  norm_layer: Qwen2RMSNorm (device: cpu) (dtype: torch.float32)
+    Parameters: 1,536
+  lm_head: Linear (device: cpu) (dtype: torch.float32)
+    Parameters: 233,373,696
+  lce: LegacyFusedLinearCrossEntropyLoss
+[AC Pool] Initialized 2 GPU prefetch buffer sets on cuda:0
+Model Type: qwen2
+Estimated Memory Occupancy: 5.75 GB (params fp32) + 0.43 GB (grad buffers) + 0.43 GB (convert buffer) + 0.43 GB (tied grad) + 0.01 GB (activations) + 11.50 GB (optimizer state)
+Total CPU Estimated Memory: 18.57 GB
+{"model": "1.5b", "method": "slideformer", "smoke": false, "parameter_count": 1543714304, "model_vram_mib": 24202.125, "batch_size": 1, "sequence_length": 128, "seed": 42, "token_seed": 5, "precision": "BF16 compute, FP32 master and Adam states", "status": "passed", "parameter_tensors_sampled": 338, "sampled_parameter_tensors_changed": 338, "losses": [12.256820678710938, 11.379053115844727, 9.223207473754883, 8.49531364440918], "setup_seconds": 2.7182549461722374, "warmup_seconds": 4.402505917008966, "timed_steps": 3, "step_seconds": [3.0342987421900034, 3.039533643051982, 3.040565323084593], "total_seconds": 9.114397708326578, "peak_allocated_mib": 2235.09912109375, "peak_reserved_mib": 2262.0, "peak_board_vram_sampled_mib": 3107.375, "peak_process_rss_sampled_mib": 23679.8671875}

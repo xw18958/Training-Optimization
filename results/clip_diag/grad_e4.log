@@ -1,0 +1,9 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E+F+G+H step 250: training loss 0.19678, heldout 1.64070
+A+B+C+D+E+F+G+H step 500: training loss 0.15539, heldout 1.59537
+A+B+C+D+E+F+G+H step 750: training loss 0.11350, heldout 1.55940
+A+B+C+D+E+F+G+H: 1000 steps in 72544.2 ms, heldout 1.57517
+int8_fused_prio_fp8_graph round 0: median 50.00 ms mean 47.90 ms peak 2.322 GiB train 0.14352 heldout 1.57517 i2t@1 0.574 t2i@1 0.598

@@ -1,0 +1,10 @@
+<WORK_DIR>/sota_training.py:106: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `Qwen2RotaryEmbedding.__init__`.
+  model.model.rotary_emb = rotary_type(config, device=torch.device("cpu"))
+1.5b slideformer
+<VENV>/lib/python3.12/site-packages/torch/nn/modules/linear.py:134: UserWarning: Requested unified CUBLASLT workspace size of 1048576 bytes exceeds CUBLAS workspace size of 131072 bytes. Please increase CUBLAS workspace size via CUBLAS_WORKSPACE_CONFIG or decrease requested CUBLASLT_WORKSPACE_SIZE. Otherwise CUBLASLT workspace size will be limited to the CUBLAS workspace size. (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:228.)
+  return F.linear(input, self.weight, self.bias)
+sys:1: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+slideformer step 1: 4.403s, loss 12.25682
+slideformer step 2: 3.034s, loss 11.37905
+slideformer step 3: 3.040s, loss 9.22321
+slideformer step 4: 3.041s, loss 8.49531

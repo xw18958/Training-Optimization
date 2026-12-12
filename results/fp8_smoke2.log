@@ -1,0 +1,54 @@
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+Backend impl 'liger_kernel.ops.backends._cutedsl.rope' for op 'rope' could not be imported: ImportError: cutedsl backend requires the NVIDIA CUTLASS Python DSL (CuTe DSL). Install it with `pip install nvidia-cutlass-dsl`, or when installing Liger-Kernel use `pip install 'liger-kernel[cutedsl]'`.
+Backend impl 'liger_kernel.ops.backends._ascend.rope' for op 'rope' could not be imported: ImportError: cannot import name 'tanh' from 'triton.language.math' (<VENV>/lib/python3.12/site-packages/triton/language/math.py)
+attention_tied_gate 1: 7.634s, loss 12.186219
+attention_tied_gate 2: 0.011s, loss 12.243865
+attention_tied_gate 3: 0.010s, loss 12.260167
+attention_tied_gate 4: 0.009s, loss 12.280495
+attention_tied_gate 5: 0.009s, loss 12.249860
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.939s, loss 12.182771
+attention_tied_gate 2: 0.012s, loss 12.244443
+attention_tied_gate 3: 0.011s, loss 12.262867
+attention_tied_gate 4: 0.008s, loss 12.281321
+attention_tied_gate 5: 0.008s, loss 12.246904
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.019s, loss 12.182771
+attention_tied_gate 2: 0.018s, loss 12.245891
+attention_tied_gate 3: 0.011s, loss 12.262951
+attention_tied_gate 4: 0.008s, loss 12.281770
+attention_tied_gate 5: 0.008s, loss 12.246412
+attention_tied_gate 1: 0.233s, loss 12.182771
+attention_tied_gate 2: 0.011s, loss 12.244138
+attention_tied_gate 3: 0.011s, loss 12.261637
+attention_tied_gate 4: 0.008s, loss 12.284136
+attention_tied_gate 5: 0.008s, loss 12.248733
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.018s, loss 12.182771
+attention_tied_gate 2: 0.014s, loss 12.245891
+attention_tied_gate 3: 0.011s, loss 12.262777
+attention_tied_gate 4: 0.008s, loss 12.285282
+attention_tied_gate 5: 0.008s, loss 12.248602
+attention_tied_gate 1: 0.692s, loss 12.185574
+attention_tied_gate 2: 0.013s, loss 12.242518
+attention_tied_gate 3: 0.011s, loss 12.267011
+attention_tied_gate 4: 0.008s, loss 12.288101
+attention_tied_gate 5: 0.008s, loss 12.247896
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.499s, loss 12.184598
+attention_tied_gate 2: 0.012s, loss 12.246646
+attention_tied_gate 3: 0.011s, loss 12.262626
+attention_tied_gate 4: 0.008s, loss 12.284849
+attention_tied_gate 5: 0.007s, loss 12.243470
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 1.919s, loss 12.184598
+attention_tied_gate 2: 0.011s, loss 12.245992
+attention_tied_gate 3: 0.011s, loss 12.257753
+attention_tied_gate 4: 0.008s, loss 12.285282
+attention_tied_gate 5: 0.007s, loss 12.246184

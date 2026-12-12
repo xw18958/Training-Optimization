@@ -1,0 +1,128 @@
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  return dict(cos=round(float(F.cosine_similarity(a, b, dim=0)), 7),
+{
+ "vit_qkv_M1576": {
+  "exact_fwd": {
+   "cos": 0.9999987,
+   "rel_l2": 0.001666989759542048
+  },
+  "exact_dx": {
+   "cos": 0.9999987,
+   "rel_l2": 0.0016650398029014468
+  },
+  "exact_dw": {
+   "cos": 0.9999986,
+   "rel_l2": 0.0016646503936499357
+  },
+  "bf16_fwd": {
+   "cos": 0.999321,
+   "rel_l2": 0.036853037774562836
+  },
+  "bf16_dx": {
+   "cos": 0.9982857,
+   "rel_l2": 0.05853232741355896
+  },
+  "bf16_dw": {
+   "cos": 0.998261,
+   "rel_l2": 0.05895067751407623
+  },
+  "bias_grad_exact": true,
+  "padded_tokens": 1584,
+  "pad_rows_zero_x8": true,
+  "pad_rows_zero_g8": true,
+  "saturated": 0
+ },
+ "vit_fc2_M1576": {
+  "exact_fwd": {
+   "cos": 0.9999986,
+   "rel_l2": 0.0016691484488546848
+  },
+  "exact_dx": {
+   "cos": 0.9999986,
+   "rel_l2": 0.0016641287365928292
+  },
+  "exact_dw": {
+   "cos": 0.9999986,
+   "rel_l2": 0.001661511487327516
+  },
+  "bf16_fwd": {
+   "cos": 0.9993186,
+   "rel_l2": 0.036911189556121826
+  },
+  "bf16_dx": {
+   "cos": 0.9982857,
+   "rel_l2": 0.05854092165827751
+  },
+  "bf16_dw": {
+   "cos": 0.9982578,
+   "rel_l2": 0.059004347771406174
+  },
+  "bias_grad_exact": true,
+  "padded_tokens": 1584,
+  "pad_rows_zero_x8": true,
+  "pad_rows_zero_g8": true,
+  "saturated": 0
+ },
+ "bert_q_k_shared_M1024": {
+  "exact_fwd": {
+   "cos": 0.9999987,
+   "rel_l2": 0.0016691116616129875
+  },
+  "exact_dx": {
+   "cos": 0.9999987,
+   "rel_l2": 0.0016652578487992287
+  },
+  "exact_dw": {
+   "cos": 0.9999986,
+   "rel_l2": 0.0016668655443936586
+  },
+  "bf16_fwd": {
+   "cos": 0.9993217,
+   "rel_l2": 0.03683333098888397
+  },
+  "bf16_dx": {
+   "cos": 0.9982745,
+   "rel_l2": 0.05872614309191704
+  },
+  "bf16_dw": {
+   "cos": 0.9982414,
+   "rel_l2": 0.059284813702106476
+  },
+  "bias_grad_exact": true,
+  "padded_tokens": 1024,
+  "follower_fwd_vs_bf16": {
+   "cos": 0.999323,
+   "rel_l2": 0.03679334744811058
+  },
+  "saturated": 0
+ },
+ "bert_fc1_M1024": {
+  "exact_fwd": {
+   "cos": 0.9999986,
+   "rel_l2": 0.001665441319346428
+  },
+  "exact_dx": {
+   "cos": 0.9999987,
+   "rel_l2": 0.0016672024503350258
+  },
+  "exact_dw": {
+   "cos": 0.9999986,
+   "rel_l2": 0.001665432471781969
+  },
+  "bf16_fwd": {
+   "cos": 0.9993204,
+   "rel_l2": 0.03686721622943878
+  },
+  "bf16_dx": {
+   "cos": 0.9982812,
+   "rel_l2": 0.058607317507267
+  },
+  "bf16_dw": {
+   "cos": 0.9982598,
+   "rel_l2": 0.05897063761949539
+  },
+  "bias_grad_exact": true,
+  "padded_tokens": 1024,
+  "saturated": 0
+ }
+}

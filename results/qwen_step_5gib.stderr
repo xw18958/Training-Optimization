@@ -1,0 +1,8 @@
+Downloading official Qwen2.5-1.5B checkpoint
+Checkpoint downloaded: 512 MiB
+Checkpoint downloaded: 1024 MiB
+Checkpoint downloaded: 1536 MiB
+Checkpoint downloaded: 2048 MiB
+Checkpoint downloaded: 2560 MiB
+Verified checkpoint. Comparing 1,543,714,304 FP32 parameters
+Native FP32 load exceeded the cap. Running one offloaded update.

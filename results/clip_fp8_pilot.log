@@ -1,0 +1,12 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+<VENV>/lib/python3.12/site-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+A+B+C+D+E+F+G: 33 steps in 5653.0 ms, heldout 0.45781
+int8_fused_prio_graph round 0: median 17.10 ms mean 17.10 ms peak 1.788 GiB train 0.31354 heldout 0.45781 i2t@1 0.828 t2i@1 0.891
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E+F+G+H: 33 steps in 5809.2 ms, heldout 0.46692
+int8_fused_prio_fp8_graph round 0: median 14.01 ms mean 14.15 ms peak 2.414 GiB train 0.31706 heldout 0.46692 i2t@1 0.828 t2i@1 0.891

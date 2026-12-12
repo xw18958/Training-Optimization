@@ -1,0 +1,31 @@
+cu128 package headers and compiler:
+/usr/bin/g++
+/usr/bin/nvcc
+cmake_minimum_required(VERSION 3.25)
+if(NOT DEFINED CMAKE_CUDA_ARCHITECTURES)
+    set(CMAKE_CUDA_ARCHITECTURES native)
+project(LLMQ CUDA CXX)
+set(CMAKE_CUDA_STANDARD 20)
+        cudnn-fe
+        GIT_REPOSITORY https://github.com/NVIDIA/cudnn-frontend.git
+find_package(CUDAToolkit COMPONENTS cuBLAS REQUIRED)
+FetchContent_MakeAvailable(cudnn-fe)
+    find_package(CUDAToolkit COMPONENTS cuFile QUIET)
+    if(TARGET CUDA::cuFile)
+        set(CUFILE_LIBS CUDA::cuFile)
+    find_package(CUDAToolkit COMPONENTS nvml)
+    set(NVML_LIBS CUDA::nvml)
+set(NCCL_INCLUDE_DIR $ENV{NCCL_INCLUDE_DIR} CACHE PATH "Folder containing NCCL headers")
+set(NCCL_LIB_DIR $ENV{NCCL_LIB_DIR} CACHE PATH "Folder containing NCCL library")
+find_path(NCCL_INCLUDE_DIRS NAMES nccl.h HINTS ${NCCL_INCLUDE_DIR} REQUIRED)
+find_library(NCCL_LIBRARIES NAMES nccl HINTS ${NCCL_LIB_DIR} REQUIRED)
+message(STATUS "Using nccl: ${NCCL_LIBRARIES}")
+set_property(TARGET nvidia::nccl PROPERTY IMPORTED_LOCATION "${NCCL_LIBRARIES}")
+target_include_directories(nvidia::nccl INTERFACE "${NCCL_INCLUDE_DIRS}")
+find_path(CUDNN_INCLUDE_DIR cudnn.h
+        HINTS $ENV{CUDNN_INCLUDE_PATH} ${CUDA_TOOLKIT_ROOT_DIR}
+find_library(CUDNN_LIBRARY cudnn
+        HINTS $ENV{CUDNN_LIBRARY_PATH} ${CUDA_TOOLKIT_ROOT_DIR}
+message(STATUS "CUDA Toolkit Version: ${CUDAToolkit_VERSION}")
+message(STATUS "cuBLAS Library: ${CUDA_cublas_LIBRARY}")
+message(STATUS "cuBLASLt Library: ${CUDA_cublasLt_LIBRARY}")

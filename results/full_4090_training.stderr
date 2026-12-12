@@ -1,0 +1,12 @@
+Native PyTorch, 4,022,468,096 parameters, unrestricted RTX 4090
+Native GPU ran out of memory during adamw_update
+megatrain_original
+Step 1: 12.894 s (loss 12.47244)
+Step 2: 10.971 s (loss 10.33071)
+Step 3: 11.143 s (loss 8.37795)
+Step 4: 11.076 s (loss 6.67717)
+megatrain_fused_cpu
+Step 1: 7.666 s (loss 12.47244)
+Step 2: 6.331 s (loss 10.33071)
+Step 3: 6.279 s (loss 8.37795)
+Step 4: 6.282 s (loss 6.67717)

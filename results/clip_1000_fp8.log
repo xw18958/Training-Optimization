@@ -1,0 +1,22 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+A step 250: training loss 0.19288, heldout 1.62430
+A step 500: training loss 0.15703, heldout 1.58356
+A step 750: training loss 0.11567, heldout 1.55418
+A: 1000 steps in 54061.5 ms, heldout 1.55904
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E+F+G step 250: training loss 0.19276, heldout 1.63964
+A+B+C+D+E+F+G step 500: training loss 0.15043, heldout 1.59515
+A+B+C+D+E+F+G step 750: training loss 0.11196, heldout 1.55851
+A+B+C+D+E+F+G: 1000 steps in 32107.3 ms, heldout 1.56259
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E+F+G+H step 250: training loss 0.19037, heldout 1.64806
+A+B+C+D+E+F+G+H step 500: training loss 0.15212, heldout 1.63859
+A+B+C+D+E+F+G+H step 750: training loss 0.11534, heldout 1.59532
+A+B+C+D+E+F+G+H: 1000 steps in 21169.2 ms, heldout 1.63770
+A+B+C+D+E+F+G+H+I step 250: training loss 0.19037, heldout 1.64806
+A+B+C+D+E+F+G+H+I step 500: training loss 0.15212, heldout 1.63859
+A+B+C+D+E+F+G+H+I step 750: training loss 0.11534, heldout 1.59532
+A+B+C+D+E+F+G+H+I: 1000 steps in 21406.8 ms, heldout 1.63770

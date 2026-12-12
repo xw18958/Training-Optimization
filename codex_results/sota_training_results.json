@@ -1,0 +1,257 @@
+{
+  "timing_budget_seconds": 120,
+  "gpu": "the GPU server GPU 0, RTX 4090, no artificial allocator cap",
+  "training": {
+    "dtype": "BF16 unless identified by implementation",
+    "lr": 1e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0,
+    "gradient_clipping": false,
+    "warmup_steps": 1,
+    "timed_steps": 3
+  },
+  "runs": [
+    {
+      "model": "1.5b",
+      "method": "native",
+      "smoke": false,
+      "parameter_count": 1543714304,
+      "model_vram_mib": 24202.125,
+      "batch_size": 1,
+      "sequence_length": 128,
+      "seed": 42,
+      "token_seed": 5,
+      "precision": "BF16 compute, weights and Adam states",
+      "status": "passed",
+      "parameter_tensors_sampled": 338,
+      "sampled_parameter_tensors_changed": 281,
+      "losses": [
+        12.283464431762695,
+        11.401575088500977,
+        10.519684791564941,
+        9.763779640197754
+      ],
+      "setup_seconds": 0.8828750220127404,
+      "warmup_seconds": 0.4197591287083924,
+      "timed_steps": 3,
+      "step_seconds": [
+        0.11020806571468711,
+        0.10751075716689229,
+        0.10743221500888467
+      ],
+      "total_seconds": 0.32515103789046407,
+      "peak_allocated_mib": 12713.39892578125,
+      "peak_reserved_mib": 13584.0,
+      "peak_board_vram_sampled_mib": 14407.375,
+      "peak_process_rss_sampled_mib": 6767.2421875,
+      "mean_step_seconds": 0.10838367929682136
+    },
+    {
+      "model": "1.5b",
+      "method": "optimizer_offload",
+      "smoke": false,
+      "parameter_count": 1543714304,
+      "model_vram_mib": 24202.125,
+      "batch_size": 1,
+      "sequence_length": 128,
+      "seed": 42,
+      "token_seed": 5,
+      "precision": "BF16 compute, weights and Adam states",
+      "status": "passed",
+      "parameter_tensors_sampled": 338,
+      "sampled_parameter_tensors_changed": 281,
+      "losses": [
+        12.283464431762695,
+        11.401575088500977,
+        10.519684791564941,
+        9.763779640197754
+      ],
+      "setup_seconds": 3.1664807838387787,
+      "warmup_seconds": 1.8149550058878958,
+      "timed_steps": 3,
+      "step_seconds": [
+        1.3250730270519853,
+        1.3181632617488503,
+        1.3232129318639636
+      ],
+      "total_seconds": 3.966449220664799,
+      "peak_allocated_mib": 6822.68115234375,
+      "peak_reserved_mib": 7768.0,
+      "peak_board_vram_sampled_mib": 14387.375,
+      "peak_process_rss_sampled_mib": 17842.12890625,
+      "mean_step_seconds": 1.3221497402215998
+    },
+    {
+      "model": "1.5b",
+      "method": "flashoptim",
+      "smoke": false,
+      "parameter_count": 1543714304,
+      "model_vram_mib": 24202.125,
+      "batch_size": 1,
+      "sequence_length": 128,
+      "seed": 42,
+      "token_seed": 5,
+      "precision": "BF16 compute and weights, INT8 Adam states",
+      "status": "passed",
+      "parameter_tensors_sampled": 338,
+      "sampled_parameter_tensors_changed": 281,
+      "losses": [
+        12.283464431762695,
+        11.401575088500977,
+        10.519684791564941,
+        9.763779640197754
+      ],
+      "setup_seconds": 0.9529623431153595,
+      "warmup_seconds": 8.682998891919851,
+      "timed_steps": 3,
+      "step_seconds": [
+        0.3015867602080107,
+        0.10200758511200547,
+        0.10121404379606247
+      ],
+      "total_seconds": 0.5048083891160786,
+      "peak_allocated_mib": 10048.09912109375,
+      "peak_reserved_mib": 10972.0,
+      "quantized_moment_dtypes": [
+        "torch.int8",
+        "torch.uint8"
+      ],
+      "peak_board_vram_sampled_mib": 11809.375,
+      "peak_process_rss_sampled_mib": 15193.2578125,
+      "mean_step_seconds": 0.16826946303869286
+    },
+    {
+      "model": "4b",
+      "method": "megatrain",
+      "smoke": false,
+      "parameter_count": 4022468096,
+      "model_vram_mib": 24202.125,
+      "batch_size": 1,
+      "sequence_length": 128,
+      "seed": 42,
+      "token_seed": 5,
+      "precision": "BF16 compute, weights and Adam states",
+      "status": "passed",
+      "parameter_tensors_sampled": 398,
+      "sampled_parameter_tensors_changed": 253,
+      "losses": [
+        12.409448623657227,
+        10.456692695617676,
+        8.692913055419922,
+        6.992125988006592
+      ],
+      "setup_seconds": 6.313894108869135,
+      "warmup_seconds": 6.75263309199363,
+      "timed_steps": 3,
+      "step_seconds": [
+        5.227850273717195,
+        5.210351205896586,
+        5.209078525193036
+      ],
+      "total_seconds": 15.647280004806817,
+      "peak_allocated_mib": 3245.0859375,
+      "peak_reserved_mib": 3776.0,
+      "peak_board_vram_sampled_mib": 4643.375,
+      "peak_process_rss_sampled_mib": 52775.5703125,
+      "mean_step_seconds": 5.2157600016022725
+    },
+    {
+      "model": "4b",
+      "method": "optimizer_offload",
+      "smoke": false,
+      "parameter_count": 4022468096,
+      "model_vram_mib": 24202.125,
+      "batch_size": 1,
+      "sequence_length": 128,
+      "seed": 42,
+      "token_seed": 5,
+      "precision": "BF16 compute, weights and Adam states",
+      "status": "passed",
+      "parameter_tensors_sampled": 398,
+      "sampled_parameter_tensors_changed": 253,
+      "losses": [
+        12.409448623657227,
+        10.456692695617676,
+        8.629920959472656,
+        6.992125988006592
+      ],
+      "setup_seconds": 8.043869575951248,
+      "warmup_seconds": 4.880919873714447,
+      "timed_steps": 3,
+      "step_seconds": [
+        3.3428358351811767,
+        3.33261432684958,
+        3.339723734650761
+      ],
+      "total_seconds": 10.015173896681517,
+      "peak_allocated_mib": 16981.91162109375,
+      "peak_reserved_mib": 18108.0,
+      "peak_board_vram_sampled_mib": 19013.375,
+      "peak_process_rss_sampled_mib": 58712.453125,
+      "mean_step_seconds": 3.338391298893839
+    },
+    {
+      "model": "1.5b",
+      "method": "slideformer",
+      "smoke": false,
+      "parameter_count": 1543714304,
+      "model_vram_mib": 24202.125,
+      "batch_size": 1,
+      "sequence_length": 128,
+      "seed": 42,
+      "token_seed": 5,
+      "precision": "BF16 compute, FP32 master and Adam states",
+      "status": "passed",
+      "parameter_tensors_sampled": 338,
+      "sampled_parameter_tensors_changed": 338,
+      "losses": [
+        12.256820678710938,
+        11.379053115844727,
+        9.223207473754883,
+        8.49531364440918
+      ],
+      "setup_seconds": 2.7182549461722374,
+      "warmup_seconds": 4.402505917008966,
+      "timed_steps": 3,
+      "step_seconds": [
+        3.0342987421900034,
+        3.039533643051982,
+        3.040565323084593
+      ],
+      "total_seconds": 9.114397708326578,
+      "peak_allocated_mib": 2235.09912109375,
+      "peak_reserved_mib": 2262.0,
+      "peak_board_vram_sampled_mib": 3107.375,
+      "peak_process_rss_sampled_mib": 23679.8671875,
+      "mean_step_seconds": 3.0381325694421926
+    }
+  ],
+  "incomplete": [
+    {
+      "model": "4b",
+      "method": "flashoptim",
+      "status": "timed_out_in_first_step"
+    },
+    {
+      "model": "4b",
+      "method": "slideformer",
+      "status": "not_run_within_budget"
+    },
+    {
+      "model": "1.5b",
+      "method": "llmq_bf16",
+      "status": "smoke_timeout",
+      "detail": "CUDA 12.8 wheel imports, telemetry workaround gets past NVML, no completed smoke update within 16 s."
+    },
+    {
+      "model": "1.5b",
+      "method": "llmq_fp8",
+      "status": "not_reached_after_bf16_smoke_timeout"
+    }
+  ],
+  "board_vram_measurement_note": "The first core runner could sample prior allocator reservations before cleanup; use peak_allocated_mib for a consistent PyTorch comparison."
+}

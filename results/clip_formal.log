@@ -1,0 +1,68 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+A: 33 steps in 2716.4 ms, heldout 1.44670
+native round 0: median 53.69 ms mean 53.65 ms peak 2.115 GiB train 0.30807 heldout 1.44670 i2t@1 0.562 t2i@1 0.598
+<VENV>/lib/python3.12/site-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+A+B: 33 steps in 1682.4 ms, heldout 1.44670
+native_graph round 0: median 19.00 ms mean 19.16 ms peak 2.177 GiB train 0.30807 heldout 1.44670 i2t@1 0.562 t2i@1 0.598
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C: 33 steps in 6323.1 ms, heldout 1.45159
+int8_deferred_graph round 0: median 18.41 ms mean 18.41 ms peak 1.951 GiB train 0.31503 heldout 1.45159 i2t@1 0.566 t2i@1 0.594
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D: 33 steps in 1689.5 ms, heldout 1.45159
+int8_release_graph round 0: median 17.91 ms mean 17.91 ms peak 2.026 GiB train 0.31503 heldout 1.45159 i2t@1 0.566 t2i@1 0.594
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E: 33 steps in 1739.5 ms, heldout 1.45159
+int8_graph round 0: median 17.77 ms mean 17.76 ms peak 2.068 GiB train 0.31503 heldout 1.45159 i2t@1 0.566 t2i@1 0.594
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E+F: 33 steps in 1719.3 ms, heldout 1.45380
+int8_fused_graph round 0: median 17.29 ms mean 17.29 ms peak 2.127 GiB train 0.31354 heldout 1.45380 i2t@1 0.570 t2i@1 0.590
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E+F+G: 33 steps in 1705.9 ms, heldout 1.45380
+int8_fused_prio_graph round 0: median 17.11 ms mean 17.10 ms peak 2.191 GiB train 0.31354 heldout 1.45380 i2t@1 0.570 t2i@1 0.590
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E+F+G+H: 33 steps in 1819.4 ms, heldout 1.45895
+int8_fused_prio_fp8_graph round 0: median 14.11 ms mean 14.19 ms peak 2.816 GiB train 0.31706 heldout 1.45895 i2t@1 0.562 t2i@1 0.590
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E+F+G+H+I: 33 steps in 5855.6 ms, heldout 1.45895
+int8_fused_prio_fp8_tuned_graph round 0: median 14.62 ms mean 14.76 ms peak 2.880 GiB train 0.31706 heldout 1.45895 i2t@1 0.562 t2i@1 0.590
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E+F+G+H+I: 33 steps in 1800.5 ms, heldout 1.45895
+int8_fused_prio_fp8_tuned_graph round 1: median 14.93 ms mean 14.83 ms peak 2.945 GiB train 0.31706 heldout 1.45895 i2t@1 0.562 t2i@1 0.590
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E+F+G+H: 33 steps in 1772.9 ms, heldout 1.45895
+int8_fused_prio_fp8_graph round 1: median 13.94 ms mean 13.95 ms peak 3.009 GiB train 0.31706 heldout 1.45895 i2t@1 0.562 t2i@1 0.590
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E+F+G: 33 steps in 1680.8 ms, heldout 1.45380
+int8_fused_prio_graph round 1: median 17.14 ms mean 17.15 ms peak 2.512 GiB train 0.31354 heldout 1.45380 i2t@1 0.570 t2i@1 0.590
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E+F: 33 steps in 1690.1 ms, heldout 1.45380
+int8_fused_graph round 1: median 17.31 ms mean 17.30 ms peak 2.577 GiB train 0.31354 heldout 1.45380 i2t@1 0.570 t2i@1 0.590
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D+E: 33 steps in 1710.7 ms, heldout 1.45159
+int8_graph round 1: median 17.75 ms mean 17.75 ms peak 2.643 GiB train 0.31503 heldout 1.45159 i2t@1 0.566 t2i@1 0.594
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C+D: 33 steps in 1712.2 ms, heldout 1.45159
+int8_release_graph round 1: median 17.91 ms mean 17.91 ms peak 2.729 GiB train 0.31503 heldout 1.45159 i2t@1 0.566 t2i@1 0.594
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+A+B+C: 33 steps in 1702.4 ms, heldout 1.45159
+int8_deferred_graph round 1: median 18.42 ms mean 18.42 ms peak 2.789 GiB train 0.31503 heldout 1.45159 i2t@1 0.566 t2i@1 0.594
+A+B: 33 steps in 1707.1 ms, heldout 1.44670
+native_graph round 1: median 19.03 ms mean 19.04 ms peak 3.133 GiB train 0.30807 heldout 1.44670 i2t@1 0.562 t2i@1 0.598
+A: 33 steps in 2739.3 ms, heldout 1.44670
+native round 1: median 55.85 ms mean 56.08 ms peak 3.135 GiB train 0.30807 heldout 1.44670 i2t@1 0.562 t2i@1 0.598

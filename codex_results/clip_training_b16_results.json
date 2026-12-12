@@ -1,0 +1,237 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "model": "BiomedCLIP ViT-B/16 + PubMedBERT",
+  "checkpoint_sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be",
+  "split_sha256": "49eaae20ed4d4aacf8b6488ae4c05d3f97a65b50172fd02c93f675c626565fba",
+  "seed": 42,
+  "smoke": false,
+  "parameters": 195902721,
+  "weights": "BF16",
+  "dropout": 0,
+  "dataset": "ARCH PubMed subset",
+  "corpus_pairs": 3309,
+  "train_pairs": 144,
+  "heldout_pairs": 64,
+  "batch_size": 16,
+  "text_context": 256,
+  "warmup_steps": 3,
+  "timed_steps": 6,
+  "heldout_before": {
+    "contrastive_loss": 0.8778631687164307,
+    "image_to_text_r1": 0.78125,
+    "image_to_text_r5": 0.96875,
+    "text_to_image_r1": 0.8125,
+    "text_to_image_r5": 0.953125
+  },
+  "results": {
+    "native": {
+      "median_step_ms": 50.47319666482508,
+      "timed_step_ms": [
+        50.45573692768812,
+        50.45624403283,
+        50.477851182222366,
+        50.57923216372728,
+        50.4685421474278,
+        50.4888198338449
+      ],
+      "peak_allocated_gib": 3.3808341026306152,
+      "peak_reserved_gib": 3.681640625,
+      "graph_capture_ms": null,
+      "losses": [
+        0.43932852149009705,
+        0.06827442348003387,
+        0.10815605521202087,
+        0.37011614441871643,
+        0.05284816771745682,
+        0.3294023275375366,
+        0.8052558898925781,
+        0.024004772305488586,
+        0.4430604875087738
+      ],
+      "heldout": {
+        "contrastive_loss": 0.8856263160705566,
+        "image_to_text_r1": 0.796875,
+        "image_to_text_r5": 0.96875,
+        "text_to_image_r1": 0.796875,
+        "text_to_image_r5": 0.953125
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 86,
+        "text.": 143
+      },
+      "fused_weight_gradients": [],
+      "max_step_loss_difference": 0.0
+    },
+    "native_graph": {
+      "median_step_ms": 39.433589205145836,
+      "timed_step_ms": [
+        39.39472511410713,
+        39.38166098669171,
+        39.45939475670457,
+        39.434590842574835,
+        39.455796126276255,
+        39.43258756771684
+      ],
+      "peak_allocated_gib": 3.4437155723571777,
+      "peak_reserved_gib": 3.970703125,
+      "graph_capture_ms": 102.41163801401854,
+      "losses": [
+        0.43932852149009705,
+        0.06827442348003387,
+        0.10815605521202087,
+        0.37011614441871643,
+        0.05284816771745682,
+        0.3294023275375366,
+        0.8052558898925781,
+        0.024004772305488586,
+        0.4430604875087738
+      ],
+      "heldout": {
+        "contrastive_loss": 0.8856263160705566,
+        "image_to_text_r1": 0.796875,
+        "image_to_text_r5": 0.96875,
+        "text_to_image_r1": 0.796875,
+        "text_to_image_r5": 0.953125
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 86,
+        "text.": 143
+      },
+      "fused_weight_gradients": [],
+      "max_step_loss_difference": 0.0
+    },
+    "int8_graph": {
+      "median_step_ms": 38.378429831936955,
+      "timed_step_ms": [
+        38.31607894971967,
+        38.36415382102132,
+        38.377342745661736,
+        38.40808290988207,
+        38.379516918212175,
+        38.45237893983722
+      ],
+      "peak_allocated_gib": 3.2094292640686035,
+      "peak_reserved_gib": 3.759765625,
+      "graph_capture_ms": 111.44508980214596,
+      "losses": [
+        0.43932852149009705,
+        0.06827442348003387,
+        0.10774503648281097,
+        0.37004774808883667,
+        0.050662070512771606,
+        0.326063871383667,
+        0.7934342622756958,
+        0.023245997726917267,
+        0.44675055146217346
+      ],
+      "heldout": {
+        "contrastive_loss": 0.8961999416351318,
+        "image_to_text_r1": 0.78125,
+        "image_to_text_r5": 0.96875,
+        "text_to_image_r1": 0.796875,
+        "text_to_image_r5": 0.953125
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 86,
+        "text.": 143
+      },
+      "fused_weight_gradients": [],
+      "max_step_loss_difference": 0.011821627616882324
+    },
+    "int8_fused_graph": {
+      "median_step_ms": 37.02135453931987,
+      "timed_step_ms": [
+        37.072154227644205,
+        36.98692936450243,
+        36.97014832869172,
+        37.01200010254979,
+        37.030708976089954,
+        37.0748839341104
+      ],
+      "peak_allocated_gib": 3.2698540687561035,
+      "peak_reserved_gib": 3.630859375,
+      "graph_capture_ms": 108.87740924954414,
+      "losses": [
+        0.43932852149009705,
+        0.07391323149204254,
+        0.10565932840108871,
+        0.3712272644042969,
+        0.05236655846238136,
+        0.3269978165626526,
+        0.8040758371353149,
+        0.02422383800148964,
+        0.4479139745235443
+      ],
+      "heldout": {
+        "contrastive_loss": 0.8890796899795532,
+        "image_to_text_r1": 0.78125,
+        "image_to_text_r5": 0.96875,
+        "text_to_image_r1": 0.796875,
+        "text_to_image_r5": 0.953125
+      },
+      "initial_sample_sha256": "0f5dd149b08029a4cd65c0cb629a2f6e2c7c3ae0991a00e9bfe3a2c77a2f9d96",
+      "updated_parameter_tensors": 351,
+      "changed_sampled_tensors_by_encoder": {
+        "visual.": 87,
+        "text.": 143
+      },
+      "fused_weight_gradients": [
+        "visual.trunk.blocks.0.mlp.fc1",
+        "visual.trunk.blocks.0.mlp.fc2",
+        "visual.trunk.blocks.1.mlp.fc1",
+        "visual.trunk.blocks.1.mlp.fc2",
+        "visual.trunk.blocks.2.mlp.fc1",
+        "visual.trunk.blocks.2.mlp.fc2",
+        "visual.trunk.blocks.3.mlp.fc1",
+        "visual.trunk.blocks.3.mlp.fc2",
+        "visual.trunk.blocks.4.mlp.fc1",
+        "visual.trunk.blocks.4.mlp.fc2",
+        "visual.trunk.blocks.5.mlp.fc1",
+        "visual.trunk.blocks.5.mlp.fc2",
+        "visual.trunk.blocks.6.mlp.fc1",
+        "visual.trunk.blocks.6.mlp.fc2",
+        "visual.trunk.blocks.7.mlp.fc1",
+        "visual.trunk.blocks.7.mlp.fc2",
+        "visual.trunk.blocks.8.mlp.fc1",
+        "visual.trunk.blocks.8.mlp.fc2",
+        "visual.trunk.blocks.9.mlp.fc1",
+        "visual.trunk.blocks.9.mlp.fc2",
+        "visual.trunk.blocks.10.mlp.fc1",
+        "visual.trunk.blocks.10.mlp.fc2",
+        "visual.trunk.blocks.11.mlp.fc1",
+        "visual.trunk.blocks.11.mlp.fc2",
+        "text.transformer.encoder.layer.0.intermediate.dense",
+        "text.transformer.encoder.layer.0.output.dense",
+        "text.transformer.encoder.layer.1.intermediate.dense",
+        "text.transformer.encoder.layer.1.output.dense",
+        "text.transformer.encoder.layer.2.intermediate.dense",
+        "text.transformer.encoder.layer.2.output.dense",
+        "text.transformer.encoder.layer.3.intermediate.dense",
+        "text.transformer.encoder.layer.3.output.dense",
+        "text.transformer.encoder.layer.4.intermediate.dense",
+        "text.transformer.encoder.layer.4.output.dense",
+        "text.transformer.encoder.layer.5.intermediate.dense",
+        "text.transformer.encoder.layer.5.output.dense",
+        "text.transformer.encoder.layer.6.intermediate.dense",
+        "text.transformer.encoder.layer.6.output.dense",
+        "text.transformer.encoder.layer.7.intermediate.dense",
+        "text.transformer.encoder.layer.7.output.dense",
+        "text.transformer.encoder.layer.8.intermediate.dense",
+        "text.transformer.encoder.layer.8.output.dense",
+        "text.transformer.encoder.layer.9.intermediate.dense",
+        "text.transformer.encoder.layer.9.output.dense",
+        "text.transformer.encoder.layer.10.intermediate.dense",
+        "text.transformer.encoder.layer.10.output.dense",
+        "text.transformer.encoder.layer.11.intermediate.dense",
+        "text.transformer.encoder.layer.11.output.dense"
+      ],
+      "max_step_loss_difference": 0.005638808012008667
+    }
+  }
+}

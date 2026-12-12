@@ -1,0 +1,368 @@
+{
+  "A": {
+    "ok": true,
+    "losses": [
+      12.186219215393066,
+      12.243865013122559,
+      12.260167121887207,
+      12.280494689941406,
+      12.249859809875488
+    ],
+    "step_ms": [
+      8.597748819738626,
+      8.524389006197453
+    ],
+    "updated": 16,
+    "peak_gib": 2.1574301719665527,
+    "fp8": null,
+    "max_abs_loss_diff_vs_A": 0.0
+  },
+  "E1": {
+    "ok": true,
+    "losses": [
+      12.182770729064941,
+      12.2444429397583,
+      12.262866973876953,
+      12.281320571899414,
+      12.246904373168945
+    ],
+    "step_ms": [
+      8.368748240172863,
+      8.275383617728949
+    ],
+    "updated": 16,
+    "peak_gib": 2.1019763946533203,
+    "fp8": {
+      "sites": 8,
+      "weight_caches": 4,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": false,
+      "finite_history": true,
+      "margin_e4m3": 2.0,
+      "margin_e5m2": 8.0,
+      "mode": "E1",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [],
+        "head": "False",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "fused",
+        "delayed": "False",
+        "fuse": "False",
+        "normfuse": "False",
+        "tcache": "True",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 4,
+      "fp8_weight_cache_mib": 131.25,
+      "max_weight_to_cache_range": 1.0
+    },
+    "max_abs_loss_diff_vs_A": 0.003448486328125
+  },
+  "E3": {
+    "ok": true,
+    "losses": [
+      12.182770729064941,
+      12.245890617370605,
+      12.262950897216797,
+      12.281769752502441,
+      12.24641227722168
+    ],
+    "step_ms": [
+      8.353344164788723,
+      8.263676892966032
+    ],
+    "updated": 16,
+    "peak_gib": 2.1664295196533203,
+    "fp8": {
+      "sites": 8,
+      "weight_caches": 4,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": true,
+      "finite_history": true,
+      "margin_e4m3": 2.0,
+      "margin_e5m2": 8.0,
+      "mode": "E3",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [],
+        "head": "False",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "fused",
+        "delayed": "True",
+        "fuse": "True",
+        "normfuse": "False",
+        "tcache": "True",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 4,
+      "fp8_weight_cache_mib": 131.25,
+      "max_weight_to_cache_range": 1.0
+    },
+    "max_abs_loss_diff_vs_A": 0.003448486328125
+  },
+  "E3row": {
+    "ok": true,
+    "losses": [
+      12.182770729064941,
+      12.24413776397705,
+      12.261636734008789,
+      12.284135818481445,
+      12.248732566833496
+    ],
+    "step_ms": [
+      8.384617045521736,
+      8.28726589679718
+    ],
+    "updated": 16,
+    "peak_gib": 2.1786365509033203,
+    "fp8": {
+      "sites": 8,
+      "weight_caches": 4,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": true,
+      "finite_history": true,
+      "margin_e4m3": 2.0,
+      "margin_e5m2": 8.0,
+      "mode": "E3row",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [],
+        "head": "False",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "fused",
+        "delayed": "True",
+        "fuse": "True",
+        "normfuse": "False",
+        "tcache": "False",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 4,
+      "fp8_weight_cache_mib": 78.75,
+      "max_weight_to_cache_range": 1.0
+    },
+    "max_abs_loss_diff_vs_A": 0.0036411285400390625
+  },
+  "E3norm": {
+    "ok": true,
+    "losses": [
+      12.182770729064941,
+      12.245890617370605,
+      12.262777328491211,
+      12.285282135009766,
+      12.248601913452148
+    ],
+    "step_ms": [
+      8.345751091837883,
+      8.249909151345491
+    ],
+    "updated": 16,
+    "peak_gib": 2.2947640419006348,
+    "fp8": {
+      "sites": 8,
+      "weight_caches": 4,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": true,
+      "finite_history": true,
+      "margin_e4m3": 2.0,
+      "margin_e5m2": 8.0,
+      "mode": "E3norm",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [],
+        "head": "False",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "fused",
+        "delayed": "True",
+        "fuse": "True",
+        "normfuse": "True",
+        "tcache": "True",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 4,
+      "fp8_weight_cache_mib": 131.25,
+      "max_weight_to_cache_range": 1.0
+    },
+    "max_abs_loss_diff_vs_A": 0.004787445068359375
+  },
+  "F": {
+    "ok": true,
+    "losses": [
+      12.18557357788086,
+      12.242518424987793,
+      12.267010688781738,
+      12.288101196289062,
+      12.247896194458008
+    ],
+    "step_ms": [
+      8.280149195343256,
+      8.191254921257496
+    ],
+    "updated": 16,
+    "peak_gib": 2.3739495277404785,
+    "fp8": {
+      "sites": 16,
+      "weight_caches": 8,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": true,
+      "finite_history": true,
+      "margin_e4m3": 2.0,
+      "margin_e5m2": 8.0,
+      "mode": "F",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "head": "False",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "fused",
+        "delayed": "True",
+        "fuse": "True",
+        "normfuse": "False",
+        "tcache": "True",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 8,
+      "fp8_weight_cache_mib": 146.25,
+      "max_weight_to_cache_range": 1.0
+    },
+    "max_abs_loss_diff_vs_A": 0.00760650634765625
+  },
+  "G": {
+    "ok": true,
+    "losses": [
+      12.184597969055176,
+      12.2466459274292,
+      12.262625694274902,
+      12.284849166870117,
+      12.243470191955566
+    ],
+    "step_ms": [
+      7.634416222572327,
+      7.412973325699568
+    ],
+    "updated": 16,
+    "peak_gib": 2.655749797821045,
+    "fp8": {
+      "sites": 17,
+      "weight_caches": 9,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": true,
+      "finite_history": true,
+      "margin_e4m3": 2.0,
+      "margin_e5m2": 8.0,
+      "mode": "G",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "head": "True",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "fused",
+        "delayed": "True",
+        "fuse": "True",
+        "normfuse": "False",
+        "tcache": "True",
+        "tuned": "False",
+        "skip_layers": "()"
+      },
+      "projections": 9,
+      "fp8_weight_cache_mib": 368.8125,
+      "max_weight_to_cache_range": 1.0
+    },
+    "max_abs_loss_diff_vs_A": 0.006389617919921875
+  },
+  "H": {
+    "ok": true,
+    "losses": [
+      12.184597969055176,
+      12.245991706848145,
+      12.257753372192383,
+      12.285282135009766,
+      12.246184349060059
+    ],
+    "step_ms": [
+      7.664687000215054,
+      7.362403906881809
+    ],
+    "updated": 16,
+    "peak_gib": 2.720202922821045,
+    "fp8": {
+      "sites": 17,
+      "weight_caches": 9,
+      "saturated_elements": 0,
+      "saturated_sites": {},
+      "delayed": true,
+      "finite_history": true,
+      "margin_e4m3": 2.0,
+      "margin_e5m2": 8.0,
+      "mode": "H",
+      "config": {
+        "ffn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "attn": [
+          "dw",
+          "dx",
+          "fw"
+        ],
+        "head": "True",
+        "gdtype": "torch.float8_e5m2",
+        "cache": "fused",
+        "delayed": "True",
+        "fuse": "True",
+        "normfuse": "False",
+        "tcache": "True",
+        "tuned": "True",
+        "skip_layers": "()"
+      },
+      "projections": 9,
+      "fp8_weight_cache_mib": 368.8125,
+      "max_weight_to_cache_range": 1.0
+    },
+    "max_abs_loss_diff_vs_A": 0.004787445068359375
+  }
+}

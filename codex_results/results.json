@@ -1,0 +1,77 @@
+{
+  "parity": {
+    "mode": "parity",
+    "model_parameters": 455520,
+    "initial_weights_sha256": "6ae72835b0f563c01fe43067a6dc7c6cc24e509b2f6391b8e235ae0df773998b",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "cuda_allocator_budget_mib": 128,
+    "cublas_workspace_config": ":16:8",
+    "status": "passed",
+    "steps_completed": 3,
+    "max_loss_error": 0.0,
+    "max_gradient_error": 6.332993507385254e-08,
+    "max_updated_weight_error": 2.2526364773511887e-07,
+    "peak_cuda_allocated_mib": 9.504,
+    "peak_cuda_reserved_mib": 10.0
+  },
+  "native": {
+    "mode": "native",
+    "model_parameters": 25964928,
+    "initial_weights_sha256": "384f99c3420fe243a7d3db47748716ce2ed21eb870fdcb7740eea07264266340",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "cuda_allocator_budget_mib": 128,
+    "cublas_workspace_config": ":16:8",
+    "status": "cuda_oom",
+    "stage": "forward",
+    "steps_completed": 0,
+    "error": "CUDA out of memory. Tried to allocate 2.00 MiB. GPU 0 has a total capacity of 23.63 GiB of which 23.07 GiB is free. Including non-PyTorch memory, this process has 574.00 MiB memory in use. 128.00 MiB allowed; Of the allocated memory 121.54 MiB is allocated by PyTorch, and 4.46 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)",
+    "peak_cuda_allocated_mib": 121.539,
+    "peak_cuda_reserved_mib": 126.0
+  },
+  "offload": {
+    "mode": "offload",
+    "model_parameters": 25964928,
+    "initial_weights_sha256": "384f99c3420fe243a7d3db47748716ce2ed21eb870fdcb7740eea07264266340",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "cuda_allocator_budget_mib": 128,
+    "cublas_workspace_config": ":16:8",
+    "status": "passed",
+    "steps_completed": 3,
+    "losses": [
+      7.08297872543335,
+      6.245197772979736,
+      5.520901679992676
+    ],
+    "step_seconds": [
+      0.417,
+      0.2154,
+      0.215
+    ],
+    "final_weights_sha256": "81350f3c6757b93ce081751e9a65ca30f793ad3f2b459ec008c41f7e1233d017",
+    "peak_cuda_allocated_mib": 42.187,
+    "peak_cuda_reserved_mib": 52.0
+  },
+  "offload-repeat": {
+    "mode": "offload",
+    "model_parameters": 25964928,
+    "initial_weights_sha256": "384f99c3420fe243a7d3db47748716ce2ed21eb870fdcb7740eea07264266340",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "cuda_allocator_budget_mib": 128,
+    "cublas_workspace_config": ":16:8",
+    "status": "passed",
+    "steps_completed": 3,
+    "losses": [
+      7.08297872543335,
+      6.245197772979736,
+      5.520901679992676
+    ],
+    "step_seconds": [
+      0.4171,
+      0.2126,
+      0.2095
+    ],
+    "final_weights_sha256": "81350f3c6757b93ce081751e9a65ca30f793ad3f2b459ec008c41f7e1233d017",
+    "peak_cuda_allocated_mib": 42.187,
+    "peak_cuda_reserved_mib": 52.0
+  }
+}

@@ -1,0 +1,10 @@
+{"shape": [512, 17920, 1536, true], "default_ms": 0.18489600718021393, "count": 8, "exact_count": 3, "best": 0, "best_ms": 0.18489600718021393, "matched": {"0": 0.18489600718021393, "1": 0.18637600541114807, "7": 0.22325399518013}}
+{"shape": [512, 1536, 17920, false], "default_ms": 0.18508799374103546, "count": 8, "exact_count": 0, "best": null, "best_ms": 0.18508799374103546, "matched": {}}
+{"shape": [512, 1536, 8960, true], "default_ms": 0.10552000254392624, "count": 8, "exact_count": 0, "best": null, "best_ms": 0.10552000254392624, "matched": {}}
+{"shape": [512, 8960, 1536, false], "default_ms": 0.10022400319576263, "count": 8, "exact_count": 4, "best": 0, "best_ms": 0.10022400319576263, "matched": {"0": 0.10022400319576263, "5": 0.12121599912643433, "7": 0.12300799787044525}}
+{"shape": [511, 151936, 1536, true], "default_ms": 1.5027680397033691, "count": 8, "exact_count": 6, "best": 0, "best_ms": 1.4334080219268799, "matched": {"0": 1.4334080219268799, "6": 1.525928020477295, "3": 1.5380879640579224}}
+{"shape": [511, 1536, 151936, false], "default_ms": 1.5175679922103882, "count": 8, "exact_count": 0, "best": null, "best_ms": 1.5175679922103882, "matched": {}}
+{"shape": [512, 1536, 1536, true], "default_ms": 0.046911999583244324, "count": 7, "exact_count": 0, "best": null, "best_ms": 0.046911999583244324, "matched": {}}
+{"shape": [512, 1536, 1536, false], "default_ms": 0.04311399906873703, "count": 7, "exact_count": 0, "best": null, "best_ms": 0.04311399906873703, "matched": {}}
+{"shape": [512, 2048, 1536, true], "default_ms": 0.043494001030921936, "count": 7, "exact_count": 4, "best": 0, "best_ms": 0.02376599982380867, "matched": {"0": 0.02376599982380867, "3": 0.026750000193715096, "5": 0.04230400174856186}}
+{"shape": [512, 1536, 2048, false], "default_ms": 0.04280399903655052, "count": 7, "exact_count": 0, "best": null, "best_ms": 0.04280399903655052, "matched": {}}

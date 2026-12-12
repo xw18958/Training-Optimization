@@ -1,0 +1,38 @@
+{
+  "model_architecture": "Qwen/Qwen2.5-1.5B",
+  "config_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "weights": "random_init_seed_42",
+  "parameters": 1543714304,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "dtype": "bfloat16",
+  "batch_size": 1,
+  "sequence_length": 128,
+  "timed_steps": 5,
+  "pytorch_cuda_allocator_budget_mib": 5120,
+  "fused_cached_4_threads": {
+    "step_seconds": [
+      2.231797043699771,
+      2.233329663053155,
+      2.237289252690971,
+      2.2304106787778437,
+      2.2426399872638285
+    ],
+    "total_seconds": 11.17546662548557,
+    "mean_step_seconds": 2.2350933250971137,
+    "training_losses_including_warmup": [
+      12.283464431762695,
+      11.464567184448242,
+      10.645668983459473,
+      9.889763832092285,
+      9.133858680725098,
+      8.44094467163086
+    ],
+    "peak_pytorch_cuda_allocated_mib": 4348.34912109375,
+    "peak_pytorch_cuda_reserved_mib": 4500.0,
+    "mean_phase_seconds": {
+      "forward_backward_and_weight_gradient_transfers": 0.4934790347702801,
+      "cpu_gradient_clipping_and_adamw": 1.220972082950175,
+      "refresh_weight_buffers_and_zero_gradients": 0.5206422073766589
+    }
+  }
+}

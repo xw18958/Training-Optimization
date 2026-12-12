@@ -1,0 +1,11 @@
+{
+ "bf16_clip_vit_fc1_mismatch": 0,
+ "bf16_clip_vit_fc2_mismatch": 0,
+ "bf16_clip_bert_fc1_mismatch": 0,
+ "bf16_clip_bert_fc2_mismatch": 0,
+ "bf16_qwen_gate_mismatch": 0,
+ "bf16_qwen_down_mismatch": 0,
+ "bf16_runtime_beta_qwen_qkv_mismatch": 0,
+ "fp8_qwen_gate_transposed_mismatch": 0,
+ "fp8_qwen_down_mismatch": 0
+}

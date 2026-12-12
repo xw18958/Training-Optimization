@@ -1,0 +1,37 @@
+--- a/flashoptim/optimizers.py
++++ b/flashoptim/optimizers.py
+@@ -1941,5 +1941,5 @@
+         super()._ensure_state_initialized(p, hparams)
+         state = self.state[p]
+         if "step" not in state:
+-            state["step"] = torch.tensor(0, dtype=torch.int64, device="cpu")
++            state["step"] = torch.tensor(0, dtype=torch.int64, device=p.device if self._fused else "cpu")
+ 
+@@ -2009,5 +2009,5 @@
+                 beta2=beta2,
+                 eps=eps,
+-                step=int(param_state["step"].item()),
++                step=param_state["step"],
+                 weight_decay=weight_decay,
+                 decoupled=decoupled,
+@@ -2304,5 +2304,5 @@
+     weight_decay: float,
+     decoupled: bool,
+-    step: int,
++    step: torch.Tensor,
+     quantize_optim_states: bool = True,
+     group_size: int = 32,
+@@ -2357,5 +2357,5 @@
+     eps: float,  # epsilon for numerical stability
+     weight_decay: float,  # weight decay scalar
+-    step: int,  # current step number for bias correction
++    step_ptr: "Any",  # current step number for bias correction
+     GROUP_SIZE: tl.constexpr,  # number of elements per quantization group
+     DECOUPLED_WEIGHT_DECAY: tl.constexpr,  # bool for decoupled weight decay
+@@ -2372,5 +2372,6 @@
+     num_blocks_launched = tl.num_programs(axis=0)
+     total_num_blocks = tl.cdiv(N, BLOCK_SIZE_N)
+     num_groups_per_block: tl.constexpr = BLOCK_SIZE_N // GROUP_SIZE
++    step = tl.load(step_ptr).to(tl.int32)
+ 
+     # --- Process each `BLOCK_SIZE_N` chunk ---

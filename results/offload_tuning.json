@@ -1,0 +1,91 @@
+{
+  "model_architecture": "Qwen/Qwen2.5-1.5B",
+  "config_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "weights": "random_init_seed_42",
+  "parameters": 1543714304,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "dtype": "bfloat16",
+  "batch_size": 1,
+  "sequence_length": 128,
+  "timed_steps": 5,
+  "runs": {
+    "original_4_threads": {
+      "step_seconds": [
+        4.0975581118837,
+        4.091999311000109,
+        4.100995079148561,
+        4.098001613281667,
+        4.106451326981187
+      ],
+      "total_seconds": 20.495005442295223,
+      "mean_step_seconds": 4.099001088459045,
+      "training_losses_including_warmup": [
+        12.283464431762695,
+        11.464567184448242,
+        10.645668983459473,
+        9.889763832092285,
+        9.133858680725098,
+        8.44094467163086
+      ],
+      "peak_pytorch_cuda_allocated_mib": 1831.31005859375,
+      "peak_pytorch_cuda_reserved_mib": 2178.0,
+      "mean_phase_seconds": {
+        "forward_backward_and_weight_gradient_transfers": 0.8697608074173331,
+        "cpu_gradient_clipping_and_adamw": 2.888575474265963,
+        "refresh_weight_buffers_and_zero_gradients": 0.34066480677574873
+      }
+    },
+    "fused_4_threads": {
+      "step_seconds": [
+        2.42632493423298,
+        2.4330269009806216,
+        2.431088131852448,
+        2.438009654171765,
+        2.434688773006201
+      ],
+      "total_seconds": 12.163138394244015,
+      "mean_step_seconds": 2.432627678848803,
+      "training_losses_including_warmup": [
+        12.283464431762695,
+        11.464567184448242,
+        10.645668983459473,
+        9.889763832092285,
+        9.133858680725098,
+        8.44094467163086
+      ],
+      "peak_pytorch_cuda_allocated_mib": 1831.31005859375,
+      "peak_pytorch_cuda_reserved_mib": 2178.0,
+      "mean_phase_seconds": {
+        "forward_backward_and_weight_gradient_transfers": 0.8763262061402202,
+        "cpu_gradient_clipping_and_adamw": 1.216922387853265,
+        "refresh_weight_buffers_and_zero_gradients": 0.3393790848553181
+      }
+    },
+    "fused_8_threads": {
+      "step_seconds": [
+        2.4552365629933774,
+        2.452351369895041,
+        2.4612810239195824,
+        2.4848685008473694,
+        2.47318728081882
+      ],
+      "total_seconds": 12.32692473847419,
+      "mean_step_seconds": 2.465384947694838,
+      "training_losses_including_warmup": [
+        12.283464431762695,
+        11.464567184448242,
+        10.645668983459473,
+        9.889763832092285,
+        9.133858680725098,
+        8.44094467163086
+      ],
+      "peak_pytorch_cuda_allocated_mib": 1831.31005859375,
+      "peak_pytorch_cuda_reserved_mib": 2178.0,
+      "mean_phase_seconds": {
+        "forward_backward_and_weight_gradient_transfers": 0.883510054834187,
+        "cpu_gradient_clipping_and_adamw": 1.2333877308294177,
+        "refresh_weight_buffers_and_zero_gradients": 0.3484871620312333
+      }
+    }
+  }
+}

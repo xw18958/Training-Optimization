@@ -1,0 +1,57 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B",
+  "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "checkpoint_sha256": "a961db72e75d52b18e6b0c9d379e51a26973b233385e0e127fdda7d648aec796",
+  "parameters": 1543714304,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "dtype": "bfloat16",
+  "batch_size": 1,
+  "sequence_length": 128,
+  "warmup_steps": 1,
+  "timed_steps": 5,
+  "adamw_native_fused": true,
+  "native_fp32_oom": "CUDA out of memory. Tried to allocate 54.00 MiB. GPU 0 has a total capacity of 23.63 GiB of which 2.62 MiB is free. Including non-PyTorch memory, this process has 23.62 GiB memory in use. Of the allocated memory 22.80 GiB is allocated by PyTorch, and 397.66 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)",
+  "native": {
+    "step_seconds": [
+      0.19255452090874314,
+      0.18482860177755356,
+      0.18434577295556664,
+      0.18452650494873524,
+      0.18458650913089514
+    ],
+    "total_seconds": 0.9308419097214937,
+    "mean_step_seconds": 0.18616838194429874,
+    "training_losses_including_warmup": [
+      1.0625,
+      0.8046875,
+      0.58984375,
+      0.447265625,
+      0.314453125,
+      0.1767578125
+    ],
+    "peak_pytorch_cuda_allocated_mib": 12675.27392578125,
+    "peak_pytorch_cuda_reserved_mib": 13590.0
+  },
+  "megatrain": {
+    "step_seconds": [
+      4.009224162902683,
+      4.0136361457407475,
+      4.0191678260453045,
+      4.020536702126265,
+      4.012013947591186
+    ],
+    "total_seconds": 20.074578784406185,
+    "mean_step_seconds": 4.014915756881237,
+    "training_losses_including_warmup": [
+      1.0629920959472656,
+      0.7992125749588013,
+      0.5905511975288391,
+      0.44685038924217224,
+      0.3090551197528839,
+      0.17519685626029968
+    ],
+    "peak_pytorch_cuda_allocated_mib": 1831.31005859375,
+    "peak_pytorch_cuda_reserved_mib": 2178.0
+  },
+  "megatrain_to_native_time_ratio": 21.566045291635465
+}

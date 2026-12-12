@@ -1,0 +1,730 @@
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+Backend impl 'liger_kernel.ops.backends._cutedsl.rope' for op 'rope' could not be imported: ImportError: cutedsl backend requires the NVIDIA CUTLASS Python DSL (CuTe DSL). Install it with `pip install nvidia-cutlass-dsl`, or when installing Liger-Kernel use `pip install 'liger-kernel[cutedsl]'`.
+Backend impl 'liger_kernel.ops.backends._ascend.rope' for op 'rope' could not be imported: ImportError: cannot import name 'tanh' from 'triton.language.math' (<VENV>/lib/python3.12/site-packages/triton/language/math.py)
+attention_tied_gate 1: 7.480s, loss 2.119961
+attention_tied_gate 2: 0.068s, loss 3.550186
+attention_tied_gate 3: 0.067s, loss 3.106688
+attention_tied_gate 4: 0.044s, loss 3.534316
+attention_tied_gate 5: 0.044s, loss 3.193871
+attention_tied_gate 6: 0.044s, loss 2.440512
+attention_tied_gate 7: 0.044s, loss 3.744574
+attention_tied_gate 8: 0.044s, loss 3.570623
+attention_tied_gate 9: 0.044s, loss 2.536022
+attention_tied_gate 10: 0.044s, loss 3.236611
+attention_tied_gate 11: 0.045s, loss 3.248265
+attention_tied_gate 12: 0.044s, loss 3.519004
+attention_tied_gate 13: 0.044s, loss 3.771364
+attention_tied_gate 14: 0.045s, loss 3.611835
+attention_tied_gate 15: 0.044s, loss 2.169196
+attention_tied_gate 16: 0.044s, loss 3.557167
+attention_tied_gate 17: 0.045s, loss 2.819092
+attention_tied_gate 18: 0.045s, loss 2.552725
+attention_tied_gate 19: 0.044s, loss 2.948747
+attention_tied_gate 20: 0.044s, loss 3.122620
+attention_tied_gate 21: 0.044s, loss 3.541861
+attention_tied_gate 22: 0.045s, loss 3.574186
+attention_tied_gate 23: 0.045s, loss 3.400646
+A round 0: 0.8895s (44.48 ms/step) peak 7.276 GiB train 3.20466 val 3.00382
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.196s, loss 2.163560
+attention_tied_gate 2: 0.081s, loss 3.556255
+attention_tied_gate 3: 0.082s, loss 3.123513
+attention_tied_gate 4: 0.045s, loss 3.554246
+attention_tied_gate 5: 0.045s, loss 3.197493
+attention_tied_gate 6: 0.045s, loss 2.457735
+attention_tied_gate 7: 0.045s, loss 3.740413
+attention_tied_gate 8: 0.045s, loss 3.587743
+attention_tied_gate 9: 0.045s, loss 2.574604
+attention_tied_gate 10: 0.045s, loss 3.239105
+attention_tied_gate 11: 0.045s, loss 3.264430
+attention_tied_gate 12: 0.045s, loss 3.522399
+attention_tied_gate 13: 0.045s, loss 3.781075
+attention_tied_gate 14: 0.045s, loss 3.632912
+attention_tied_gate 15: 0.045s, loss 2.241995
+attention_tied_gate 16: 0.045s, loss 3.574035
+attention_tied_gate 17: 0.045s, loss 2.830983
+attention_tied_gate 18: 0.045s, loss 2.582954
+attention_tied_gate 19: 0.045s, loss 2.960837
+attention_tied_gate 20: 0.045s, loss 3.139441
+attention_tied_gate 21: 0.045s, loss 3.562052
+attention_tied_gate 22: 0.045s, loss 3.581465
+attention_tied_gate 23: 0.046s, loss 3.402268
+B round 0: 0.9051s (45.26 ms/step) peak 7.287 GiB train 3.22141 val 3.00415
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.209s, loss 2.163560
+attention_tied_gate 2: 0.088s, loss 3.549801
+attention_tied_gate 3: 0.089s, loss 3.121366
+attention_tied_gate 4: 0.050s, loss 3.552342
+attention_tied_gate 5: 0.049s, loss 3.205040
+attention_tied_gate 6: 0.049s, loss 2.452251
+attention_tied_gate 7: 0.049s, loss 3.737094
+attention_tied_gate 8: 0.049s, loss 3.581113
+attention_tied_gate 9: 0.049s, loss 2.582227
+attention_tied_gate 10: 0.049s, loss 3.233224
+attention_tied_gate 11: 0.049s, loss 3.261495
+attention_tied_gate 12: 0.049s, loss 3.543418
+attention_tied_gate 13: 0.049s, loss 3.778377
+attention_tied_gate 14: 0.049s, loss 3.646318
+attention_tied_gate 15: 0.049s, loss 2.277236
+attention_tied_gate 16: 0.049s, loss 3.566712
+attention_tied_gate 17: 0.049s, loss 2.840439
+attention_tied_gate 18: 0.049s, loss 2.588398
+attention_tied_gate 19: 0.049s, loss 2.968823
+attention_tied_gate 20: 0.049s, loss 3.127953
+attention_tied_gate 21: 0.049s, loss 3.556392
+attention_tied_gate 22: 0.049s, loss 3.567320
+attention_tied_gate 23: 0.049s, loss 3.407385
+C round 0: 0.9793s (48.97 ms/step) peak 7.297 GiB train 3.22368 val 3.00276
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.549s, loss 2.163560
+attention_tied_gate 2: 0.090s, loss 3.549844
+attention_tied_gate 3: 0.088s, loss 3.119704
+attention_tied_gate 4: 0.050s, loss 3.552294
+attention_tied_gate 5: 0.049s, loss 3.201567
+attention_tied_gate 6: 0.049s, loss 2.463212
+attention_tied_gate 7: 0.049s, loss 3.755237
+attention_tied_gate 8: 0.049s, loss 3.578981
+attention_tied_gate 9: 0.049s, loss 2.578708
+attention_tied_gate 10: 0.049s, loss 3.243207
+attention_tied_gate 11: 0.049s, loss 3.263131
+attention_tied_gate 12: 0.049s, loss 3.537674
+attention_tied_gate 13: 0.049s, loss 3.774499
+attention_tied_gate 14: 0.049s, loss 3.644953
+attention_tied_gate 15: 0.049s, loss 2.243804
+attention_tied_gate 16: 0.049s, loss 3.578132
+attention_tied_gate 17: 0.049s, loss 2.827480
+attention_tied_gate 18: 0.049s, loss 2.594038
+attention_tied_gate 19: 0.049s, loss 2.955083
+attention_tied_gate 20: 0.049s, loss 3.120381
+attention_tied_gate 21: 0.049s, loss 3.547641
+attention_tied_gate 22: 0.049s, loss 3.580062
+attention_tied_gate 23: 0.049s, loss 3.401779
+C4 round 0: 0.9786s (48.93 ms/step) peak 7.297 GiB train 3.22209 val 3.00221
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.137s, loss 2.163560
+attention_tied_gate 2: 0.091s, loss 3.551861
+attention_tied_gate 3: 0.091s, loss 3.116680
+attention_tied_gate 4: 0.050s, loss 3.544466
+attention_tied_gate 5: 0.049s, loss 3.199686
+attention_tied_gate 6: 0.049s, loss 2.452154
+attention_tied_gate 7: 0.049s, loss 3.743412
+attention_tied_gate 8: 0.049s, loss 3.582958
+attention_tied_gate 9: 0.049s, loss 2.581758
+attention_tied_gate 10: 0.049s, loss 3.244453
+attention_tied_gate 11: 0.049s, loss 3.263536
+attention_tied_gate 12: 0.049s, loss 3.529676
+attention_tied_gate 13: 0.049s, loss 3.781851
+attention_tied_gate 14: 0.049s, loss 3.627651
+attention_tied_gate 15: 0.049s, loss 2.234011
+attention_tied_gate 16: 0.049s, loss 3.566310
+attention_tied_gate 17: 0.049s, loss 2.828666
+attention_tied_gate 18: 0.049s, loss 2.592674
+attention_tied_gate 19: 0.049s, loss 2.956392
+attention_tied_gate 20: 0.049s, loss 3.126067
+attention_tied_gate 21: 0.049s, loss 3.551026
+attention_tied_gate 22: 0.049s, loss 3.577408
+attention_tied_gate 23: 0.049s, loss 3.398640
+D round 0: 0.9824s (49.12 ms/step) peak 7.158 GiB train 3.21914 val 3.00381
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.464s, loss 2.163560
+attention_tied_gate 2: 0.089s, loss 3.552005
+attention_tied_gate 3: 0.085s, loss 3.116720
+attention_tied_gate 4: 0.047s, loss 3.540814
+attention_tied_gate 5: 0.046s, loss 3.197258
+attention_tied_gate 6: 0.046s, loss 2.453424
+attention_tied_gate 7: 0.046s, loss 3.738582
+attention_tied_gate 8: 0.046s, loss 3.576502
+attention_tied_gate 9: 0.046s, loss 2.575700
+attention_tied_gate 10: 0.046s, loss 3.242489
+attention_tied_gate 11: 0.046s, loss 3.254282
+attention_tied_gate 12: 0.046s, loss 3.542899
+attention_tied_gate 13: 0.046s, loss 3.773766
+attention_tied_gate 14: 0.046s, loss 3.623985
+attention_tied_gate 15: 0.046s, loss 2.282871
+attention_tied_gate 16: 0.046s, loss 3.567997
+attention_tied_gate 17: 0.046s, loss 2.830120
+attention_tied_gate 18: 0.046s, loss 2.601297
+attention_tied_gate 19: 0.046s, loss 2.952425
+attention_tied_gate 20: 0.046s, loss 3.131574
+attention_tied_gate 21: 0.046s, loss 3.559536
+attention_tied_gate 22: 0.046s, loss 3.574967
+attention_tied_gate 23: 0.046s, loss 3.396860
+E1post round 0: 0.9205s (46.03 ms/step) peak 8.229 GiB train 3.22087 val 3.00405
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.205s, loss 2.163426
+attention_tied_gate 2: 0.087s, loss 3.558523
+attention_tied_gate 3: 0.086s, loss 3.131173
+attention_tied_gate 4: 0.041s, loss 3.556908
+attention_tied_gate 5: 0.041s, loss 3.192837
+attention_tied_gate 6: 0.041s, loss 2.471964
+attention_tied_gate 7: 0.041s, loss 3.749604
+attention_tied_gate 8: 0.041s, loss 3.578723
+attention_tied_gate 9: 0.041s, loss 2.562662
+attention_tied_gate 10: 0.041s, loss 3.246193
+attention_tied_gate 11: 0.041s, loss 3.263240
+attention_tied_gate 12: 0.041s, loss 3.528168
+attention_tied_gate 13: 0.041s, loss 3.788126
+attention_tied_gate 14: 0.041s, loss 3.629349
+attention_tied_gate 15: 0.041s, loss 2.256382
+attention_tied_gate 16: 0.041s, loss 3.562332
+attention_tied_gate 17: 0.041s, loss 2.829016
+attention_tied_gate 18: 0.041s, loss 2.598990
+attention_tied_gate 19: 0.041s, loss 2.952466
+attention_tied_gate 20: 0.041s, loss 3.130630
+attention_tied_gate 21: 0.041s, loss 3.551683
+attention_tied_gate 22: 0.041s, loss 3.571050
+attention_tied_gate 23: 0.041s, loss 3.404024
+E1 round 0: 0.8159s (40.80 ms/step) peak 8.952 GiB train 3.22122 val 3.00278
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.134s, loss 2.163426
+attention_tied_gate 2: 0.089s, loss 3.551131
+attention_tied_gate 3: 0.083s, loss 3.129998
+attention_tied_gate 4: 0.041s, loss 3.563757
+attention_tied_gate 5: 0.041s, loss 3.194017
+attention_tied_gate 6: 0.041s, loss 2.468207
+attention_tied_gate 7: 0.041s, loss 3.744216
+attention_tied_gate 8: 0.041s, loss 3.586634
+attention_tied_gate 9: 0.041s, loss 2.572569
+attention_tied_gate 10: 0.041s, loss 3.242309
+attention_tied_gate 11: 0.041s, loss 3.256323
+attention_tied_gate 12: 0.041s, loss 3.538507
+attention_tied_gate 13: 0.041s, loss 3.780085
+attention_tied_gate 14: 0.041s, loss 3.629142
+attention_tied_gate 15: 0.041s, loss 2.262469
+attention_tied_gate 16: 0.041s, loss 3.568624
+attention_tied_gate 17: 0.041s, loss 2.820127
+attention_tied_gate 18: 0.041s, loss 2.585937
+attention_tied_gate 19: 0.041s, loss 2.966683
+attention_tied_gate 20: 0.041s, loss 3.123361
+attention_tied_gate 21: 0.041s, loss 3.546512
+attention_tied_gate 22: 0.041s, loss 3.595393
+attention_tied_gate 23: 0.041s, loss 3.405029
+E2 round 0: 0.8163s (40.81 ms/step) peak 8.952 GiB train 3.22250 val 3.00152
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.129s, loss 2.163426
+attention_tied_gate 2: 0.083s, loss 3.556905
+attention_tied_gate 3: 0.077s, loss 3.124793
+attention_tied_gate 4: 0.042s, loss 3.548429
+attention_tied_gate 5: 0.041s, loss 3.190476
+attention_tied_gate 6: 0.041s, loss 2.456948
+attention_tied_gate 7: 0.041s, loss 3.757146
+attention_tied_gate 8: 0.041s, loss 3.579118
+attention_tied_gate 9: 0.041s, loss 2.574900
+attention_tied_gate 10: 0.041s, loss 3.248215
+attention_tied_gate 11: 0.041s, loss 3.262821
+attention_tied_gate 12: 0.041s, loss 3.548331
+attention_tied_gate 13: 0.041s, loss 3.790415
+attention_tied_gate 14: 0.041s, loss 3.615863
+attention_tied_gate 15: 0.041s, loss 2.262900
+attention_tied_gate 16: 0.041s, loss 3.559064
+attention_tied_gate 17: 0.041s, loss 2.832499
+attention_tied_gate 18: 0.041s, loss 2.599466
+attention_tied_gate 19: 0.041s, loss 2.961583
+attention_tied_gate 20: 0.041s, loss 3.130209
+attention_tied_gate 21: 0.041s, loss 3.558042
+attention_tied_gate 22: 0.041s, loss 3.578643
+attention_tied_gate 23: 0.041s, loss 3.406904
+E3row round 0: 0.8195s (40.97 ms/step) peak 8.239 GiB train 3.22310 val 3.00233
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.128s, loss 2.163426
+attention_tied_gate 2: 0.081s, loss 3.553135
+attention_tied_gate 3: 0.077s, loss 3.125128
+attention_tied_gate 4: 0.041s, loss 3.547089
+attention_tied_gate 5: 0.040s, loss 3.199912
+attention_tied_gate 6: 0.040s, loss 2.456876
+attention_tied_gate 7: 0.040s, loss 3.732550
+attention_tied_gate 8: 0.040s, loss 3.581077
+attention_tied_gate 9: 0.040s, loss 2.575938
+attention_tied_gate 10: 0.040s, loss 3.238087
+attention_tied_gate 11: 0.040s, loss 3.267085
+attention_tied_gate 12: 0.041s, loss 3.544635
+attention_tied_gate 13: 0.040s, loss 3.783774
+attention_tied_gate 14: 0.040s, loss 3.611759
+attention_tied_gate 15: 0.040s, loss 2.248185
+attention_tied_gate 16: 0.041s, loss 3.554534
+attention_tied_gate 17: 0.040s, loss 2.830123
+attention_tied_gate 18: 0.040s, loss 2.587940
+attention_tied_gate 19: 0.040s, loss 2.955160
+attention_tied_gate 20: 0.040s, loss 3.125378
+attention_tied_gate 21: 0.040s, loss 3.558421
+attention_tied_gate 22: 0.040s, loss 3.578096
+attention_tied_gate 23: 0.040s, loss 3.410299
+E3norm round 0: 0.8085s (40.42 ms/step) peak 8.961 GiB train 3.21935 val 3.00263
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.165s, loss 2.163426
+attention_tied_gate 2: 0.100s, loss 3.555788
+attention_tied_gate 3: 0.096s, loss 3.126989
+attention_tied_gate 4: 0.041s, loss 3.552980
+attention_tied_gate 5: 0.040s, loss 3.199031
+attention_tied_gate 6: 0.040s, loss 2.463249
+attention_tied_gate 7: 0.040s, loss 3.751189
+attention_tied_gate 8: 0.040s, loss 3.567526
+attention_tied_gate 9: 0.040s, loss 2.576252
+attention_tied_gate 10: 0.040s, loss 3.248955
+attention_tied_gate 11: 0.040s, loss 3.260940
+attention_tied_gate 12: 0.040s, loss 3.533801
+attention_tied_gate 13: 0.040s, loss 3.775439
+attention_tied_gate 14: 0.040s, loss 3.618071
+attention_tied_gate 15: 0.040s, loss 2.256993
+attention_tied_gate 16: 0.040s, loss 3.553820
+attention_tied_gate 17: 0.040s, loss 2.823287
+attention_tied_gate 18: 0.040s, loss 2.584111
+attention_tied_gate 19: 0.040s, loss 2.961184
+attention_tied_gate 20: 0.040s, loss 3.128677
+attention_tied_gate 21: 0.040s, loss 3.555926
+attention_tied_gate 22: 0.040s, loss 3.567750
+attention_tied_gate 23: 0.040s, loss 3.412670
+E round 0: 0.8040s (40.20 ms/step) peak 8.961 GiB train 3.21959 val 3.00223
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.230s, loss 2.169053
+attention_tied_gate 2: 0.092s, loss 3.557784
+attention_tied_gate 3: 0.094s, loss 3.126945
+attention_tied_gate 4: 0.040s, loss 3.567858
+attention_tied_gate 5: 0.040s, loss 3.204597
+attention_tied_gate 6: 0.040s, loss 2.474918
+attention_tied_gate 7: 0.040s, loss 3.750638
+attention_tied_gate 8: 0.040s, loss 3.588445
+attention_tied_gate 9: 0.040s, loss 2.602284
+attention_tied_gate 10: 0.040s, loss 3.252922
+attention_tied_gate 11: 0.040s, loss 3.264194
+attention_tied_gate 12: 0.040s, loss 3.551239
+attention_tied_gate 13: 0.040s, loss 3.780730
+attention_tied_gate 14: 0.040s, loss 3.594908
+attention_tied_gate 15: 0.040s, loss 2.277692
+attention_tied_gate 16: 0.040s, loss 3.564495
+attention_tied_gate 17: 0.040s, loss 2.843565
+attention_tied_gate 18: 0.040s, loss 2.611592
+attention_tied_gate 19: 0.040s, loss 2.960559
+attention_tied_gate 20: 0.040s, loss 3.123203
+attention_tied_gate 21: 0.040s, loss 3.551015
+attention_tied_gate 22: 0.040s, loss 3.592112
+attention_tied_gate 23: 0.040s, loss 3.411402
+F round 0: 0.7930s (39.65 ms/step) peak 9.181 GiB train 3.22842 val 3.00300
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.155s, loss 2.179005
+attention_tied_gate 2: 0.093s, loss 3.566664
+attention_tied_gate 3: 0.091s, loss 3.140705
+attention_tied_gate 4: 0.039s, loss 3.579852
+attention_tied_gate 5: 0.039s, loss 3.207349
+attention_tied_gate 6: 0.039s, loss 2.470169
+attention_tied_gate 7: 0.039s, loss 3.758887
+attention_tied_gate 8: 0.039s, loss 3.610423
+attention_tied_gate 9: 0.039s, loss 2.599794
+attention_tied_gate 10: 0.039s, loss 3.248983
+attention_tied_gate 11: 0.039s, loss 3.263594
+attention_tied_gate 12: 0.039s, loss 3.562701
+attention_tied_gate 13: 0.039s, loss 3.792725
+attention_tied_gate 14: 0.039s, loss 3.608995
+attention_tied_gate 15: 0.039s, loss 2.286021
+attention_tied_gate 16: 0.039s, loss 3.571424
+attention_tied_gate 17: 0.039s, loss 2.848002
+attention_tied_gate 18: 0.039s, loss 2.622412
+attention_tied_gate 19: 0.039s, loss 2.971975
+attention_tied_gate 20: 0.039s, loss 3.135242
+attention_tied_gate 21: 0.039s, loss 3.561121
+attention_tied_gate 22: 0.039s, loss 3.585685
+attention_tied_gate 23: 0.039s, loss 3.426368
+G round 0: 0.7782s (38.91 ms/step) peak 9.399 GiB train 3.23559 val 3.00409
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.156s, loss 2.179005
+attention_tied_gate 2: 0.092s, loss 3.572275
+attention_tied_gate 3: 0.091s, loss 3.134754
+attention_tied_gate 4: 0.037s, loss 3.567871
+attention_tied_gate 5: 0.037s, loss 3.214185
+attention_tied_gate 6: 0.037s, loss 2.479058
+attention_tied_gate 7: 0.037s, loss 3.750487
+attention_tied_gate 8: 0.037s, loss 3.605585
+attention_tied_gate 9: 0.037s, loss 2.610599
+attention_tied_gate 10: 0.037s, loss 3.259312
+attention_tied_gate 11: 0.037s, loss 3.280613
+attention_tied_gate 12: 0.037s, loss 3.566059
+attention_tied_gate 13: 0.037s, loss 3.801607
+attention_tied_gate 14: 0.037s, loss 3.625000
+attention_tied_gate 15: 0.037s, loss 2.303202
+attention_tied_gate 16: 0.037s, loss 3.583863
+attention_tied_gate 17: 0.037s, loss 2.836948
+attention_tied_gate 18: 0.037s, loss 2.620019
+attention_tied_gate 19: 0.037s, loss 2.960706
+attention_tied_gate 20: 0.037s, loss 3.139570
+attention_tied_gate 21: 0.037s, loss 3.554625
+attention_tied_gate 22: 0.037s, loss 3.609261
+attention_tied_gate 23: 0.037s, loss 3.419475
+H round 0: 0.7379s (36.89 ms/step) peak 9.399 GiB train 3.23940 val 3.00540
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.150s, loss 2.179005
+attention_tied_gate 2: 0.093s, loss 3.563796
+attention_tied_gate 3: 0.093s, loss 3.138379
+attention_tied_gate 4: 0.037s, loss 3.551779
+attention_tied_gate 5: 0.037s, loss 3.220207
+attention_tied_gate 6: 0.037s, loss 2.468284
+attention_tied_gate 7: 0.037s, loss 3.764710
+attention_tied_gate 8: 0.037s, loss 3.602897
+attention_tied_gate 9: 0.037s, loss 2.622599
+attention_tied_gate 10: 0.037s, loss 3.247584
+attention_tied_gate 11: 0.037s, loss 3.273907
+attention_tied_gate 12: 0.037s, loss 3.560657
+attention_tied_gate 13: 0.037s, loss 3.801300
+attention_tied_gate 14: 0.037s, loss 3.628777
+attention_tied_gate 15: 0.037s, loss 2.282906
+attention_tied_gate 16: 0.037s, loss 3.568886
+attention_tied_gate 17: 0.037s, loss 2.842854
+attention_tied_gate 18: 0.037s, loss 2.603413
+attention_tied_gate 19: 0.037s, loss 2.967270
+attention_tied_gate 20: 0.037s, loss 3.136169
+attention_tied_gate 21: 0.037s, loss 3.555442
+attention_tied_gate 22: 0.037s, loss 3.599241
+attention_tied_gate 23: 0.037s, loss 3.427190
+H round 1: 0.7378s (36.89 ms/step) peak 9.399 GiB train 3.23630 val 3.00441
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.151s, loss 2.179005
+attention_tied_gate 2: 0.095s, loss 3.565516
+attention_tied_gate 3: 0.091s, loss 3.139685
+attention_tied_gate 4: 0.039s, loss 3.574907
+attention_tied_gate 5: 0.039s, loss 3.216609
+attention_tied_gate 6: 0.039s, loss 2.481605
+attention_tied_gate 7: 0.039s, loss 3.755724
+attention_tied_gate 8: 0.039s, loss 3.592446
+attention_tied_gate 9: 0.039s, loss 2.600253
+attention_tied_gate 10: 0.039s, loss 3.252490
+attention_tied_gate 11: 0.039s, loss 3.271977
+attention_tied_gate 12: 0.039s, loss 3.550314
+attention_tied_gate 13: 0.039s, loss 3.803880
+attention_tied_gate 14: 0.039s, loss 3.613784
+attention_tied_gate 15: 0.039s, loss 2.307827
+attention_tied_gate 16: 0.039s, loss 3.567131
+attention_tied_gate 17: 0.039s, loss 2.841981
+attention_tied_gate 18: 0.039s, loss 2.620782
+attention_tied_gate 19: 0.039s, loss 2.978438
+attention_tied_gate 20: 0.039s, loss 3.134360
+attention_tied_gate 21: 0.039s, loss 3.559528
+attention_tied_gate 22: 0.039s, loss 3.602281
+attention_tied_gate 23: 0.039s, loss 3.421295
+G round 1: 0.7768s (38.84 ms/step) peak 9.399 GiB train 3.23738 val 3.00455
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.146s, loss 2.169053
+attention_tied_gate 2: 0.097s, loss 3.559522
+attention_tied_gate 3: 0.098s, loss 3.129931
+attention_tied_gate 4: 0.040s, loss 3.564716
+attention_tied_gate 5: 0.040s, loss 3.201398
+attention_tied_gate 6: 0.040s, loss 2.461249
+attention_tied_gate 7: 0.040s, loss 3.745706
+attention_tied_gate 8: 0.040s, loss 3.575774
+attention_tied_gate 9: 0.040s, loss 2.603067
+attention_tied_gate 10: 0.040s, loss 3.253998
+attention_tied_gate 11: 0.040s, loss 3.262615
+attention_tied_gate 12: 0.040s, loss 3.550231
+attention_tied_gate 13: 0.040s, loss 3.795784
+attention_tied_gate 14: 0.040s, loss 3.600877
+attention_tied_gate 15: 0.040s, loss 2.267058
+attention_tied_gate 16: 0.040s, loss 3.569234
+attention_tied_gate 17: 0.040s, loss 2.837985
+attention_tied_gate 18: 0.040s, loss 2.604807
+attention_tied_gate 19: 0.040s, loss 2.960869
+attention_tied_gate 20: 0.040s, loss 3.126601
+attention_tied_gate 21: 0.040s, loss 3.549606
+attention_tied_gate 22: 0.040s, loss 3.578183
+attention_tied_gate 23: 0.040s, loss 3.403302
+F round 1: 0.7944s (39.72 ms/step) peak 9.181 GiB train 3.22565 val 3.00250
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.127s, loss 2.163426
+attention_tied_gate 2: 0.080s, loss 3.561902
+attention_tied_gate 3: 0.079s, loss 3.124088
+attention_tied_gate 4: 0.041s, loss 3.551999
+attention_tied_gate 5: 0.040s, loss 3.204106
+attention_tied_gate 6: 0.040s, loss 2.453444
+attention_tied_gate 7: 0.040s, loss 3.740529
+attention_tied_gate 8: 0.040s, loss 3.585036
+attention_tied_gate 9: 0.040s, loss 2.578424
+attention_tied_gate 10: 0.040s, loss 3.248055
+attention_tied_gate 11: 0.040s, loss 3.269449
+attention_tied_gate 12: 0.040s, loss 3.541714
+attention_tied_gate 13: 0.040s, loss 3.782196
+attention_tied_gate 14: 0.040s, loss 3.613846
+attention_tied_gate 15: 0.040s, loss 2.229979
+attention_tied_gate 16: 0.040s, loss 3.564251
+attention_tied_gate 17: 0.040s, loss 2.823447
+attention_tied_gate 18: 0.040s, loss 2.605285
+attention_tied_gate 19: 0.040s, loss 2.955476
+attention_tied_gate 20: 0.040s, loss 3.127074
+attention_tied_gate 21: 0.040s, loss 3.557801
+attention_tied_gate 22: 0.040s, loss 3.570110
+attention_tied_gate 23: 0.040s, loss 3.411098
+E round 1: 0.8050s (40.25 ms/step) peak 8.961 GiB train 3.22067 val 3.00316
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.127s, loss 2.163426
+attention_tied_gate 2: 0.078s, loss 3.556904
+attention_tied_gate 3: 0.077s, loss 3.127303
+attention_tied_gate 4: 0.041s, loss 3.568167
+attention_tied_gate 5: 0.040s, loss 3.193818
+attention_tied_gate 6: 0.040s, loss 2.464671
+attention_tied_gate 7: 0.040s, loss 3.739896
+attention_tied_gate 8: 0.040s, loss 3.574368
+attention_tied_gate 9: 0.040s, loss 2.573469
+attention_tied_gate 10: 0.040s, loss 3.239248
+attention_tied_gate 11: 0.040s, loss 3.265463
+attention_tied_gate 12: 0.040s, loss 3.537599
+attention_tied_gate 13: 0.040s, loss 3.781376
+attention_tied_gate 14: 0.040s, loss 3.614992
+attention_tied_gate 15: 0.040s, loss 2.227938
+attention_tied_gate 16: 0.040s, loss 3.562541
+attention_tied_gate 17: 0.040s, loss 2.827528
+attention_tied_gate 18: 0.041s, loss 2.597567
+attention_tied_gate 19: 0.040s, loss 2.964108
+attention_tied_gate 20: 0.040s, loss 3.123593
+attention_tied_gate 21: 0.040s, loss 3.560096
+attention_tied_gate 22: 0.041s, loss 3.574557
+attention_tied_gate 23: 0.040s, loss 3.413067
+E3norm round 1: 0.8080s (40.40 ms/step) peak 8.961 GiB train 3.22020 val 3.00170
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.124s, loss 2.163426
+attention_tied_gate 2: 0.077s, loss 3.554774
+attention_tied_gate 3: 0.076s, loss 3.132792
+attention_tied_gate 4: 0.042s, loss 3.549629
+attention_tied_gate 5: 0.041s, loss 3.201435
+attention_tied_gate 6: 0.041s, loss 2.454042
+attention_tied_gate 7: 0.041s, loss 3.750784
+attention_tied_gate 8: 0.041s, loss 3.570837
+attention_tied_gate 9: 0.041s, loss 2.584200
+attention_tied_gate 10: 0.041s, loss 3.243133
+attention_tied_gate 11: 0.041s, loss 3.264594
+attention_tied_gate 12: 0.041s, loss 3.544064
+attention_tied_gate 13: 0.041s, loss 3.784744
+attention_tied_gate 14: 0.041s, loss 3.628137
+attention_tied_gate 15: 0.041s, loss 2.245063
+attention_tied_gate 16: 0.041s, loss 3.562055
+attention_tied_gate 17: 0.041s, loss 2.830056
+attention_tied_gate 18: 0.041s, loss 2.591675
+attention_tied_gate 19: 0.041s, loss 2.970794
+attention_tied_gate 20: 0.041s, loss 3.127257
+attention_tied_gate 21: 0.041s, loss 3.548202
+attention_tied_gate 22: 0.041s, loss 3.581898
+attention_tied_gate 23: 0.041s, loss 3.423255
+E3row round 1: 0.8195s (40.97 ms/step) peak 8.239 GiB train 3.22279 val 3.00089
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.130s, loss 2.163426
+attention_tied_gate 2: 0.087s, loss 3.555356
+attention_tied_gate 3: 0.086s, loss 3.128871
+attention_tied_gate 4: 0.041s, loss 3.550655
+attention_tied_gate 5: 0.041s, loss 3.198581
+attention_tied_gate 6: 0.041s, loss 2.457107
+attention_tied_gate 7: 0.041s, loss 3.752120
+attention_tied_gate 8: 0.041s, loss 3.571764
+attention_tied_gate 9: 0.041s, loss 2.576496
+attention_tied_gate 10: 0.041s, loss 3.238392
+attention_tied_gate 11: 0.041s, loss 3.273510
+attention_tied_gate 12: 0.041s, loss 3.539834
+attention_tied_gate 13: 0.041s, loss 3.774694
+attention_tied_gate 14: 0.041s, loss 3.621429
+attention_tied_gate 15: 0.041s, loss 2.239783
+attention_tied_gate 16: 0.041s, loss 3.559787
+attention_tied_gate 17: 0.041s, loss 2.845965
+attention_tied_gate 18: 0.041s, loss 2.579657
+attention_tied_gate 19: 0.041s, loss 2.961085
+attention_tied_gate 20: 0.041s, loss 3.131502
+attention_tied_gate 21: 0.041s, loss 3.554432
+attention_tied_gate 22: 0.041s, loss 3.585262
+attention_tied_gate 23: 0.041s, loss 3.412458
+E2 round 1: 0.8167s (40.83 ms/step) peak 8.952 GiB train 3.22123 val 3.00204
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.127s, loss 2.163426
+attention_tied_gate 2: 0.086s, loss 3.545047
+attention_tied_gate 3: 0.084s, loss 3.123912
+attention_tied_gate 4: 0.041s, loss 3.542916
+attention_tied_gate 5: 0.041s, loss 3.198535
+attention_tied_gate 6: 0.041s, loss 2.458999
+attention_tied_gate 7: 0.041s, loss 3.744089
+attention_tied_gate 8: 0.041s, loss 3.573314
+attention_tied_gate 9: 0.041s, loss 2.569072
+attention_tied_gate 10: 0.041s, loss 3.248705
+attention_tied_gate 11: 0.041s, loss 3.262550
+attention_tied_gate 12: 0.041s, loss 3.533294
+attention_tied_gate 13: 0.041s, loss 3.786231
+attention_tied_gate 14: 0.041s, loss 3.627621
+attention_tied_gate 15: 0.041s, loss 2.261552
+attention_tied_gate 16: 0.041s, loss 3.564591
+attention_tied_gate 17: 0.041s, loss 2.829398
+attention_tied_gate 18: 0.041s, loss 2.594651
+attention_tied_gate 19: 0.041s, loss 2.959713
+attention_tied_gate 20: 0.041s, loss 3.130476
+attention_tied_gate 21: 0.041s, loss 3.553916
+attention_tied_gate 22: 0.041s, loss 3.590520
+attention_tied_gate 23: 0.041s, loss 3.401056
+E1 round 1: 0.8152s (40.76 ms/step) peak 8.952 GiB train 3.22156 val 3.00150
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.127s, loss 2.163560
+attention_tied_gate 2: 0.085s, loss 3.546298
+attention_tied_gate 3: 0.084s, loss 3.125612
+attention_tied_gate 4: 0.047s, loss 3.543613
+attention_tied_gate 5: 0.046s, loss 3.196753
+attention_tied_gate 6: 0.046s, loss 2.457169
+attention_tied_gate 7: 0.046s, loss 3.743788
+attention_tied_gate 8: 0.046s, loss 3.581637
+attention_tied_gate 9: 0.046s, loss 2.563428
+attention_tied_gate 10: 0.046s, loss 3.242623
+attention_tied_gate 11: 0.046s, loss 3.263239
+attention_tied_gate 12: 0.046s, loss 3.527829
+attention_tied_gate 13: 0.046s, loss 3.782934
+attention_tied_gate 14: 0.046s, loss 3.632132
+attention_tied_gate 15: 0.046s, loss 2.245755
+attention_tied_gate 16: 0.046s, loss 3.570932
+attention_tied_gate 17: 0.046s, loss 2.817683
+attention_tied_gate 18: 0.046s, loss 2.599765
+attention_tied_gate 19: 0.046s, loss 2.957901
+attention_tied_gate 20: 0.046s, loss 3.133173
+attention_tied_gate 21: 0.046s, loss 3.550599
+attention_tied_gate 22: 0.046s, loss 3.577531
+attention_tied_gate 23: 0.046s, loss 3.408965
+E1post round 1: 0.9195s (45.97 ms/step) peak 8.229 GiB train 3.21987 val 3.00326
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.169s, loss 2.163560
+attention_tied_gate 2: 0.089s, loss 3.549839
+attention_tied_gate 3: 0.088s, loss 3.129464
+attention_tied_gate 4: 0.050s, loss 3.548441
+attention_tied_gate 5: 0.049s, loss 3.194051
+attention_tied_gate 6: 0.049s, loss 2.465680
+attention_tied_gate 7: 0.049s, loss 3.750958
+attention_tied_gate 8: 0.049s, loss 3.572425
+attention_tied_gate 9: 0.049s, loss 2.568008
+attention_tied_gate 10: 0.049s, loss 3.240197
+attention_tied_gate 11: 0.049s, loss 3.272092
+attention_tied_gate 12: 0.049s, loss 3.537406
+attention_tied_gate 13: 0.049s, loss 3.781462
+attention_tied_gate 14: 0.049s, loss 3.640290
+attention_tied_gate 15: 0.049s, loss 2.258888
+attention_tied_gate 16: 0.049s, loss 3.566466
+attention_tied_gate 17: 0.049s, loss 2.821731
+attention_tied_gate 18: 0.049s, loss 2.606539
+attention_tied_gate 19: 0.049s, loss 2.953438
+attention_tied_gate 20: 0.049s, loss 3.129208
+attention_tied_gate 21: 0.049s, loss 3.562041
+attention_tied_gate 22: 0.049s, loss 3.590269
+attention_tied_gate 23: 0.049s, loss 3.403838
+D round 1: 0.9795s (48.98 ms/step) peak 7.158 GiB train 3.22317 val 3.00322
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.166s, loss 2.163560
+attention_tied_gate 2: 0.088s, loss 3.545152
+attention_tied_gate 3: 0.087s, loss 3.123750
+attention_tied_gate 4: 0.050s, loss 3.551899
+attention_tied_gate 5: 0.049s, loss 3.196738
+attention_tied_gate 6: 0.049s, loss 2.466525
+attention_tied_gate 7: 0.049s, loss 3.745267
+attention_tied_gate 8: 0.049s, loss 3.579920
+attention_tied_gate 9: 0.049s, loss 2.575842
+attention_tied_gate 10: 0.049s, loss 3.250223
+attention_tied_gate 11: 0.049s, loss 3.267789
+attention_tied_gate 12: 0.049s, loss 3.534298
+attention_tied_gate 13: 0.049s, loss 3.788615
+attention_tied_gate 14: 0.049s, loss 3.646253
+attention_tied_gate 15: 0.049s, loss 2.241627
+attention_tied_gate 16: 0.049s, loss 3.561802
+attention_tied_gate 17: 0.049s, loss 2.815290
+attention_tied_gate 18: 0.049s, loss 2.575187
+attention_tied_gate 19: 0.049s, loss 2.961337
+attention_tied_gate 20: 0.049s, loss 3.127891
+attention_tied_gate 21: 0.049s, loss 3.557773
+attention_tied_gate 22: 0.049s, loss 3.569632
+attention_tied_gate 23: 0.049s, loss 3.396956
+C4 round 1: 0.9781s (48.91 ms/step) peak 7.297 GiB train 3.22054 val 3.00286
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.127s, loss 2.163560
+attention_tied_gate 2: 0.087s, loss 3.550821
+attention_tied_gate 3: 0.086s, loss 3.128351
+attention_tied_gate 4: 0.050s, loss 3.564067
+attention_tied_gate 5: 0.049s, loss 3.195259
+attention_tied_gate 6: 0.049s, loss 2.454758
+attention_tied_gate 7: 0.049s, loss 3.746544
+attention_tied_gate 8: 0.049s, loss 3.584017
+attention_tied_gate 9: 0.049s, loss 2.573412
+attention_tied_gate 10: 0.049s, loss 3.254143
+attention_tied_gate 11: 0.049s, loss 3.254561
+attention_tied_gate 12: 0.049s, loss 3.522032
+attention_tied_gate 13: 0.049s, loss 3.778422
+attention_tied_gate 14: 0.049s, loss 3.640646
+attention_tied_gate 15: 0.049s, loss 2.244588
+attention_tied_gate 16: 0.049s, loss 3.569252
+attention_tied_gate 17: 0.049s, loss 2.830207
+attention_tied_gate 18: 0.049s, loss 2.591356
+attention_tied_gate 19: 0.049s, loss 2.951247
+attention_tied_gate 20: 0.049s, loss 3.145676
+attention_tied_gate 21: 0.049s, loss 3.549379
+attention_tied_gate 22: 0.049s, loss 3.596195
+attention_tied_gate 23: 0.049s, loss 3.390741
+C round 1: 0.9785s (48.92 ms/step) peak 7.297 GiB train 3.22183 val 3.00371
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.120s, loss 2.163560
+attention_tied_gate 2: 0.080s, loss 3.547146
+attention_tied_gate 3: 0.079s, loss 3.127239
+attention_tied_gate 4: 0.045s, loss 3.544595
+attention_tied_gate 5: 0.045s, loss 3.202533
+attention_tied_gate 6: 0.045s, loss 2.456581
+attention_tied_gate 7: 0.045s, loss 3.751214
+attention_tied_gate 8: 0.045s, loss 3.578587
+attention_tied_gate 9: 0.045s, loss 2.577354
+attention_tied_gate 10: 0.045s, loss 3.241623
+attention_tied_gate 11: 0.045s, loss 3.264427
+attention_tied_gate 12: 0.045s, loss 3.539185
+attention_tied_gate 13: 0.045s, loss 3.780892
+attention_tied_gate 14: 0.045s, loss 3.646983
+attention_tied_gate 15: 0.045s, loss 2.222153
+attention_tied_gate 16: 0.045s, loss 3.568888
+attention_tied_gate 17: 0.045s, loss 2.828865
+attention_tied_gate 18: 0.046s, loss 2.583511
+attention_tied_gate 19: 0.045s, loss 2.957589
+attention_tied_gate 20: 0.045s, loss 3.128851
+attention_tied_gate 21: 0.045s, loss 3.546572
+attention_tied_gate 22: 0.045s, loss 3.579595
+attention_tied_gate 23: 0.045s, loss 3.400694
+B round 1: 0.9042s (45.21 ms/step) peak 7.287 GiB train 3.22003 val 3.00301
+<WORK_DIR>/sota-deps/tmp/flash-replay.2oKzsD/flashoptim/optimizers.py:1927: UserWarning: master_weight_bits=None with non-fp32 parameters means pure low-precision training (no error correction). Optimizer states will be stored at parameter precision. This is numerically fragile, consider setting master_weight_bits=24 for stable training.
+  super().__init__(
+attention_tied_gate 1: 0.108s, loss 2.119961
+attention_tied_gate 2: 0.067s, loss 3.546840
+attention_tied_gate 3: 0.066s, loss 3.107118
+attention_tied_gate 4: 0.044s, loss 3.533895
+attention_tied_gate 5: 0.044s, loss 3.194405
+attention_tied_gate 6: 0.044s, loss 2.438510
+attention_tied_gate 7: 0.044s, loss 3.746041
+attention_tied_gate 8: 0.045s, loss 3.568466
+attention_tied_gate 9: 0.045s, loss 2.535685
+attention_tied_gate 10: 0.044s, loss 3.238195
+attention_tied_gate 11: 0.044s, loss 3.247568
+attention_tied_gate 12: 0.044s, loss 3.517596
+attention_tied_gate 13: 0.044s, loss 3.768589
+attention_tied_gate 14: 0.044s, loss 3.607477
+attention_tied_gate 15: 0.044s, loss 2.172393
+attention_tied_gate 16: 0.044s, loss 3.556457
+attention_tied_gate 17: 0.044s, loss 2.815818
+attention_tied_gate 18: 0.044s, loss 2.550754
+attention_tied_gate 19: 0.044s, loss 2.948675
+attention_tied_gate 20: 0.044s, loss 3.122603
+attention_tied_gate 21: 0.044s, loss 3.541486
+attention_tied_gate 22: 0.045s, loss 3.577592
+attention_tied_gate 23: 0.045s, loss 3.402825
+A round 1: 0.8884s (44.42 ms/step) peak 7.280 GiB train 3.20425 val 3.00303
